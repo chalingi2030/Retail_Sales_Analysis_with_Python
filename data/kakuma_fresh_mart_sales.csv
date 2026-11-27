@@ -1,0 +1,2510 @@
+receipt,date,branch,product,category,qty,price,payment,customer
+R10001,01/10/2026,Kakuma Town,Water,Drinks,2,50,M-Pesa,
+R10002,01/10/2026,LODWAR,Water,Drinks,4,50,mpesa,
+R10003,01/10/2026,Kakuma Town,Salt,Cooking,2,40,Cash,
+R10004,01/10/2026,Kitale,Milk,Dairy,2,65,Cash,C0308
+R10005,01/10/2026,Kakuma Town,Detergent,Household,3,270,Cash,
+R10006,01/10/2026,Lodwar,Water,Drinks,2,50,Cash,
+R10007,01/10/2026,Lodwar,Cooking oil,Cooking,4,320,M-Pesa,
+R10008,01/10/2026,Lodwar,Soda,Drinks,2,70,M-Pesa,C0067
+R10009,01/10/2026,Lodwar,Wheat flour,Grains,3,190,M-Pesa,C0122
+R10010,01/10/2026,Kakuma Town,Soap,Household,4,85,Cash,C0181
+R10011,01/10/2026,Lodwar,Water,Drinks,2,45,M-Pesa,
+R10012,01/10/2026,Lodwar,Soda,Drinks,3,70,M-Pesa,
+R10013,01/10/2026,Lodwar,Butter,Dairy,3,250,Cash,
+R10014,01/10/2026,Kakuma Town,Soap,Household,1,85,Mpesa,
+R10015,01/10/2026,Kakuma Town,Water,Drinks,3,50,Cash,C0296
+R10016,01/10/2026,Kitale,Eggs,Dairy,4,480,Cash,
+R10017,01/10/2026,Kakuma Town,Milk,Dairy,6,65,M-Pesa,
+R10018,01/10/2026,Kakuma Town,Water,Drinks,3,50,Card,C0177
+R10019,01/10/2026,Kakuma Town,Tea leaves,Cooking,1,120,Card,C0016
+R10020,01/10/2026,Kitale,Water,Drinks,1,50,Cash,C0187
+R10021,01/10/2026,Kakuma Town,Soda,Drinks,2,70,Cash,C0175
+R10022,01/10/2026,Kitale,Wheat flour,Grains,2,190,M-Pesa,
+R10023,01/10/2026,Kitale,Wheat flour,Grains,2,190,Cash,
+R10024,01/10/2026,Kakuma Town,Matches,Household,3,20,Cash,
+R10025,01/10/2026,Kakuma Town,Rice,Grains,3,290,Mpesa,
+R10026,01/10/2026,Kitale,Sugar,Cooking,3,165,M-Pesa,
+R10027,01/10/2026,Kakuma Town,Wheat flour,Grains,2,190,Cash,
+R10027,01/10/2026,Kakuma Town,Wheat flour,Grains,2,190,Cash,
+R10028,01/10/2026,Lodwar,Milk,Dairy,1,65,Cash,
+R10029,01/10/2026,Lodwar,Rice,Grains,3,290,Cash,C0308
+R10030,01/10/2026,Lodwar,Kale,Produce,3,30,M-Pesa,
+R10031,01/10/2026,Kitale,Tea leaves,Cooking,2,120,Cash,
+R10032,01/10/2026,Kakuma Town,Kale,produce,2,27,M-Pesa,C0267
+R10033,01/10/2026,Kitale,Kale,Produce,1,30,Card,
+R10034,01/10/2026,Lodwar,Salt,Cooking,6,40,M-Pesa,C0038
+R10035,01/10/2026,Lodwar,Maize flour,Grains,3,180,Credit,
+R10036,01/10/2026,Kakuma Town,Soda,Drinks,1,,Cash,C0135
+R10037,01/10/2026,Lodwar,Wheat flour,Grains,7,190,Cash,
+R10038,01/10/2026,Kitale,Juice,Drinks,2,130,M-Pesa,
+R10039,01/10/2026,Lodwar,Salt,Cooking,1,40,Cash,C0242
+R10040,01/10/2026,Kitale,Tea leaves,Cooking,2,120,M-Pesa,
+R10041,01/10/2026,Kitale,Matches,Household,1,20,M-Pesa,C0041
+R10042,01/10/2026,Kitale,Detergent,Household,3,270,Cash,
+R10043,01/10/2026,Kitale,Detergent,Household,3,270,,C0028
+R10044,01/10/2026,Lodwar,Milk,Dairy,5,65,M-Pesa,
+R10045,01/10/2026,Kakuma Town,Cooking oil,Cooking,1,320,Cash,
+R10046,01/10/2026,Kakuma Town,Milk,Dairy,1,65,Cash,
+R10047,01/10/2026,Kakuma Town,Eggs,Dairy,2,480,Mpesa,
+R10048,01/10/2026,Kitale,Tomatoes,Produce,1,90,,C0103
+R10049,01/10/2026,Lodwar,Eggs,Dairy,2,480,Cash,C0030
+R10050,01/10/2026,Lodwar,Maize flour,Grains,3,180,Cash,C0082
+R10051,01/10/2026,Kakuma Town,Rice,Grains,3,290,M-Pesa,
+R10052,01/10/2026,Kakuma Town,Detergent,Household,3,270,Cash,C0297
+R10053,01/10/2026,Kitale,Water,Drinks,3,50,Cash,
+R10054,01/10/2026,Kakuma Town,Water,Drinks,2,50,mpesa,C0115
+R10055,01/10/2026,Kitale,Milk,Dairy,3,65,Cash,C0183
+R10056,01/10/2026,Kitale,Tomatoes,Produce,2,90,Card,C0101
+R10057,01/10/2026,Lodwar,Sugar,Cooking,2,165,M-Pesa,
+R10058,01/10/2026,Lodwar,Sugar,Cooking,1,165,Cash,
+R10059,01/10/2026,Kakuma Town,Kale,Produce,1,30,M-Pesa,C0047
+R10060,01/10/2026,Kitale,Tomatoes,Produce,2,90,,
+R10061,01/10/2026,Lodwar,Eggs,Dairy,2,480,mpesa,C0050
+R10061,01/10/2026,Lodwar,Eggs,Dairy,2,480,mpesa,C0050
+R10062,01/10/2026,Kitale,Water,Drinks,1,50,Cash,
+R10063,01/10/2026,Kakuma Town,Tomatoes,Produce,3,90,Cash,
+R10064,01/10/2026,Lodwar,Onions,Produce,1,100,M-Pesa,C0127
+R10065,01/10/2026,Kakuma Town,Butter,Dairy,5,250,Cash,C0146
+R10066,01/10/2026,Lodwar,Tomatoes,Produce,2,90,Cash,C0278
+R10067,01/10/2026,Lodwar,Detergent,Household,4,270,Credit,
+R10068,01/10/2026,Lodwar,Butter,Dairy,1,250,Card,
+R10069,01/10/2026,Kakuma Town,Salt,Cooking,4,40,M-Pesa,
+R10070,01/10/2026,Lodwar,Kale,Produce,2,30,,
+R10071,01/10/2026,Lodwar,Soda,Drinks,3,70,M-Pesa,C0095
+R10072,01/10/2026,kitale,Matches,household,2,20,M-Pesa,
+R10073,01/10/2026,Kakuma Town,Soda,Drinks,2,70,M-Pesa,C0111
+R10074,01/10/2026,Kitale,Juice,Drinks,3,130,M-Pesa,
+R10075,01/10/2026,Kitale,Onions,Produce,3,100,M-Pesa,C0314
+R10076,01/10/2026,Lodwar,Water,Drinks,1,50,,C0054
+R10077,01/10/2026,Kakuma Town,Rice,Grains,3,290,M-Pesa,
+R10078,01/10/2026,Kakuma Town,Rice,Grains,1,290,Cash,
+R10079,01/10/2026,Kakuma Town,Butter,Dairy,3,250,M-Pesa,
+R10080,01/10/2026,Lodwar,Soda,drinks,3,70,M-Pesa,
+R10081,01/10/2026,Lodwar,Milk,DAIRY,3,65,M-Pesa,
+R10082,01/10/2026,Kitale,Juice,Drinks,3,130,Cash,C0037
+R10083,01/10/2026,Kakuma Town,Soda,Drinks,5,70,M-Pesa,C0187
+R10084,01/10/2026,Kakuma Town,Maize flour,Grains,2,180,Cash,
+R10085,01/10/2026,Kitale,Detergent,Household,-1,270,Card,
+R10086,01/10/2026,Kitale,Tomatoes,Produce,3,90,Credit,C0200
+R10087,01/10/2026,Kakuma Town,Onions,Produce,4,100,Cash,C0081
+R10088,01/10/2026,Kitale,Tea leaves,Cooking,1,120,Cash,
+R10089,01/10/2026,Kitale,Soda,Drinks,4,70,Card,C0149
+R10090,01/10/2026,Kitale,Milk,Dairy,5,65,Cash,C0195
+R10091,01/10/2026,Kakuma Town,Milk,Dairy,2,65,M-Pesa,
+R10092,01/10/2026,Kitale,Wheat flour,Grains,2,190,Cash,
+R10093,01/10/2026,Kitale,Water,Drinks,2,50,M-Pesa,
+R10094,01/10/2026,Kakuma Town,Soap,Household,5,85,mpesa,
+R10095,01/10/2026,Kakuma Town,Rice,Grains,2,290,Credit,C0051
+R10096,01/10/2026,Kakuma Town,Juice,Drinks,1,130,M-Pesa,
+R10097,01/10/2026,Kakuma Town,Butter,Dairy,3,250,Cash,C0259
+R10098,01/10/2026,Kakuma Town,Soap,Household,7,85,M-Pesa,C0147
+R10099,01/10/2026,Kitale,Soda,Drinks,-1,70,M-Pesa,
+R10100,01/10/2026,Kakuma Town,Kale,Produce,5,30,M-Pesa,
+R10101,01/10/2026,Kitale,Eggs,Dairy,1,480,M-Pesa,C0300
+R10102,01/10/2026,Kitale,Juice,Drinks,3,130,M-Pesa,
+R10103,01/10/2026,Kitale,Tea leaves,Cooking,1,120,,
+R10104,01/10/2026,Kitale,Kale,Produce,4,27,Cash,
+R10105,01/10/2026,Kakuma Town,Sugar,Cooking,3,165,M-Pesa,C0071
+R10106,01/10/2026,Kakuma Town,Water,Drinks,4,50,Cash,C0189
+R10107,01/10/2026,Lodwar,Matches,Household,1,20,M-Pesa,
+R10108,02/10/2026,Kitale,Cooking oil,Cooking,4,320,Cash,
+R10109,02/10/2026,Kakuma Town,Milk,Dairy,2,65,M-Pesa,
+R10110,02/10/2026,Kakuma Town,Tea leaves,Cooking,3,120,M-Pesa,C0207
+R10111,02/10/2026,Kakuma Town,Wheat flour,Grains,4,190,M-Pesa,
+R10112,02/10/2026,Kitale,Soap,Household,2,85,M-Pesa,
+R10113,02/10/2026,Lodwar,Cooking oil,Cooking,2,320,M-Pesa,
+R10114,02/10/2026,Kitale,Soda,Drinks,4,70,M-Pesa,
+R10115,02/10/2026,Kitale,Water,Drinks,3,50,Card,C0248
+R10116,02/10/2026,Kakuma Town,Salt,Cooking,2,40,mpesa,C0195
+R10117,02/10/2026,Lodwar,Rice,Grains,4,290,Card,
+R10118,02/10/2026,Kakuma Town,Water,Drinks,1,50,M-Pesa,
+R10119,02/10/2026,Lodwar,Water,Drinks,3,50,M-Pesa,
+R10120,02/10/2026,Kakuma Town,Salt,Cooking,4,36,Cash,C0141
+R10121,02/10/2026,Lodwar,Onions,Produce,2,100,Cash,
+R10122,02/10/2026,Kakuma Town,Wheat flour,Grains,3,190,M-Pesa,
+R10122,02/10/2026,Kakuma Town,Wheat flour,Grains,3,190,M-Pesa,
+R10123,02/10/2026,Kitale,Maize flour,Grains,4,180,Cash,C0200
+R10124,02/10/2026,Lodwar,Maize flour,Grains,2,180,Cash,C0253
+R10125,02/10/2026,Kitale,Tomatoes,Produce,3,90,M-Pesa,C0300
+R10126,02/10/2026,Kakuma Town,Water,Drinks,4,50,M-Pesa,
+R10127,02/10/2026,Kakuma Town,Sugar,Cooking,3,165,M-Pesa,
+R10128,02/10/2026,Kakuma Town,Kale,Produce,1,30,Cash,
+R10129,02/10/2026,Kitale,Tea leaves,Cooking,3,120,Cash,
+R10130,02/10/2026,Lodwar,Milk,Dairy,2,65,Cash,C0300
+R10131,02/10/2026,Kitale,Maize flour,Grains,3,180,Cash,
+R10132,02/10/2026,Lodwar,Detergent,Household,1,270,M-Pesa,C0076
+R10133,02/10/2026,Kakuma Town,Soda,Drinks,4,63,Card,
+R10134,02/10/2026,kakuma town,Salt,Cooking,3,40,M-Pesa,
+R10135,02/10/2026,Kakuma Town,Milk,dairy,7,58,Cash,
+R10136,02/10/2026,Kakuma Town,Matches,Household,1,20,Cash,C0297
+R10137,02/10/2026,Lodwar,Maize flour,Grains,1,180,Credit,
+R10138,02/10/2026,Kitale,Maize flour,Grains,1,180,Cash,C0200
+R10139,02/10/2026,Kitale,Onions,Produce,2,100,Cash,C0053
+R10140,02/10/2026,Kitale,Wheat flour,Grains,2,190,M-Pesa,C0102
+R10141,02/10/2026,Kitale,Water,Drinks,2,50,Cash,
+R10142,02/10/2026,Lodwar,Eggs,Dairy,3,480,Cash,
+R10143,02/10/2026,Kakuma Town,Water,Drinks,1,50,Cash,C0280
+R10144,02/10/2026,Lodwar,Eggs,Dairy,6,480,Credit,C0092
+R10145,02/10/2026,Kitale,Butter,Dairy,2,250,M-Pesa,C0187
+R10146,02/10/2026,Lodwar,Water,Drinks,2,50,M-Pesa,
+R10147,02/10/2026,Kakuma Town,Water,Drinks,3,,M-Pesa,C0211
+R10148,02/10/2026,Kakuma Town,Cooking oil,Cooking,1,288,Cash,
+R10149,02/10/2026,Kitale,Onions,Produce,1,100,M-Pesa,
+R10150,02/10/2026,Kakuma Town,Tea leaves,Cooking,2,120,Mpesa,C0145
+R10151,02/10/2026,Kitale,Rice,Grains,3,290,Cash,
+R10152,02/10/2026,Kakuma Town,Water,Drinks,-1,50,Cash,
+R10153,02/10/2026,Kitale,Rice,Grains,3,290,Cash,C0095
+R10154,02/10/2026,Lodwar,Water,Drinks,2,45,M-Pesa,C0147
+R10155,02/10/2026,KITALE,Onions,Produce,3,90,Cash,C0236
+R10156,02/10/2026,Kakuma Town,Sugar,Cooking,4,165,,
+R10157,02/10/2026,Kitale,Soap,Household,1,85,Card,C0092
+R10158,02/10/2026,Kitale,Tea leaves,Cooking,2,120,Cash,
+R10159,02/10/2026,LODWAR,Detergent,Household,5,270,Cash,
+R10160,02/10/2026,Lodwar,Cooking oil,Cooking,3,320,M-Pesa,C0287
+R10161,02/10/2026,Kitale,Kale,Produce,2,30,Cash,C0168
+R10162,02/10/2026,Kitale,Milk,Dairy,3,58,Cash,C0113
+R10163,02/10/2026,Kitale,Cooking oil,Cooking,2,320,Card,
+R10164,02/10/2026,Kakuma Town,Tea leaves,Cooking,4,120,Cash,C0293
+R10165,02/10/2026,Lodwar,Milk,Dairy,2,65,Cash,
+R10166,02/10/2026,Kitale,Onions,Produce,8,100,Cash,
+R10167,02/10/2026,Kitale,Soda,Drinks,2,70,Cash,
+R10168,02/10/2026,Kakuma Town,Onions,Produce,3,100,Card,
+R10169,02/10/2026,Lodwar,Kale,Produce,2,30,M-Pesa,
+R10170,02/10/2026,Kakuma Town,Cooking oil,Cooking,3,288,Cash,C0222
+R10171,02/10/2026,Kakuma Town,Milk,Dairy,3,65,Cash,C0029
+R10172,02/10/2026,Kitale,Sugar,Cooking,2,165,M-Pesa,C0011
+R10173,02/10/2026,Kakuma Town,Soap,Household,3,85,M-Pesa,
+R10174,02/10/2026,Lodwar,Wheat flour,Grains,5,190,Cash,
+R10175,02/10/2026,KAKUMA TOWN,Juice,Drinks,-1,130,M-Pesa,
+R10176,02/10/2026,Lodwar,Milk,Dairy,3,65,mpesa,C0122
+R10177,02/10/2026,Kitale,Maize flour,Grains,3,180,M-Pesa,
+R10178,02/10/2026,Lodwar,Water,Drinks,3,50,Cash,C0004
+R10179,02/10/2026,Kakuma Town,Salt,Cooking,,36,M-Pesa,
+R10180,02/10/2026,Kitale,Milk,Dairy,3,58,M-Pesa,
+R10181,02/10/2026,Kakuma Town,Eggs,Dairy,6,480,M-Pesa,C0090
+R10182,02/10/2026,Kakuma Town,Wheat flour,Grains,-1,190,Cash,C0147
+R10183,02/10/2026,KAKUMA TOWN,Tomatoes,Produce,6,90,M-Pesa,
+R10184,02/10/2026,Kitale,Maize flour,Grains,4,162,M-Pesa,C0035
+R10185,02/10/2026,KAKUMA TOWN,Tea leaves,Cooking,2,108,Cash,
+R10186,02/10/2026,Kitale,Soda,Drinks,2,70,Mpesa,
+R10187,02/10/2026,KAKUMA TOWN,Detergent,Household,2,270,Cash,
+R10188,02/10/2026,Kitale,Milk,Dairy,,65,M-Pesa,
+R10189,02/10/2026,KITALE,Eggs,Dairy,3,480,Cash,C0165
+R10190,02/10/2026,Lodwar,Cooking oil,Cooking,4,288,M-Pesa,C0119
+R10191,02/10/2026,Kakuma Town,Maize flour,Grains,1,180,M-Pesa,
+R10192,02/10/2026,Kitale,Cooking oil,Cooking,2,288,Cash,C0150
+R10193,02/10/2026,LODWAR,Water,Drinks,3,50,M-Pesa,
+R10194,02/10/2026,Lodwar,Tomatoes,Produce,2,90,Cash,C0018
+R10195,02/10/2026,Kakuma Town,Soda,Drinks,1,70,Cash,C0004
+R10196,02/10/2026,Kakuma Town,Soda,Drinks,3,70,Cash,C0229
+R10197,02/10/2026,kakuma town,Water,Drinks,-1,50,Cash,
+R10198,02/10/2026,Kakuma Town,Wheat flour,Grains,2,190,Cash,
+R10199,02/10/2026,Kitale,Wheat flour,Grains,2,190,Card,C0138
+R10200,02/10/2026,Lodwar,Sugar,Cooking,2,165,Cash,
+R10201,02/10/2026,Kitale,Water,Drinks,3,50,Cash,C0155
+R10202,02/10/2026,Kitale,Butter,Dairy,2,250,M-Pesa,
+R10203,02/10/2026,Kakuma Town,Wheat flour,Grains,2,190,Cash,C0319
+R10204,02/10/2026,Kakuma Town,Juice,Drinks,3,130,Card,
+R10205,02/10/2026,Kakuma Town,Kale,Produce,,30,Card,
+R10206,02/10/2026,Kakuma Town,Kale,Produce,1,30,Card,
+R10207,02/10/2026,Kakuma Town,Soda,Drinks,4,70,Cash,C0304
+R10208,02/10/2026,Kakuma Town,Soap,Household,2,85,Cash,C0202
+R10209,02/10/2026,Kitale,Maize flour,Grains,3,180,Credit,C0201
+R10210,02/10/2026,Kakuma Town,Water,Drinks,2,50,Cash,
+R10211,02/10/2026,Kakuma Town,Sugar,Cooking,4,TBC,M-Pesa,
+R10212,02/10/2026,KAKUMA TOWN,Salt,Cooking,2,40,M-Pesa,C0288
+R10213,02/10/2026,Kitale,Sugar,Cooking,2,165,M-Pesa,
+R10214,02/10/2026,Kakuma Town,Sugar,Cooking,2,165,M-Pesa,C0254
+R10215,02/10/2026,Lodwar,Salt,Cooking,2,40,M-Pesa,C0200
+R10216,03/10/2026,Kitale,Juice,Drinks,1,130,,C0296
+R10217,03/10/2026,Lodwar,Sugar,Cooking,2,165,M-Pesa,C0040
+R10218,03/10/2026,Kitale,Wheat flour,Grains,5,190,M-Pesa,
+R10219,03/10/2026,Kakuma Town,Milk,Dairy,1,65,M-Pesa,C0135
+R10220,03/10/2026,Kakuma Town,Water,Drinks,1,50,Cash,
+R10221,03/10/2026,Kitale,Water,Drinks,2,50,Cash,
+R10222,03/10/2026,Kitale,Water,Drinks,2,50,M-Pesa,
+R10223,03/10/2026,Lodwar,Maize flour,Grains,1,180,Cash,
+R10224,03/10/2026,Kitale,Milk,Dairy,3,65,Cash,
+R10225,03/10/2026,Lodwar,Rice,Grains,3,261,Cash,
+R10226,03/10/2026,Kitale,Rice,Grains,2,290,Cash,
+R10227,03/10/2026,Kitale,Soda,Drinks,2,70,M-Pesa,C0081
+R10228,03/10/2026,Kitale,Soda,Drinks,3,70,,C0003
+R10229,03/10/2026,Kitale,Kale,Produce,4,30,,C0073
+R10230,03/10/2026,Kitale,Tea leaves,Cooking,2,120,Cash,C0314
+R10231,03/10/2026,Lodwar,Water,Drinks,4,50,Credit,C0096
+R10232,03/10/2026,Kakuma Town,Sugar,Cooking,2,148,M-Pesa,
+R10233,03/10/2026,Kakuma Town,Tea leaves,Cooking,1,120,M-PESA,
+R10234,03/10/2026,Kakuma Town,Rice,Grains,3,290,Cash,C0133
+R10235,03/10/2026,Kitale,Soda,Drinks,1,70,Mpesa,C0044
+R10236,03/10/2026,Lodwar,Water,Drinks,2,50,Cash,C0010
+R10237,03/10/2026,Kakuma Town,Eggs,Dairy,3,480,,
+R10238,03/10/2026,Kakuma Town,Onions,Produce,4,100,Credit,
+R10239,03/10/2026,Kitale,Detergent,Household,2,270,Card,
+R10240,03/10/2026,Lodwar,Milk,Dairy,1,65,Cash,C0208
+R10241,03/10/2026,Kitale,Sugar,Cooking,1,165,M-Pesa,C0219
+R10242,03/10/2026,Lodwar,Tea leaves,Cooking,3,120,mpesa,
+R10243,03/10/2026,Lodwar,Water,Drinks,2,50,M-Pesa,C0156
+R10244,03/10/2026,Kitale,Wheat flour,Grains,2,190,M-Pesa,C0188
+R10245,03/10/2026,Lodwar,Sugar,Cooking,1,165,Cash,
+R10246,03/10/2026,Kakuma Town,Wheat flour,Grains,2,190,M-Pesa,C0007
+R10247,03/10/2026,Lodwar,Maize flour,Grains,3,180,M-Pesa,C0186
+R10248,03/10/2026,Kakuma Town,Soap,HOUSEHOLD,3,85,M-Pesa,C0112
+R10249,03/10/2026,Kakuma Town,Rice,Grains,3,290,,
+R10250,03/10/2026,kakuma town,Cooking oil,Cooking,3,320,Credit,
+R10251,03/10/2026,Kakuma Town,Sugar,Cooking,1,165,Cash,C0223
+R10252,03/10/2026,Kitale,Water,Drinks,3,50,Card,
+R10253,03/10/2026,Kitale,Tomatoes,Produce,2,90,Cash,C0223
+R10254,03/10/2026,Kakuma Town,Sugar,Cooking,2,165,Cash,
+R10255,03/10/2026,KAKUMA TOWN,Soda,Drinks,2,70,M-Pesa,C0300
+R10256,03/10/2026,Lodwar,Detergent,Household,3,270,Card,
+R10257,03/10/2026,Kakuma Town,Soap,Household,3,85,Cash,C0221
+R10258,03/10/2026,Kakuma Town,Sugar,Cooking,5,165,Cash,
+R10259,03/10/2026,Kitale,Maize flour,Grains,-2,180,Cash,
+R10260,03/10/2026,Kitale,Cooking oil,Cooking,2,320,Cash,
+R10261,03/10/2026,Lodwar,Cooking oil,Cooking,2,320,M-Pesa,
+R10262,03/10/2026,Kakuma Town,Tomatoes,Produce,2,90,M-Pesa,
+R10263,03/10/2026,Kakuma Town,Rice,Grains,2,290,Credit,
+R10264,03/10/2026,Kakuma Town,Matches,Household,3,20,M-Pesa,C0137
+R10265,03/10/2026,Lodwar,Rice,Grains,1,261,Cash,
+R10266,03/10/2026,Lodwar,Milk,Dairy,3,65,Cash,C0252
+R10267,03/10/2026,Kitale,Soda,Drinks,3,70,Card,
+R10268,03/10/2026,Lodwar,Eggs,Dairy,1,480,Cash,C0008
+R10269,03/10/2026,Lodwar,Wheat flour,Grains,3,190,,
+R10270,03/10/2026,Kakuma Town,Milk,Dairy,6,65,Cash,C0269
+R10271,03/10/2026,Kitale,Kale,Produce,2,30,M-Pesa,
+R10272,03/10/2026,Lodwar,Maize flour,Grains,2,180,Card,
+R10273,03/10/2026,Kakuma Town,Milk,Dairy,3,65,mpesa,C0117
+R10274,03/10/2026,Kakuma Town,Sugar,COOKING,5,165,M-Pesa,C0020
+R10275,03/10/2026,Kakuma Town,Cooking oil,COOKING,2,320,Credit,
+R10276,03/10/2026,Kitale,Detergent,Household,,270,Cash,
+R10277,03/10/2026,Kitale,Maize flour,Grains,1,180,Cash,C0183
+R10278,03/10/2026,Kakuma Town,Cooking oil,Cooking,3,320,Card,
+R10279,03/10/2026,Lodwar,Water,Drinks,2,50,Cash,
+R10280,03/10/2026,Lodwar,Onions,Produce,3,100,,
+R10281,03/10/2026,Kakuma Town,Matches,Household,1,20,M-Pesa,
+R10282,03/10/2026,kakuma town,Soda,Drinks,2,70,Cash,
+R10283,03/10/2026,Kitale,Sugar,Cooking,3,165,Cash,C0064
+R10284,03/10/2026,Kakuma Town,Soap,Household,2,76,Cash,
+R10285,03/10/2026,Kakuma Town,Wheat flour,Grains,4,190,M-Pesa,C0041
+R10286,03/10/2026,Kitale,Onions,Produce,1,100,Cash,C0318
+R10287,03/10/2026,Kitale,Onions,Produce,5,100,M-Pesa,C0032
+R10288,03/10/2026,Kakuma Town,Soda,Drinks,3,70,Cash,C0186
+R10289,03/10/2026,Kakuma Town,Wheat flour,Grains,1,190,M-Pesa,
+R10290,03/10/2026,Kakuma Town,Milk,Dairy,3,65,M-Pesa,
+R10291,03/10/2026,Lodwar,Wheat flour,Grains,4,190,M-Pesa,C0131
+R10292,03/10/2026,Lodwar,Detergent,Household,4,270,M-Pesa,
+R10293,03/10/2026,Kitale,Sugar,Cooking,2,165,,
+R10294,03/10/2026,Kitale,Matches,Household,1,20,Card,
+R10295,03/10/2026,Lodwar,Tea leaves,Cooking,2,120,Cash,C0049
+R10296,03/10/2026,Kakuma Town,Soda,Drinks,5,63,M-Pesa,
+R10297,03/10/2026,Kitale,Rice,Grains,1,290,M-Pesa,C0242
+R10298,03/10/2026,Kitale,Maize flour,Grains,1,180,M-Pesa,
+R10299,03/10/2026,Kakuma Town,Kale,Produce,3,30,Cash,C0311
+R10300,03/10/2026,Kakuma Town,Soda,Drinks,4,70,Cash,C0198
+R10301,03/10/2026,Kitale,Eggs,Dairy,7,432,M-Pesa,
+R10302,03/10/2026,Kakuma Town,Cooking oil,Cooking,2,,M-Pesa,C0063
+R10303,03/10/2026,Kitale,Cooking oil,Cooking,3,320,Mpesa,
+R10304,03/10/2026,Lodwar,Tomatoes,Produce,4,90,Cash,
+R10305,03/10/2026,Lodwar,Salt,Cooking,4,40,Cash,C0170
+R10306,03/10/2026,Kakuma Town,Tomatoes,Produce,4,90,M-PESA,
+R10307,03/10/2026,Lodwar,Tomatoes,Produce,3,90,M-Pesa,C0110
+R10308,03/10/2026,Kitale,Milk,Dairy,3,65,Cash,C0284
+R10309,03/10/2026,Lodwar,Rice,Grains,4,290,Cash,C0049
+R10310,03/10/2026,Kitale,Juice,Drinks,4,130,Cash,
+R10311,03/10/2026,Kakuma Town,Eggs,Dairy,2,480,Cash,
+R10312,03/10/2026,Kakuma Town,Soap,Household,3,85,M-Pesa,C0034
+R10313,03/10/2026,Kitale,Sugar,Cooking,1,165,Cash,
+R10314,03/10/2026,Kakuma Town,Sugar,Cooking,2,165,Cash,
+R10315,03/10/2026,Kakuma Town,Water,Drinks,5,50,M-Pesa,C0267
+R10316,03/10/2026,Kakuma Town,Eggs,Dairy,2,480,Cash,C0175
+R10317,03/10/2026,Kakuma Town,Wheat flour,Grains,2,190,Credit,C0216
+R10318,03/10/2026,Lodwar,Onions,Produce,3,100,Cash,C0277
+R10319,03/10/2026,Kitale,Soda,Drinks,3,70,Cash,
+R10320,03/10/2026,Lodwar,Soda,Drinks,1,70,Cash,
+R10321,03/10/2026,Kitale,Water,Drinks,1,50,Cash,
+R10322,03/10/2026,Lodwar,Milk,Dairy,2,65,Cash,C0239
+R10323,03/10/2026,Kitale,Milk,Dairy,3,65,mpesa,
+R10324,03/10/2026,Lodwar,Water,Drinks,5,50,M-Pesa,C0053
+R10325,03/10/2026,Kitale,Butter,Dairy,2,250,Cash,C0120
+R10326,03/10/2026,Lodwar,Soda,Drinks,3,70,Cash,C0298
+R10327,03/10/2026,Lodwar,Wheat flour,Grains,5,171,M-Pesa,C0018
+R10328,03/10/2026,Kakuma Town,Wheat flour,Grains,3,190,M-Pesa,
+R10329,03/10/2026,Kakuma Town,Rice,Grains,3,261,Cash,
+R10330,03/10/2026,Lodwar,Water,Drinks,3,50,Cash,C0093
+R10331,03/10/2026,Kakuma Town,Eggs,Dairy,-1,480,Cash,
+R10332,03/10/2026,Kakuma Town,Rice,Grains,2,261,Cash,C0192
+R10333,03/10/2026,Kakuma Town,Juice,Drinks,2,130,Cash,
+R10334,03/10/2026,Lodwar,Milk,Dairy,2,65,M-Pesa,
+R10335,03/10/2026,kitale,Eggs,Dairy,2,480,Cash,
+R10336,03/10/2026,Lodwar,Water,Drinks,3,50,Cash,C0163
+R10337,03/10/2026,Lodwar,Eggs,Dairy,3,480,M-Pesa,C0073
+R10338,03/10/2026,Kakuma Town,Water,Drinks,4,50,Cash,
+R10339,03/10/2026,Lodwar,Cooking oil,Cooking,3,,M-Pesa,
+R10340,03/10/2026,Kakuma Town,Salt,Cooking,3,40,Card,C0197
+R10341,03/10/2026,Kitale,Maize flour,Grains,6,180,Cash,C0238
+R10342,03/10/2026,Kakuma Town,Soap,Household,4,76,Credit,C0012
+R10342,03/10/2026,Kakuma Town,Soap,Household,4,76,Credit,C0012
+R10343,03/10/2026,Lodwar,Eggs,Dairy,1,480,M-Pesa,C0307
+R10344,03/10/2026,Kakuma Town,Cooking oil,Cooking,3,320,Card,
+R10345,03/10/2026,Kakuma Town,Maize flour,Grains,1,180,M-Pesa,
+R10346,03/10/2026,Kakuma Town,Milk,Dairy,3,65,Cash,C0080
+R10347,03/10/2026,Kakuma Town,Detergent,Household,1,270,Cash,C0307
+R10348,03/10/2026,Lodwar,Soda,Drinks,4,70,Cash,
+R10349,03/10/2026,Kakuma Town,Soda,Drinks,1,70,M-Pesa,
+R10350,03/10/2026,Kitale,Salt,Cooking,2,40,Cash,
+R10351,03/10/2026,Kakuma Town,Matches,Household,2,20,Card,C0030
+R10352,03/10/2026,Kitale,Salt,Cooking,4,40,Cash,
+R10353,03/10/2026,Kitale,Soap,Household,2,85,Card,
+R10354,03/10/2026,kitale,Salt,Cooking,3,40,Cash,C0012
+R10355,03/10/2026,Kakuma Town,Juice,Drinks,1,130,M-Pesa,
+R10356,03/10/2026,Lodwar,Detergent,Household,3,270,Cash,C0140
+R10357,03/10/2026,Kakuma Town,Soap,Household,3,85,Cash,C0180
+R10358,03/10/2026,Kitale,Matches,Household,2,20,Card,C0100
+R10359,03/10/2026,Kakuma Town,Juice,Drinks,3,130,Cash,
+R10360,03/10/2026,Kitale,Salt,Cooking,4,40,Cash,C0299
+R10361,03/10/2026,Kitale,Milk,Dairy,2,65,Cash,
+R10362,03/10/2026,Kakuma Town,Water,Drinks,1,50,Cash,C0313
+R10363,03/10/2026,Kakuma Town,Soda,Drinks,2,70,Cash,
+R10364,04/10/2026,Kakuma Town,Eggs,Dairy,4,432,Cash,C0156
+R10365,04/10/2026,Kakuma Town,Milk,Dairy,2,65,Cash,
+R10366,04/10/2026,Lodwar,Maize flour,Grains,1,180,Cash,
+R10367,04/10/2026,Kitale,Sugar,Cooking,3,165,M-Pesa,C0123
+R10368,04/10/2026,Kakuma Town,Kale,Produce,3,30,Cash,C0017
+R10369,04/10/2026,Kakuma Town,Detergent,Household,1,270,Cash,C0319
+R10370,04/10/2026,LODWAR,Juice,drinks,2,130,M-Pesa,C0247
+R10371,04/10/2026,Kakuma Town,Tomatoes,Produce,4,90,M-Pesa,
+R10372,04/10/2026,Kitale,Detergent,Household,3,270,M-Pesa,C0185
+R10373,04/10/2026,Lodwar,Salt,Cooking,1,40,M-Pesa,C0131
+R10374,04/10/2026,Lodwar,Soda,Drinks,4,70,Cash,C0073
+R10375,04/10/2026,Kakuma Town,Kale,Produce,2,30,Cash,
+R10376,04/10/2026,Kakuma Town,Eggs,Dairy,1,480,Card,
+R10377,04/10/2026,Lodwar,Wheat flour,Grains,6,190,Credit,C0313
+R10378,04/10/2026,Lodwar,Soda,Drinks,3,70,,C0150
+R10379,04/10/2026,Kakuma Town,Cooking oil,Cooking,3,320,Cash,
+R10380,04/10/2026,Kitale,Salt,Cooking,1,40,Card,
+R10381,04/10/2026,Kakuma Town,Soda,Drinks,4,70,Cash,C0225
+R10382,04/10/2026,Kakuma Town,Tomatoes,Produce,2,90,Cash,C0185
+R10383,04/10/2026,Lodwar,Cooking oil,Cooking,2,320,M-Pesa,
+R10384,04/10/2026,Kakuma Town,Milk,Dairy,2,65,Cash,
+R10385,04/10/2026,Kitale,Matches,Household,5,20,Card,
+R10386,04/10/2026,Kakuma Town,Maize flour,Grains,7,180,Cash,C0268
+R10387,04/10/2026,Kakuma Town,Maize flour,Grains,4,180,Cash,
+R10388,04/10/2026,Kakuma Town,Onions,Produce,4,100,M-Pesa,C0195
+R10389,04/10/2026,Lodwar,Onions,Produce,2,100,Cash,C0279
+R10390,04/10/2026,Lodwar,Milk,Dairy,1,65,Cash,C0307
+R10391,04/10/2026,Kakuma Town,Tomatoes,Produce,2,90,M-Pesa,
+R10392,04/10/2026,Kakuma Town,Soda,Drinks,3,63,Mpesa,
+R10393,04/10/2026,Kitale,Salt,Cooking,1,40,M-Pesa,
+R10394,04/10/2026,Lodwar,Salt,Cooking,3,40,Cash,C0270
+R10395,04/10/2026,Kakuma Town,Kale,Produce,4,30,M-Pesa,C0260
+R10396,04/10/2026,Kitale,Soap,Household,2,85,M-Pesa,C0125
+R10396,04/10/2026,Kitale,Soap,Household,2,85,M-Pesa,C0125
+R10397,04/10/2026,Kakuma Town,Salt,Cooking,2,40,M-Pesa,C0221
+R10398,04/10/2026,Kakuma Town,Salt,Cooking,1,40,M-Pesa,
+R10399,04/10/2026,Kitale,Soda,Drinks,4,70,Cash,
+R10400,04/10/2026,Lodwar,Cooking oil,Cooking,2,320,Credit,
+R10401,04/10/2026,Lodwar,Salt,Cooking,3,40,M-Pesa,C0315
+R10402,04/10/2026,Kakuma Town,Cooking oil,Cooking,3,320,M-Pesa,
+R10403,04/10/2026,Kakuma Town,Onions,Produce,2,100,M-Pesa,
+R10404,04/10/2026,Kitale,Wheat flour,Grains,4,190,M-Pesa,
+R10405,04/10/2026,Lodwar,Sugar,Cooking,1,165,Card,C0086
+R10406,04/10/2026,Kitale,Cooking oil,Cooking,2,320,Mpesa,
+R10407,04/10/2026,Kitale,Tea leaves,Cooking,3,120,Cash,
+R10408,04/10/2026,Kakuma Town,Butter,Dairy,2,250,Cash,
+R10408,04/10/2026,Kakuma Town,Butter,Dairy,2,250,Cash,
+R10409,04/10/2026,Kitale,Soap,Household,3,85,mpesa,C0209
+R10410,04/10/2026,Lodwar,Sugar,Cooking,4,165,Card,
+R10411,04/10/2026,Lodwar,Maize flour,Grains,3,162,Cash,C0098
+R10412,04/10/2026,Kakuma Town,Maize flour,Grains,3,180,Cash,C0272
+R10413,04/10/2026,Lodwar,Milk,Dairy,3,65,Credit,C0115
+R10414,04/10/2026,Kitale,Maize flour,Grains,3,,Cash,
+R10415,04/10/2026,Lodwar,Soda,Drinks,2,63,Cash,
+R10416,04/10/2026,Kitale,Cooking oil,Cooking,1,320,Card,C0205
+R10417,04/10/2026,Lodwar,Detergent,Household,3,270,Cash,C0137
+R10418,04/10/2026,Kakuma Town,Detergent,Household,6,270,Cash,C0219
+R10419,04/10/2026,Kakuma Town,Eggs,Dairy,2,480,Cash,
+R10420,04/10/2026,Kitale,Sugar,Cooking,3,165,M-Pesa,C0018
+R10421,04/10/2026,Kakuma Town,Tea leaves,cooking,4,120,M-Pesa,C0097
+R10422,04/10/2026,Kakuma Town,Wheat flour,Grains,3,190,M-Pesa,
+R10423,04/10/2026,Kitale,Tea leaves,Cooking,3,120,M-Pesa,C0094
+R10424,04/10/2026,Kitale,Soda,Drinks,4,70,M-Pesa,C0123
+R10425,04/10/2026,Kitale,Soda,Drinks,3,70,Mpesa,C0238
+R10426,04/10/2026,Lodwar,Tomatoes,Produce,2,81,,
+R10427,04/10/2026,Kakuma Town,Milk,Dairy,1,65,Cash,
+R10428,04/10/2026,Kakuma Town,Maize flour,Grains,1,180,M-Pesa,C0241
+R10429,04/10/2026,Kitale,Eggs,Dairy,1,480,M-Pesa,C0101
+R10430,04/10/2026,Kitale,Sugar,Cooking,1,165,M-Pesa,C0225
+R10431,04/10/2026,Kakuma Town,Onions,Produce,4,100,M-Pesa,C0265
+R10432,04/10/2026,Kitale,Soap,Household,3,85,M-Pesa,C0280
+R10433,04/10/2026,Kakuma Town,Onions,Produce,2,100,M-Pesa,
+R10434,04/10/2026,Kakuma Town,Kale,Produce,5,30,Cash,
+R10435,04/10/2026,Lodwar,Maize flour,Grains,2,180,Cash,C0030
+R10436,04/10/2026,Kakuma Town,Juice,Drinks,3,130,Credit,C0226
+R10437,04/10/2026,Kitale,Water,Drinks,3,50,Cash,
+R10438,04/10/2026,Kakuma Town,Matches,Household,2,20,Cash,C0012
+R10439,04/10/2026,Kakuma Town,Tea leaves,Cooking,2,120,Cash,
+R10440,04/10/2026,Lodwar,Wheat flour,Grains,3,190,Card,C0214
+R10441,04/10/2026,Kakuma Town,Soap,Household,2,85,M-Pesa,
+R10442,04/10/2026,Kakuma Town,Tea leaves,Cooking,4,120,Card,
+R10443,04/10/2026,Lodwar,Soda,Drinks,4,70,Cash,
+R10444,04/10/2026,Lodwar,Water,Drinks,2,50,Cash,C0258
+R10445,04/10/2026,Lodwar,Eggs,Dairy,3,480,Cash,
+R10446,04/10/2026,Kitale,Milk,Dairy,2,65,M-Pesa,C0093
+R10447,04/10/2026,Kakuma Town,Tea leaves,Cooking,5,120,M-Pesa,
+R10448,04/10/2026,Kitale,Sugar,Cooking,2,165,M-PESA,
+R10449,04/10/2026,Lodwar,Soda,Drinks,4,70,Cash,C0100
+R10450,04/10/2026,Kakuma Town,Juice,Drinks,1,130,M-Pesa,C0116
+R10451,04/10/2026,Kakuma Town,Soap,Household,2,85,M-Pesa,
+R10452,04/10/2026,Kitale,Juice,Drinks,3,130,Credit,C0244
+R10453,04/10/2026,Lodwar,Cooking oil,Cooking,1,320,Cash,
+R10454,04/10/2026,Lodwar,Kale,Produce,4,30,M-Pesa,
+R10455,04/10/2026,Kitale,Sugar,Cooking,4,165,Cash,C0238
+R10456,04/10/2026,Lodwar,Sugar,Cooking,2,165,M-Pesa,C0307
+R10457,04/10/2026,Kitale,Butter,Dairy,1,250,Mpesa,
+R10457,04/10/2026,Kitale,Butter,Dairy,1,250,Mpesa,
+R10458,04/10/2026,Kakuma Town,Maize flour,Grains,2,180,Cash,
+R10459,04/10/2026,Lodwar,Maize flour,Grains,7,180,Cash,
+R10460,04/10/2026,Lodwar,Butter,Dairy,3,225,Cash,
+R10461,04/10/2026,Kitale,Soap,Household,-1,85,Cash,
+R10462,04/10/2026,Kakuma Town,Milk,Dairy,1,65,Card,C0055
+R10463,04/10/2026,Lodwar,Soap,Household,1,85,Cash,
+R10464,04/10/2026,Lodwar,Matches,Household,3,20,M-Pesa,
+R10465,04/10/2026,Kakuma Town,Kale,Produce,1,30,Cash,C0238
+R10466,04/10/2026,Kakuma Town,Onions,Produce,2,100,Cash,
+R10467,04/10/2026,Kakuma Town,Detergent,Household,5,270,Cash,
+R10468,04/10/2026,Kitale,Soap,Household,1,85,Cash,
+R10469,04/10/2026,Kakuma Town,Water,Drinks,5,50,Card,
+R10470,04/10/2026,Kitale,Eggs,Dairy,3,480,Cash,
+R10471,04/10/2026,Lodwar,Butter,Dairy,2,250,M-Pesa,
+R10472,04/10/2026,Lodwar,Soda,Drinks,2,70,Credit,C0161
+R10473,04/10/2026,Kakuma Town,Sugar,Cooking,3,165,Cash,C0249
+R10474,04/10/2026,Kakuma Town,Kale,Produce,-1,30,M-Pesa,C0215
+R10475,04/10/2026,Kitale,Kale,produce,3,30,M-Pesa,
+R10476,04/10/2026,Kakuma Town,Matches,Household,1,20,Cash,C0174
+R10477,04/10/2026,Kitale,Kale,Produce,3,30,Cash,
+R10478,04/10/2026,Lodwar,Soda,Drinks,3,70,Credit,
+R10479,04/10/2026,LODWAR,Soap,Household,2,76,Card,
+R10480,04/10/2026,Lodwar,Wheat flour,Grains,3,190,Cash,
+R10481,04/10/2026,Kakuma Town,Sugar,Cooking,1,165,M-Pesa,
+R10482,04/10/2026,Lodwar,Soda,Drinks,2,70,Cash,
+R10483,04/10/2026,Kakuma Town,Water,Drinks,1,50,Cash,C0014
+R10484,04/10/2026,Lodwar,Matches,Household,2,20,M-Pesa,C0274
+R10485,04/10/2026,Lodwar,Soap,Household,2,85,M-Pesa,C0253
+R10486,04/10/2026,Kakuma Town,Soda,Drinks,3,70,M-Pesa,
+R10487,04/10/2026,Kakuma Town,Water,Drinks,1,50,M-Pesa,C0057
+R10488,04/10/2026,Kakuma Town,Wheat flour,Grains,2,190,M-Pesa,
+R10489,04/10/2026,Kitale,Sugar,Cooking,2,165,Cash,
+R10490,04/10/2026,Lodwar,Tea leaves,Cooking,3,120,M-Pesa,
+R10491,04/10/2026,Kakuma Town,Butter,Dairy,1,250,Cash,
+R10492,04/10/2026,Kitale,Matches,Household,3,18,M-Pesa,C0117
+R10493,04/10/2026,Lodwar,Tea leaves,Cooking,1,120,Cash,C0190
+R10494,04/10/2026,Kitale,Tomatoes,Produce,6,90,Cash,
+R10495,04/10/2026,Kitale,Soap,Household,3,85,M-Pesa,C0135
+R10496,04/10/2026,Kakuma Town,Sugar,Cooking,1,165,Cash,C0283
+R10497,04/10/2026,Kitale,Tomatoes,Produce,1,90,Cash,C0133
+R10498,04/10/2026,Kakuma Town,Sugar,Cooking,2,165,M-Pesa,
+R10499,04/10/2026,Lodwar,Soda,Drinks,1,70,Cash,C0235
+R10500,04/10/2026,Kakuma Town,Milk,Dairy,3,65,Cash,C0059
+R10501,04/10/2026,Kitale,Sugar,Cooking,2,165,M-Pesa,C0187
+R10502,04/10/2026,Kitale,Water,Drinks,3,,Cash,C0075
+R10503,04/10/2026,Kakuma Town,Juice,Drinks,4,130,Cash,
+R10504,04/10/2026,Lodwar,Sugar,Cooking,4,165,M-Pesa,
+R10505,04/10/2026,Kakuma Town,Water,Drinks,3,50,Cash,
+R10506,04/10/2026,KITALE,Butter,Dairy,3,250,Cash,C0200
+R10507,04/10/2026,Kakuma Town,Soda,Drinks,2,70,Cash,
+R10508,04/10/2026,Kakuma Town,Water,Drinks,1,50,Cash,C0071
+R10509,04/10/2026,Lodwar,Onions,Produce,1,100,Credit,
+R10510,04/10/2026,Kakuma Town,Soda,Drinks,2,70,M-Pesa,
+R10511,05/10/2026,Lodwar,Tea leaves,Cooking,2,120,M-Pesa,
+R10512,05/10/2026,Kakuma Town,Matches,Household,2,20,Credit,C0273
+R10513,05/10/2026,Lodwar,Cooking oil,Cooking,3,320,Cash,C0183
+R10514,05/10/2026,Kakuma Town,Sugar,Cooking,2,165,Cash,
+R10515,05/10/2026,Kitale,Juice,Drinks,4,130,Cash,
+R10516,05/10/2026,Lodwar,Sugar,COOKING,3,165,mpesa,
+R10517,05/10/2026,Kitale,Soda,Drinks,6,70,Cash,
+R10518,05/10/2026,Kakuma Town,Wheat flour,Grains,2,190,Cash,
+R10519,05/10/2026,Kakuma Town,Kale,Produce,4,30,Cash,
+R10520,05/10/2026,Lodwar,Cooking oil,Cooking,3,320,mpesa,
+R10521,05/10/2026,Lodwar,Detergent,Household,2,270,M-Pesa,
+R10522,05/10/2026,Kakuma Town,Tea leaves,Cooking,3,120,M-Pesa,
+R10523,05/10/2026,Kitale,Milk,Dairy,3,58,M-Pesa,C0226
+R10523,05/10/2026,Kitale,Milk,Dairy,3,58,M-Pesa,C0226
+R10524,05/10/2026,Kakuma Town,Sugar,Cooking,2,148,M-Pesa,
+R10525,05/10/2026,Kitale,Rice,Grains,4,290,Cash,C0247
+R10526,05/10/2026,Kakuma Town,Butter,Dairy,3,250,Cash,C0249
+R10527,05/10/2026,Lodwar,Soda,Drinks,1,70,Cash,
+R10528,05/10/2026,Lodwar,Cooking oil,Cooking,2,320,M-Pesa,
+R10529,05/10/2026,Kitale,Matches,Household,4,20,M-Pesa,
+R10530,05/10/2026,Kakuma Town,Tomatoes,Produce,3,90,mpesa,C0274
+R10531,05/10/2026,Lodwar,Rice,Grains,2,290,M-Pesa,C0037
+R10532,05/10/2026,Lodwar,Tomatoes,Produce,1,81,M-Pesa,C0203
+R10533,05/10/2026,Kitale,Maize flour,Grains,5,180,M-Pesa,C0225
+R10534,05/10/2026,Lodwar,Soda,Drinks,3,70,M-Pesa,
+R10535,05/10/2026,Kakuma Town,Tomatoes,Produce,2,90,Cash,
+R10536,05/10/2026,Kakuma Town,Rice,Grains,3,290,M-Pesa,
+R10537,05/10/2026,Kakuma Town,Sugar,Cooking,1,165,Cash,
+R10538,05/10/2026,Lodwar,Milk,Dairy,1,65,M-Pesa,C0045
+R10539,05/10/2026,Kitale,Detergent,Household,4,270,Credit,
+R10540,05/10/2026,Kakuma Town,Rice,Grains,3,261,Credit,C0082
+R10541,05/10/2026,Lodwar,Detergent,Household,3,270,Card,C0201
+R10542,05/10/2026,Kakuma Town,Onions,Produce,2,100,Card,C0229
+R10543,05/10/2026,Lodwar,Wheat flour,Grains,2,190,,
+R10544,05/10/2026,Kakuma Town,Onions,PRODUCE,3,100,M-Pesa,
+R10545,05/10/2026,Lodwar,Cooking oil,Cooking,2,320,Cash,C0100
+R10546,05/10/2026,Kakuma Town,Tomatoes,Produce,4,90,M-Pesa,
+R10547,05/10/2026,Lodwar,Juice,Drinks,4,130,M-Pesa,C0251
+R10548,05/10/2026,Lodwar,Rice,Grains,3,290,M-Pesa,C0186
+R10549,05/10/2026,Lodwar,Rice,Grains,4,290,Card,C0279
+R10550,05/10/2026,Kakuma Town,Juice,Drinks,3,130,Mpesa,C0311
+R10551,05/10/2026,Kakuma Town,Water,Drinks,1,50,M-Pesa,
+R10552,05/10/2026,Lodwar,Rice,Grains,3,,Cash,C0034
+R10553,05/10/2026,Kakuma Town,Soda,Drinks,4,70,Cash,C0310
+R10554,05/10/2026,Kitale,Juice,Drinks,3,130,M-Pesa,
+R10555,05/10/2026,Kakuma Town,Water,Drinks,1,50,M-Pesa,C0232
+R10556,05/10/2026,Kitale,Wheat flour,Grains,3,190,Cash,C0197
+R10557,05/10/2026,Kakuma Town,Tomatoes,Produce,1,90,M-Pesa,C0288
+R10558,05/10/2026,Lodwar,Milk,Dairy,2,65,M-Pesa,
+R10559,05/10/2026,Kakuma Town,Rice,Grains,5,290,Cash,C0312
+R10560,05/10/2026,Kitale,Butter,Dairy,8,250,Cash,
+R10561,05/10/2026,Kitale,Water,Drinks,4,50,M-Pesa,
+R10562,05/10/2026,Kitale,Salt,Cooking,3,40,Cash,
+R10563,05/10/2026,Kakuma Town,Soda,Drinks,2,70,M-Pesa,C0115
+R10564,05/10/2026,Lodwar,Soap,Household,5,85,Cash,
+R10565,05/10/2026,Lodwar,Water,DRINKS,3,,M-Pesa,C0042
+R10566,05/10/2026,Kitale,Maize flour,Grains,3,180,Cash,
+R10567,05/10/2026,Lodwar,Soda,Drinks,8,70,M-Pesa,C0133
+R10568,05/10/2026,Kitale,Cooking oil,Cooking,1,320,M-Pesa,
+R10569,05/10/2026,Lodwar,Salt,Cooking,2,40,M-Pesa,
+R10570,05/10/2026,lodwar,Maize flour,Grains,3,180,M-Pesa,C0071
+R10571,05/10/2026,Kakuma Town,Tomatoes,Produce,2,90,Cash,C0193
+R10572,05/10/2026,Lodwar,Sugar,Cooking,4,165,Cash,
+R10573,05/10/2026,kakuma town,Matches,Household,4,20,M-Pesa,C0243
+R10574,05/10/2026,Kitale,Sugar,Cooking,4,165,Cash,C0198
+R10575,05/10/2026,Kitale,Wheat flour,Grains,1,190,M-Pesa,
+R10576,05/10/2026,Kakuma Town,Water,Drinks,6,50,M-Pesa,C0259
+R10577,05/10/2026,Kitale,Milk,Dairy,1,65,Cash,C0138
+R10578,05/10/2026,Kakuma Town,Milk,Dairy,2,65,M-Pesa,C0316
+R10579,05/10/2026,Lodwar,Butter,Dairy,1,250,M-Pesa,C0287
+R10580,05/10/2026,Kitale,Water,Drinks,4,50,Cash,C0078
+R10581,05/10/2026,Lodwar,Matches,Household,2,20,Cash,
+R10582,05/10/2026,Lodwar,Onions,Produce,4,100,Mpesa,
+R10583,05/10/2026,Lodwar,Tea leaves,Cooking,4,120,M-Pesa,C0181
+R10584,05/10/2026,LODWAR,Milk,Dairy,1,65,M-Pesa,
+R10585,05/10/2026,Kakuma Town,Soap,household,1,,Cash,C0266
+R10586,05/10/2026,Kakuma Town,Kale,Produce,1,27,M-Pesa,C0129
+R10587,05/10/2026,Kakuma Town,Maize flour,Grains,3,180,mpesa,C0039
+R10588,05/10/2026,Kitale,Water,Drinks,3,50,M-Pesa,
+R10589,05/10/2026,Lodwar,Milk,Dairy,4,65,M-Pesa,
+R10590,05/10/2026,Kitale,Wheat flour,Grains,3,190,Mpesa,C0027
+R10591,05/10/2026,Lodwar,Rice,Grains,2,290,Cash,
+R10592,05/10/2026,Kakuma Town,Cooking oil,Cooking,3,320,M-Pesa,C0172
+R10593,05/10/2026,Kakuma Town,Detergent,Household,2,270,Mpesa,
+R10594,05/10/2026,Kitale,Soap,Household,4,85,Cash,
+R10595,05/10/2026,Lodwar,Maize flour,Grains,4,180,M-Pesa,
+R10596,05/10/2026,Kitale,Kale,Produce,2,30,Credit,C0254
+R10597,05/10/2026,Lodwar,Sugar,Cooking,4,165,M-Pesa,C0041
+R10598,05/10/2026,Kakuma Town,Cooking oil,Cooking,3,288,Cash,C0066
+R10599,05/10/2026,Kakuma Town,Eggs,Dairy,1,480,Cash,
+R10600,05/10/2026,Kitale,Detergent,Household,3,243,Cash,C0226
+R10601,05/10/2026,Kakuma Town,Detergent,Household,2,270,M-Pesa,
+R10602,05/10/2026,Lodwar,Soda,Drinks,1,70,Cash,C0155
+R10603,05/10/2026,Lodwar,Onions,Produce,3,100,M-PESA,
+R10604,05/10/2026,Kitale,Soda,Drinks,2,70,Cash,
+R10605,05/10/2026,Lodwar,Tomatoes,Produce,1,,M-Pesa,C0252
+R10606,05/10/2026,Lodwar,Rice,Grains,1,290,Cash,
+R10607,05/10/2026,Kitale,Rice,Grains,2,261,Card,
+R10608,05/10/2026,Lodwar,Water,Drinks,3,50,M-Pesa,
+R10609,05/10/2026,Kakuma Town,Eggs,Dairy,3,480,M-Pesa,
+R10610,05/10/2026,Kakuma Town,Soap,Household,3,85,Cash,
+R10611,05/10/2026,Kitale,Detergent,Household,2,270,Card,C0064
+R10612,06/10/2026,Kakuma Town,Tomatoes,produce,2,90,M-Pesa,C0016
+R10613,06/10/2026,kakuma town,Tomatoes,Produce,2,90,Credit,
+R10614,06/10/2026,Lodwar,Soda,Drinks,6,70,Card,
+R10615,06/10/2026,kakuma town,Butter,Dairy,3,250,M-Pesa,
+R10616,06/10/2026,Kakuma Town,Milk,Dairy,3,65,M-Pesa,
+R10617,06/10/2026,Kitale,Detergent,Household,2,270,M-Pesa,
+R10618,06/10/2026,Kitale,Cooking oil,Cooking,4,320,Mpesa,C0096
+R10619,06/10/2026,Kakuma Town,Milk,dairy,3,65,Cash,
+R10620,06/10/2026,Lodwar,Soap,Household,3,85,Cash,C0140
+R10621,06/10/2026,Lodwar,Water,Drinks,2,50,,
+R10622,06/10/2026,kakuma town,Sugar,Cooking,4,165,Cash,
+R10623,06/10/2026,Kitale,Onions,Produce,2,100,Cash,
+R10624,06/10/2026,Kakuma Town,Juice,Drinks,2,130,Cash,
+R10625,06/10/2026,Kakuma Town,Cooking oil,Cooking,3,320,Cash,C0280
+R10626,06/10/2026,Kakuma Town,Tea leaves,Cooking,6,120,Card,
+R10627,06/10/2026,Kakuma Town,Soda,Drinks,1,70,Cash,
+R10628,06/10/2026,Kakuma Town,Eggs,Dairy,6,480,M-Pesa,C0191
+R10629,06/10/2026,Kitale,Milk,Dairy,1,65,M-Pesa,C0006
+R10630,06/10/2026,Kakuma Town,Matches,Household,4,20,,
+R10631,06/10/2026,Lodwar,Water,Drinks,2,50,Cash,
+R10632,06/10/2026,Kitale,Eggs,Dairy,2,480,M-Pesa,
+R10633,06/10/2026,Lodwar,Juice,Drinks,1,130,M-Pesa,
+R10634,06/10/2026,Kakuma Town,Wheat flour,Grains,2,190,M-Pesa,
+R10635,06/10/2026,Lodwar,Tea leaves,Cooking,1,120,Cash,C0104
+R10636,06/10/2026,Kakuma Town,Milk,Dairy,1,65,Cash,
+R10636,06/10/2026,Kakuma Town,Milk,Dairy,1,65,Cash,
+R10637,06/10/2026,Kakuma Town,Detergent,Household,3,270,M-Pesa,C0069
+R10638,06/10/2026,Kitale,Maize flour,Grains,3,180,Cash,
+R10638,06/10/2026,Kitale,Maize flour,Grains,3,180,Cash,
+R10639,06/10/2026,Kitale,Wheat flour,Grains,3,190,M-Pesa,
+R10640,06/10/2026,Kakuma Town,Rice,Grains,2,290,M-Pesa,C0187
+R10641,06/10/2026,Kitale,Sugar,Cooking,3,148,Cash,C0295
+R10642,06/10/2026,KAKUMA TOWN,Tomatoes,Produce,3,90,Cash,C0029
+R10643,06/10/2026,Lodwar,Wheat flour,Grains,2,190,M-Pesa,
+R10644,06/10/2026,Kakuma Town,Water,Drinks,2,45,Cash,
+R10645,06/10/2026,Lodwar,Detergent,Household,4,270,Card,C0031
+R10646,06/10/2026,Kitale,Milk,Dairy,1,65,Cash,C0202
+R10647,06/10/2026,Kitale,Juice,Drinks,4,117,Cash,C0240
+R10648,06/10/2026,Lodwar,Maize flour,Grains,4,180,M-Pesa,C0179
+R10649,06/10/2026,Kitale,Soap,Household,3,85,Cash,
+R10650,06/10/2026,Kakuma Town,Butter,Dairy,2,225,Cash,
+R10651,06/10/2026,Kakuma Town,Eggs,Dairy,4,480,Cash,
+R10652,06/10/2026,Kitale,Wheat flour,Grains,3,190,Cash,
+R10653,06/10/2026,Lodwar,Soda,Drinks,2,70,Cash,
+R10654,06/10/2026,Kakuma Town,Maize flour,Grains,2,180,Card,
+R10655,06/10/2026,Kakuma Town,Tomatoes,Produce,3,90,M-Pesa,
+R10656,06/10/2026,Lodwar,Soda,Drinks,5,70,M-Pesa,
+R10657,06/10/2026,Kitale,Milk,Dairy,2,65,Cash,
+R10658,06/10/2026,Kitale,Water,Drinks,4,45,M-Pesa,C0081
+R10659,06/10/2026,Kitale,Tea leaves,Cooking,2,120,Credit,
+R10660,06/10/2026,Kitale,Tea leaves,Cooking,1,120,Cash,
+R10661,06/10/2026,Lodwar,Cooking oil,Cooking,3,320,Cash,
+R10662,06/10/2026,Kakuma Town,Onions,Produce,,100,M-Pesa,
+R10663,06/10/2026,Kitale,Onions,Produce,2,100,Cash,
+R10664,06/10/2026,Lodwar,Matches,Household,3,20,Cash,
+R10665,06/10/2026,Lodwar,Eggs,Dairy,4,480,M-Pesa,
+R10666,06/10/2026,Kitale,Juice,Drinks,3,130,,
+R10667,06/10/2026,KAKUMA TOWN,Salt,COOKING,2,40,M-Pesa,
+R10668,06/10/2026,Kakuma Town,Maize flour,Grains,2,180,Cash,C0012
+R10669,06/10/2026,Lodwar,Eggs,Dairy,2,432,M-Pesa,
+R10670,06/10/2026,Lodwar,Soda,Drinks,7,70,M-Pesa,
+R10671,06/10/2026,Kitale,Milk,Dairy,1,65,Cash,
+R10672,06/10/2026,Lodwar,Tomatoes,Produce,1,90,M-Pesa,C0101
+R10673,06/10/2026,Lodwar,Soda,Drinks,2,70,Cash,
+R10674,06/10/2026,Lodwar,Kale,Produce,4,30,Cash,
+R10675,06/10/2026,Lodwar,Onions,Produce,3,100,M-Pesa,C0283
+R10676,06/10/2026,Kitale,Soap,Household,2,85,Cash,C0094
+R10677,06/10/2026,Lodwar,Soap,Household,1,85,Cash,C0162
+R10678,06/10/2026,Kakuma Town,Water,Drinks,2,50,M-Pesa,
+R10679,06/10/2026,Kitale,Sugar,Cooking,5,165,Card,
+R10680,06/10/2026,Kitale,Tea leaves,Cooking,2,108,M-Pesa,
+R10681,06/10/2026,Kakuma Town,Tomatoes,Produce,1,90,M-Pesa,
+R10682,06/10/2026,Kitale,Milk,Dairy,2,,M-Pesa,
+R10683,06/10/2026,Kakuma Town,Sugar,Cooking,1,165,Credit,
+R10684,06/10/2026,Kakuma Town,Sugar,Cooking,4,165,Cash,
+R10685,06/10/2026,Kitale,Tea leaves,Cooking,-1,108,Card,
+R10686,06/10/2026,KAKUMA TOWN,Matches,Household,1,20,M-Pesa,C0208
+R10687,06/10/2026,Kitale,Onions,Produce,3,100,Cash,
+R10688,06/10/2026,Kakuma Town,Cooking oil,Cooking,4,320,Cash,
+R10689,06/10/2026,Kitale,Maize flour,Grains,2,180,Cash,C0280
+R10690,06/10/2026,Lodwar,Soda,Drinks,1,70,M-Pesa,C0249
+R10691,06/10/2026,Kitale,Kale,Produce,3,30,M-Pesa,
+R10692,06/10/2026,Lodwar,Water,DRINKS,5,45,Card,
+R10693,06/10/2026,Kakuma Town,Wheat flour,Grains,2,190,M-PESA,C0232
+R10694,06/10/2026,Kakuma Town,Juice,Drinks,2,130,Cash,
+R10695,06/10/2026,Kitale,Cooking oil,Cooking,1,320,Credit,C0125
+R10696,06/10/2026,Kakuma Town,Eggs,Dairy,3,480,Cash,
+R10697,06/10/2026,KAKUMA TOWN,Soap,Household,3,85,M-Pesa,
+R10698,06/10/2026,Kitale,Water,Drinks,1,50,Cash,
+R10699,06/10/2026,Kakuma Town,Kale,Produce,2,30,M-Pesa,C0192
+R10700,06/10/2026,Lodwar,Onions,Produce,1,100,M-Pesa,
+R10701,06/10/2026,Kitale,Rice,Grains,3,290,Credit,
+R10702,06/10/2026,Lodwar,Cooking oil,Cooking,3,320,Cash,
+R10703,06/10/2026,Kitale,Rice,Grains,3,290,Cash,C0178
+R10704,06/10/2026,Kitale,Soap,Household,1,85,M-Pesa,
+R10705,06/10/2026,Kakuma Town,Tea leaves,Cooking,2,120,M-Pesa,C0319
+R10706,06/10/2026,Kitale,Juice,Drinks,2,130,M-Pesa,
+R10707,06/10/2026,Lodwar,Onions,Produce,2,100,M-Pesa,C0278
+R10708,06/10/2026,Lodwar,Rice,Grains,2,290,M-Pesa,
+R10709,06/10/2026,Kitale,Cooking oil,Cooking,4,320,Cash,C0202
+R10710,06/10/2026,Kitale,Detergent,Household,2,270,M-Pesa,
+R10711,06/10/2026,Kakuma Town,Water,Drinks,1,50,Cash,
+R10712,06/10/2026,Kitale,Water,Drinks,1,50,Cash,
+R10713,06/10/2026,Kakuma Town,Maize flour,Grains,4,180,M-Pesa,C0043
+R10714,06/10/2026,Kakuma Town,Water,Drinks,4,50,M-Pesa,
+R10715,06/10/2026,Kitale,Tomatoes,Produce,1,90,Card,C0178
+R10716,06/10/2026,Kakuma Town,Rice,Grains,3,261,Cash,C0084
+R10717,06/10/2026,Lodwar,Eggs,Dairy,4,480,Cash,C0078
+R10718,06/10/2026,LODWAR,Wheat flour,Grains,3,190,M-Pesa,
+R10718,06/10/2026,LODWAR,Wheat flour,Grains,3,190,M-Pesa,
+R10719,06/10/2026,Kakuma Town,Matches,Household,1,20,Card,C0112
+R10720,06/10/2026,Lodwar,Soda,Drinks,3,70,Card,
+R10721,07/10/2026,Kitale,Onions,Produce,4,100,Cash,
+R10722,07/10/2026,Kakuma Town,Milk,Dairy,4,65,M-Pesa,
+R10723,07/10/2026,Lodwar,Butter,Dairy,4,250,M-Pesa,C0166
+R10724,07/10/2026,Kakuma Town,Butter,Dairy,3,250,Card,C0278
+R10725,07/10/2026,Kitale,Wheat flour,Grains,2,190,M-Pesa,C0182
+R10726,07/10/2026,Kakuma Town,Milk,Dairy,4,65,,
+R10727,07/10/2026,LODWAR,Butter,Dairy,4,250,Card,
+R10728,07/10/2026,Kakuma Town,Onions,Produce,2,100,M-Pesa,
+R10729,07/10/2026,Kakuma Town,Water,Drinks,2,50,Cash,
+R10730,07/10/2026,Kakuma Town,Wheat flour,Grains,-1,190,Cash,
+R10731,07/10/2026,Kitale,Soda,Drinks,2,70,Cash,C0271
+R10732,07/10/2026,Kakuma Town,Kale,Produce,1,30,Cash,C0077
+R10733,07/10/2026,Lodwar,Wheat flour,Grains,5,190,Cash,
+R10734,07/10/2026,Kitale,Eggs,Dairy,2,480,M-Pesa,
+R10735,07/10/2026,Kakuma Town,Matches,Household,3,20,Cash,C0030
+R10736,07/10/2026,Kakuma Town,Kale,Produce,2,30,Cash,C0282
+R10737,07/10/2026,Kakuma Town,Maize flour,Grains,3,180,Cash,
+R10738,07/10/2026,Kakuma Town,Juice,Drinks,2,130,Cash,C0206
+R10739,07/10/2026,Lodwar,Rice,Grains,3,290,M-Pesa,C0202
+R10740,07/10/2026,Kakuma Town,Sugar,Cooking,1,165,M-Pesa,C0140
+R10741,07/10/2026,Lodwar,Soda,Drinks,4,70,M-Pesa,C0147
+R10742,07/10/2026,Kakuma Town,Maize flour,Grains,3,180,M-Pesa,C0025
+R10743,07/10/2026,kitale,Salt,Cooking,1,36,Credit,
+R10744,07/10/2026,Kitale,Water,Drinks,2,50,Cash,C0240
+R10745,07/10/2026,Kitale,Matches,Household,2,20,Cash,
+R10746,07/10/2026,Kitale,Milk,DAIRY,1,65,M-Pesa,
+R10747,07/10/2026,Kitale,Soap,Household,1,85,Cash,
+R10748,07/10/2026,Kakuma Town,Wheat flour,Grains,2,190,M-Pesa,
+R10749,07/10/2026,KITALE,Soda,Drinks,4,70,M-Pesa,
+R10750,07/10/2026,Kakuma Town,Water,Drinks,2,50,Cash,C0123
+R10751,07/10/2026,Kitale,Milk,Dairy,2,65,Cash,
+R10752,07/10/2026,Kakuma Town,Wheat flour,Grains,5,171,M-Pesa,C0227
+R10753,07/10/2026,Kakuma Town,Soap,Household,1,85,Cash,C0312
+R10754,07/10/2026,Kitale,Milk,Dairy,3,65,M-Pesa,
+R10755,07/10/2026,Kitale,Soap,Household,4,85,Cash,C0169
+R10756,07/10/2026,Kakuma Town,Eggs,Dairy,1,480,mpesa,
+R10757,07/10/2026,Kakuma Town,Tea leaves,Cooking,2,120,,
+R10758,07/10/2026,Lodwar,Salt,Cooking,4,40,M-Pesa,
+R10759,07/10/2026,Lodwar,Water,Drinks,6,50,M-Pesa,C0002
+R10760,07/10/2026,Kitale,Maize flour,Grains,2,180,Cash,C0005
+R10761,07/10/2026,Lodwar,Detergent,Household,2,243,,
+R10762,07/10/2026,Kitale,Water,Drinks,5,45,M-Pesa,
+R10763,07/10/2026,Kakuma Town,Water,Drinks,3,50,M-Pesa,
+R10764,07/10/2026,Kitale,Soap,Household,2,85,Cash,C0256
+R10765,07/10/2026,Kakuma Town,Soap,Household,2,76,,
+R10766,07/10/2026,Kitale,Rice,Grains,8,261,M-Pesa,
+R10767,07/10/2026,Kitale,Cooking oil,Cooking,3,320,M-Pesa,
+R10768,07/10/2026,Kitale,Salt,Cooking,5,40,M-Pesa,C0035
+R10769,07/10/2026,Lodwar,Wheat flour,Grains,7,190,Card,
+R10770,07/10/2026,Kakuma Town,Soda,Drinks,3,,M-Pesa,C0146
+R10771,07/10/2026,Lodwar,Wheat flour,Grains,3,190,M-Pesa,
+R10772,07/10/2026,Lodwar,Cooking oil,Cooking,4,320,M-Pesa,C0234
+R10773,07/10/2026,LODWAR,Milk,Dairy,2,65,M-Pesa,
+R10774,07/10/2026,Lodwar,Tomatoes,Produce,2,90,Cash,C0155
+R10775,07/10/2026,Kakuma Town,Kale,Produce,5,30,M-Pesa,C0124
+R10776,07/10/2026,Kitale,Cooking oil,Cooking,2,320,M-Pesa,
+R10777,07/10/2026,Lodwar,Soap,Household,4,85,M-Pesa,
+R10778,07/10/2026,Kitale,Milk,Dairy,5,,Cash,
+R10779,07/10/2026,Kitale,Soda,Drinks,2,70,M-Pesa,
+R10780,07/10/2026,Kakuma Town,Maize flour,Grains,1,180,M-Pesa,C0258
+R10781,07/10/2026,Lodwar,Soda,Drinks,1,70,M-Pesa,C0123
+R10782,07/10/2026,KITALE,Cooking oil,Cooking,2,320,Cash,C0016
+R10783,07/10/2026,Kakuma Town,Rice,Grains,5,290,Cash,
+R10784,07/10/2026,Kakuma Town,Onions,Produce,4,100,Cash,
+R10785,07/10/2026,Lodwar,Maize flour,Grains,2,180,Cash,C0275
+R10786,07/10/2026,Kitale,Wheat flour,Grains,3,190,M-Pesa,
+R10787,07/10/2026,Kakuma Town,Wheat flour,GRAINS,1,190,M-Pesa,C0283
+R10788,07/10/2026,Lodwar,Maize flour,Grains,4,180,M-Pesa,C0112
+R10789,07/10/2026,lodwar,Onions,Produce,5,100,M-Pesa,
+R10790,07/10/2026,Kakuma Town,Soda,Drinks,2,70,M-Pesa,
+R10791,07/10/2026,Lodwar,Detergent,Household,1,270,M-Pesa,
+R10792,07/10/2026,Lodwar,Rice,Grains,3,290,Cash,C0128
+R10793,07/10/2026,KITALE,Eggs,Dairy,3,480,Cash,
+R10794,07/10/2026,Kakuma Town,Cooking oil,Cooking,2,320,Cash,C0108
+R10795,07/10/2026,Lodwar,Soap,Household,3,85,Cash,
+R10796,07/10/2026,Kakuma Town,Sugar,Cooking,2,165,Cash,
+R10797,07/10/2026,Kakuma Town,Milk,Dairy,1,65,Cash,
+R10798,07/10/2026,Kakuma Town,Rice,Grains,1,290,M-Pesa,
+R10799,07/10/2026,Lodwar,Soap,Household,1,85,Cash,
+R10800,07/10/2026,KAKUMA TOWN,Sugar,Cooking,4,165,M-Pesa,C0115
+R10801,07/10/2026,Kitale,Rice,Grains,3,290,Cash,
+R10802,07/10/2026,Kakuma Town,Water,Drinks,2,50,M-Pesa,C0305
+R10803,07/10/2026,Kakuma Town,Butter,Dairy,3,225,Cash,
+R10804,07/10/2026,Kakuma Town,Milk,Dairy,4,65,Cash,
+R10805,07/10/2026,Kakuma Town,Milk,Dairy,4,65,M-Pesa,C0274
+R10806,07/10/2026,Lodwar,Salt,Cooking,3,40,M-Pesa,
+R10807,07/10/2026,Kitale,Detergent,Household,1,270,M-Pesa,C0079
+R10808,07/10/2026,Kitale,Milk,Dairy,1,65,mpesa,
+R10809,07/10/2026,Kitale,Rice,Grains,1,290,Cash,
+R10810,07/10/2026,Kakuma Town,Rice,GRAINS,4,290,Cash,
+R10811,07/10/2026,Lodwar,Rice,Grains,1,290,Cash,
+R10812,07/10/2026,Lodwar,Milk,Dairy,2,65,Cash,C0159
+R10813,07/10/2026,Kakuma Town,Soda,DRINKS,5,63,M-Pesa,C0169
+R10814,07/10/2026,Lodwar,Juice,Drinks,2,130,Cash,C0017
+R10815,07/10/2026,Kakuma Town,Milk,Dairy,1,65,Cash,
+R10816,07/10/2026,Kitale,Soda,Drinks,1,70,Cash,
+R10817,07/10/2026,Kakuma Town,Tomatoes,PRODUCE,2,90,Cash,C0046
+R10818,07/10/2026,Kitale,Salt,Cooking,3,40,M-Pesa,C0198
+R10819,07/10/2026,Lodwar,Sugar,Cooking,2,165,Cash,C0249
+R10820,07/10/2026,Lodwar,Soap,Household,2,85,Card,C0287
+R10821,07/10/2026,Kakuma Town,Cooking oil,Cooking,2,320,Cash,
+R10822,07/10/2026,Lodwar,Cooking oil,Cooking,1,320,M-Pesa,
+R10823,07/10/2026,Kakuma Town,Detergent,Household,1,270,Credit,
+R10824,07/10/2026,Kitale,Rice,Grains,2,290,Cash,
+R10825,07/10/2026,Kakuma Town,Onions,produce,2,100,Cash,C0311
+R10826,07/10/2026,Kakuma Town,Cooking oil,Cooking,2,320,Cash,
+R10827,07/10/2026,Kitale,Eggs,Dairy,3,480,M-Pesa,
+R10828,07/10/2026,Lodwar,Juice,Drinks,2,130,Card,
+R10829,07/10/2026,Kakuma Town,Soda,Drinks,3,70,M-Pesa,
+R10830,07/10/2026,Lodwar,Butter,Dairy,3,250,Cash,
+R10831,08/10/2026,Kakuma Town,Cooking oil,Cooking,3,320,M-Pesa,
+R10832,08/10/2026,Kakuma Town,Soap,Household,2,85,Cash,C0221
+R10833,08/10/2026,Lodwar,Detergent,Household,1,243,M-Pesa,C0226
+R10833,08/10/2026,Lodwar,Detergent,Household,1,243,M-Pesa,C0226
+R10834,08/10/2026,Kitale,Sugar,Cooking,1,165,M-Pesa,C0218
+R10834,08/10/2026,Kitale,Sugar,Cooking,1,165,M-Pesa,C0218
+R10835,08/10/2026,Kitale,Matches,Household,1,20,M-Pesa,C0115
+R10836,08/10/2026,Kakuma Town,Maize flour,Grains,2,180,M-Pesa,C0142
+R10837,08/10/2026,Lodwar,Tomatoes,Produce,1,90,M-Pesa,
+R10838,08/10/2026,Lodwar,Detergent,Household,6,270,Cash,C0050
+R10839,08/10/2026,Kakuma Town,Cooking oil,Cooking,2,320,Cash,
+R10840,08/10/2026,Kakuma Town,Onions,Produce,2,100,Cash,
+R10841,08/10/2026,Kitale,Tomatoes,Produce,1,90,Cash,C0017
+R10842,08/10/2026,Kitale,Rice,Grains,4,290,M-Pesa,C0225
+R10843,08/10/2026,Kakuma Town,Detergent,Household,1,270,M-Pesa,C0306
+R10844,08/10/2026,Kakuma Town,Cooking oil,Cooking,2,288,Cash,C0029
+R10845,08/10/2026,Kitale,Wheat flour,Grains,4,190,M-Pesa,C0023
+R10846,08/10/2026,Lodwar,Onions,Produce,3,100,Cash,
+R10847,08/10/2026,Kitale,Sugar,Cooking,4,165,Cash,
+R10848,08/10/2026,Kakuma Town,Wheat flour,Grains,1,190,Cash,C0085
+R10849,08/10/2026,Kitale,Salt,Cooking,4,40,,C0179
+R10850,08/10/2026,Kakuma Town,Water,Drinks,5,50,M-Pesa,C0261
+R10851,08/10/2026,Kitale,Milk,Dairy,2,65,M-Pesa,C0096
+R10852,08/10/2026,Kakuma Town,Kale,Produce,3,30,M-Pesa,
+R10853,08/10/2026,Lodwar,Water,Drinks,2,50,Cash,C0141
+R10854,08/10/2026,Lodwar,Butter,Dairy,3,250,M-Pesa,
+R10855,08/10/2026,Kakuma Town,Kale,Produce,5,30,Cash,
+R10856,08/10/2026,Kitale,Tomatoes,Produce,3,90,M-Pesa,
+R10856,08/10/2026,Kitale,Tomatoes,Produce,3,90,M-Pesa,
+R10857,08/10/2026,Kakuma Town,Maize flour,Grains,3,180,Cash,C0090
+R10858,08/10/2026,Lodwar,Onions,Produce,2,100,Cash,
+R10859,08/10/2026,Kitale,Water,Drinks,3,50,M-Pesa,
+R10860,08/10/2026,Kitale,Onions,Produce,2,100,M-Pesa,C0059
+R10861,08/10/2026,Kitale,Water,Drinks,2,50,Cash,C0157
+R10862,08/10/2026,Kakuma Town,Juice,Drinks,1,130,M-Pesa,C0171
+R10863,08/10/2026,Kitale,Milk,Dairy,2,65,Cash,
+R10864,08/10/2026,Lodwar,Soap,Household,1,,Mpesa,C0052
+R10865,08/10/2026,Kakuma Town,Soda,Drinks,2,70,Cash,C0132
+R10866,08/10/2026,Kakuma Town,Milk,Dairy,2,65,M-Pesa,
+R10867,08/10/2026,Kakuma Town,Detergent,Household,2,270,Card,
+R10868,08/10/2026,Lodwar,Juice,Drinks,2,130,M-Pesa,
+R10869,08/10/2026,Kakuma Town,Tomatoes,Produce,7,90,M-Pesa,
+R10870,08/10/2026,Kitale,Soap,Household,1,85,Cash,
+R10871,08/10/2026,Kakuma Town,Sugar,Cooking,4,165,M-Pesa,C0246
+R10872,08/10/2026,Kakuma Town,Matches,Household,3,18,M-Pesa,C0105
+R10873,08/10/2026,Kakuma Town,Sugar,Cooking,6,165,Cash,C0033
+R10874,08/10/2026,Kakuma Town,Soda,Drinks,5,0,M-Pesa,
+R10875,08/10/2026,Kitale,Juice,Drinks,2,130,M-Pesa,
+R10876,08/10/2026,Lodwar,Matches,Household,1,20,Cash,
+R10877,08/10/2026,Kitale,Rice,Grains,5,290,Cash,C0209
+R10878,08/10/2026,Lodwar,Onions,Produce,4,100,Cash,
+R10879,08/10/2026,Kakuma Town,Rice,Grains,2,290,Cash,
+R10880,08/10/2026,KAKUMA TOWN,Kale,Produce,7,27,Cash,
+R10881,08/10/2026,Kakuma Town,Maize flour,grains,2,180,Cash,
+R10882,08/10/2026,Kakuma Town,Soda,Drinks,2,70,Cash,
+R10883,08/10/2026,Kakuma Town,Onions,Produce,1,100,M-Pesa,C0076
+R10884,08/10/2026,Lodwar,Juice,Drinks,2,130,Cash,C0195
+R10885,08/10/2026,Kitale,Tomatoes,Produce,2,90,Cash,
+R10886,08/10/2026,Kakuma Town,Soap,Household,3,85,Cash,
+R10887,08/10/2026,Kakuma Town,Onions,Produce,2,100,M-Pesa,
+R10888,08/10/2026,Kakuma Town,Milk,Dairy,4,65,Cash,
+R10889,08/10/2026,Kakuma Town,Detergent,Household,4,270,Cash,
+R10890,08/10/2026,Kakuma Town,Maize flour,Grains,1,180,Cash,C0054
+R10891,08/10/2026,Kakuma Town,Detergent,Household,3,270,Cash,
+R10892,08/10/2026,Lodwar,Sugar,Cooking,3,165,M-Pesa,
+R10893,08/10/2026,Kitale,Onions,Produce,1,100,Cash,C0211
+R10894,08/10/2026,Kakuma Town,Tea leaves,Cooking,3,120,Cash,
+R10895,08/10/2026,Kitale,Milk,Dairy,2,65,Cash,
+R10896,08/10/2026,Kakuma Town,Kale,Produce,1,30,Cash,
+R10897,08/10/2026,Kakuma Town,Salt,COOKING,2,40,Cash,
+R10898,08/10/2026,Kitale,Wheat flour,Grains,-1,190,M-Pesa,
+R10899,08/10/2026,Lodwar,Wheat flour,Grains,2,190,Cash,C0238
+R10900,08/10/2026,Kakuma Town,Milk,Dairy,1,65,M-Pesa,C0171
+R10901,08/10/2026,Kakuma Town,Wheat flour,Grains,2,190,Cash,
+R10902,08/10/2026,Kakuma Town,Water,Drinks,1,50,Cash,
+R10903,08/10/2026,Kitale,Soda,Drinks,2,,Card,C0219
+R10904,08/10/2026,Kakuma Town,Soda,Drinks,2,70,M-Pesa,
+R10905,08/10/2026,Lodwar,Rice,Grains,1,290,Card,
+R10906,08/10/2026,Kitale,Tea leaves,Cooking,1,120,Cash,C0290
+R10907,08/10/2026,Kitale,Sugar,Cooking,2,165,Card,
+R10908,08/10/2026,Kitale,Wheat flour,Grains,2,171,Cash,
+R10909,08/10/2026,Kakuma Town,Water,Drinks,3,50,Cash,
+R10910,08/10/2026,Kitale,Sugar,Cooking,2,165,Cash,C0100
+R10911,08/10/2026,Kitale,Soap,Household,1,85,Cash,C0119
+R10912,08/10/2026,Kakuma Town,Soda,Drinks,3,70,Cash,
+R10913,08/10/2026,Kakuma Town,Matches,Household,3,20,M-Pesa,C0222
+R10914,08/10/2026,Kakuma Town,Tomatoes,Produce,2,90,,
+R10915,08/10/2026,Kitale,Detergent,Household,1,270,M-Pesa,C0188
+R10916,08/10/2026,Kitale,Tea leaves,Cooking,3,120,M-Pesa,
+R10917,08/10/2026,Kakuma Town,Tea leaves,Cooking,3,120,M-Pesa,
+R10918,08/10/2026,kakuma town,Onions,Produce,5,100,M-Pesa,
+R10919,08/10/2026,Kitale,Matches,Household,2,20,Cash,
+R10920,08/10/2026,Kakuma Town,Sugar,Cooking,2,165,M-Pesa,C0189
+R10921,08/10/2026,Kakuma Town,Milk,Dairy,6,65,M-Pesa,
+R10922,08/10/2026,Kakuma Town,Cooking oil,Cooking,3,320,Credit,
+R10923,08/10/2026,Kitale,Soda,Drinks,3,70,M-Pesa,
+R10924,08/10/2026,Lodwar,Cooking oil,Cooking,3,320,Credit,C0264
+R10925,08/10/2026,Kakuma Town,Cooking oil,Cooking,3,320,Cash,
+R10926,08/10/2026,Lodwar,Matches,Household,5,20,Cash,C0016
+R10927,08/10/2026,Kitale,Cooking oil,Cooking,1,320,Cash,C0084
+R10928,08/10/2026,Lodwar,Cooking oil,Cooking,5,320,Cash,C0303
+R10929,08/10/2026,Kitale,Cooking oil,Cooking,3,320,Cash,C0153
+R10930,08/10/2026,Kakuma Town,Soap,Household,1,85,Mpesa,
+R10931,08/10/2026,Lodwar,Soda,Drinks,2,70,Card,
+R10932,08/10/2026,Kakuma Town,Cooking oil,Cooking,2,320,M-Pesa,
+R10933,08/10/2026,Kitale,Detergent,Household,2,270,Cash,C0013
+R10934,08/10/2026,Lodwar,Salt,Cooking,2,40,M-Pesa,
+R10935,08/10/2026,Kitale,Milk,Dairy,1,65,Cash,C0246
+R10936,08/10/2026,kakuma town,Tomatoes,Produce,3,90,Cash,C0129
+R10937,08/10/2026,Kakuma Town,Water,Drinks,2,50,Cash,
+R10938,08/10/2026,Kakuma Town,Milk,Dairy,2,65,M-Pesa,C0251
+R10939,09/10/2026,Kitale,Milk,Dairy,2,65,M-Pesa,C0132
+R10940,09/10/2026,Kitale,Wheat flour,Grains,1,190,M-Pesa,C0016
+R10941,09/10/2026,Kitale,Soda,Drinks,2,70,Cash,
+R10942,09/10/2026,Kakuma Town,Kale,Produce,2,30,Cash,C0183
+R10943,09/10/2026,Lodwar,Maize flour,Grains,1,162,Cash,C0270
+R10944,09/10/2026,Lodwar,Maize flour,Grains,4,180,M-Pesa,
+R10945,09/10/2026,Kakuma Town,Salt,Cooking,5,40,Cash,C0213
+R10946,09/10/2026,Kakuma Town,Wheat flour,Grains,3,190,Cash,C0289
+R10947,09/10/2026,Lodwar,Sugar,Cooking,2,165,Cash,
+R10948,09/10/2026,Kakuma Town,Eggs,Dairy,2,480,mpesa,
+R10949,09/10/2026,Kitale,Kale,Produce,2,30,Credit,C0091
+R10950,09/10/2026,Lodwar,Cooking oil,Cooking,3,320,Cash,C0077
+R10951,09/10/2026,Kitale,Cooking oil,Cooking,2,320,Cash,
+R10952,09/10/2026,Kakuma Town,Wheat flour,Grains,3,190,Cash,
+R10953,09/10/2026,Lodwar,Eggs,Dairy,1,480,Cash,C0224
+R10954,09/10/2026,Kakuma Town,Butter,Dairy,2,250,M-Pesa,
+R10955,09/10/2026,Kakuma Town,Tea leaves,Cooking,3,120,Cash,C0131
+R10956,09/10/2026,Kitale,Onions,Produce,2,100,M-Pesa,
+R10957,09/10/2026,Kakuma Town,Detergent,Household,3,270,M-Pesa,C0220
+R10958,09/10/2026,KITALE,Kale,Produce,2,27,M-Pesa,C0098
+R10959,09/10/2026,Lodwar,Soap,Household,3,85,mpesa,
+R10960,09/10/2026,Lodwar,Tea leaves,Cooking,4,120,Cash,C0174
+R10961,09/10/2026,Kakuma Town,Rice,Grains,3,290,Cash,
+R10962,09/10/2026,Lodwar,Soap,Household,1,85,Mpesa,C0192
+R10963,09/10/2026,Lodwar,Sugar,Cooking,3,165,M-Pesa,
+R10964,09/10/2026,Kitale,Kale,Produce,4,30,M-Pesa,
+R10965,09/10/2026,Kakuma Town,Kale,Produce,3,30,Card,
+R10966,09/10/2026,Lodwar,Cooking oil,Cooking,2,320,Cash,C0267
+R10967,09/10/2026,Lodwar,Tea leaves,Cooking,1,120,Cash,C0128
+R10968,09/10/2026,Lodwar,Soap,Household,1,,M-Pesa,
+R10969,09/10/2026,Kakuma Town,Water,Drinks,2,50,M-Pesa,C0030
+R10970,09/10/2026,Kitale,Eggs,Dairy,3,480,Cash,C0054
+R10971,09/10/2026,Kakuma Town,Detergent,Household,1,270,Cash,C0317
+R10972,09/10/2026,Kakuma Town,Water,Drinks,4,50,Cash,
+R10973,09/10/2026,Kakuma Town,Matches,Household,5,20,Cash,
+R10974,09/10/2026,Kakuma Town,Salt,Cooking,1,40,Credit,
+R10975,09/10/2026,Lodwar,Soda,Drinks,2,70,mpesa,C0106
+R10976,09/10/2026,Kitale,Salt,Cooking,3,40,M-Pesa,C0240
+R10977,09/10/2026,LODWAR,Cooking oil,Cooking,3,320,M-Pesa,
+R10978,09/10/2026,Kitale,Juice,Drinks,1,130,Cash,C0278
+R10979,09/10/2026,Kitale,Rice,Grains,2,290,M-Pesa,
+R10980,09/10/2026,Kakuma Town,Tomatoes,Produce,1,90,M-Pesa,
+R10981,09/10/2026,kakuma town,Milk,Dairy,3,65,Card,C0002
+R10982,09/10/2026,Kakuma Town,Wheat flour,Grains,1,190,M-Pesa,
+R10983,09/10/2026,Kakuma Town,Rice,Grains,2,290,Cash,
+R10984,09/10/2026,Kakuma Town,Wheat flour,Grains,2,190,Cash,
+R10985,09/10/2026,Kakuma Town,Butter,Dairy,3,250,M-Pesa,
+R10986,09/10/2026,Kakuma Town,Water,Drinks,4,50,Cash,
+R10987,09/10/2026,Kakuma Town,Onions,Produce,2,100,Mpesa,C0227
+R10988,09/10/2026,Kitale,Onions,Produce,3,100,M-Pesa,C0152
+R10989,09/10/2026,Kakuma Town,Salt,Cooking,3,40,Card,
+R10990,09/10/2026,Kitale,Sugar,Cooking,3,165,Cash,C0155
+R10991,09/10/2026,Kakuma Town,Sugar,Cooking,2,165,Card,
+R10992,09/10/2026,Kakuma Town,Water,Drinks,1,50,Cash,C0126
+R10993,09/10/2026,Kakuma Town,Onions,Produce,3,100,M-Pesa,
+R10994,09/10/2026,KAKUMA TOWN,Water,Drinks,1,50,Mpesa,C0312
+R10995,09/10/2026,Lodwar,Soap,HOUSEHOLD,4,76,M-Pesa,C0284
+R10996,09/10/2026,Kitale,Soda,Drinks,2,70,Cash,
+R10997,09/10/2026,Kakuma Town,Tea leaves,Cooking,3,120,Cash,C0003
+R10998,09/10/2026,Kakuma Town,Salt,Cooking,2,40,,
+R10999,09/10/2026,Kitale,Juice,Drinks,2,130,Cash,
+R11000,09/10/2026,Kakuma Town,Matches,Household,2,20,M-Pesa,C0174
+R11001,09/10/2026,Kitale,Wheat flour,Grains,2,190,Cash,C0029
+R11002,09/10/2026,Kitale,Onions,Produce,2,100,M-Pesa,
+R11003,09/10/2026,Kitale,Milk,Dairy,3,65,Cash,
+R11004,09/10/2026,Lodwar,Eggs,Dairy,2,480,Cash,C0012
+R11005,09/10/2026,Kitale,Milk,Dairy,1,65,M-Pesa,
+R11006,09/10/2026,Kakuma Town,Butter,Dairy,3,250,Card,
+R11007,09/10/2026,Kakuma Town,Wheat flour,Grains,2,190,Cash,
+R11008,09/10/2026,Lodwar,Water,Drinks,999,50,Cash,C0287
+R11009,09/10/2026,Kitale,Kale,Produce,3,30,Credit,
+R11010,09/10/2026,Kakuma Town,Tea leaves,Cooking,2,120,Cash,C0287
+R11011,09/10/2026,Lodwar,Tea leaves,Cooking,1,120,M-Pesa,
+R11012,09/10/2026,Lodwar,Juice,Drinks,2,130,M-Pesa,
+R11013,09/10/2026,Kakuma Town,Wheat flour,Grains,2,190,Cash,C0201
+R11014,09/10/2026,Kakuma Town,Tea leaves,Cooking,2,120,M-Pesa,C0308
+R11015,09/10/2026,Kitale,Water,Drinks,2,45,M-Pesa,C0071
+R11016,09/10/2026,Kakuma Town,Rice,Grains,2,290,Cash,
+R11017,09/10/2026,Kakuma Town,Wheat flour,Grains,3,190,Cash,C0305
+R11018,09/10/2026,Lodwar,Salt,Cooking,2,40,Cash,C0189
+R11019,09/10/2026,Kakuma Town,Soap,Household,2,76,Cash,C0033
+R11020,09/10/2026,Kitale,Detergent,Household,2,270,M-Pesa,
+R11021,09/10/2026,Kakuma Town,Wheat flour,Grains,4,190,Cash,
+R11022,09/10/2026,Kitale,Tea leaves,Cooking,5,120,M-Pesa,C0121
+R11023,09/10/2026,Kakuma Town,Tomatoes,Produce,2,90,M-Pesa,C0096
+R11024,09/10/2026,Kakuma Town,Matches,Household,2,20,M-Pesa,
+R11025,09/10/2026,Kakuma Town,Soda,Drinks,2,70,Cash,
+R11026,09/10/2026,Kakuma Town,Kale,Produce,3,30,Cash,
+R11027,09/10/2026,Kitale,Tea leaves,COOKING,3,120,Cash,
+R11028,09/10/2026,Kitale,Water,Drinks,2,50,Cash,C0201
+R11029,09/10/2026,Kakuma Town,Soda,Drinks,6,70,Card,C0139
+R11030,09/10/2026,Lodwar,Maize flour,Grains,1,180,Cash,
+R11031,09/10/2026,Kakuma Town,Tea leaves,Cooking,3,120,Cash,C0044
+R11032,09/10/2026,Lodwar,Salt,Cooking,4,40,,
+R11033,09/10/2026,Kakuma Town,Cooking oil,Cooking,2,320,Cash,
+R11034,09/10/2026,Lodwar,Soap,Household,3,85,Cash,
+R11035,09/10/2026,Kakuma Town,Kale,Produce,1,30,Cash,C0247
+R11036,09/10/2026,Lodwar,Rice,Grains,2,261,Mpesa,
+R11037,09/10/2026,Kakuma Town,Tomatoes,Produce,2,90,Cash,C0091
+R11038,09/10/2026,Kitale,Wheat flour,Grains,2,190,M-Pesa,
+R11039,09/10/2026,Kakuma Town,Wheat flour,Grains,2,190,Cash,
+R11040,09/10/2026,Lodwar,Kale,Produce,3,30,Credit,
+R11041,09/10/2026,Lodwar,Onions,Produce,2,100,M-Pesa,
+R11042,09/10/2026,Kakuma Town,Kale,Produce,4,30,M-Pesa,C0126
+R11043,09/10/2026,Kakuma Town,Eggs,Dairy,6,,M-Pesa,C0015
+R11044,09/10/2026,Kitale,Soda,Drinks,4,63,M-Pesa,
+R11045,09/10/2026,Lodwar,Water,drinks,2,50,Cash,C0215
+R11046,09/10/2026,Kitale,Soap,household,5,85,M-Pesa,
+R11047,09/10/2026,Kitale,Sugar,Cooking,2,165,M-Pesa,
+R11048,09/10/2026,Kakuma Town,Maize flour,Grains,4,180,M-Pesa,
+R11048,09/10/2026,Kakuma Town,Maize flour,Grains,4,180,M-Pesa,
+R11049,09/10/2026,Kakuma Town,Salt,Cooking,3,40,M-Pesa,
+R11050,10/10/2026,Kitale,Sugar,Cooking,2,165,Cash,
+R11051,10/10/2026,Kitale,Milk,Dairy,1,65,Card,C0249
+R11052,10/10/2026,Kitale,Rice,Grains,3,290,M-Pesa,
+R11053,10/10/2026,Kakuma Town,Milk,Dairy,1,65,Cash,
+R11054,10/10/2026,Kakuma Town,Soap,Household,4,85,Cash,C0119
+R11055,10/10/2026,Kakuma Town,Soda,Drinks,2,70,M-Pesa,C0155
+R11056,10/10/2026,Lodwar,Onions,Produce,3,100,Cash,C0051
+R11057,10/10/2026,Lodwar,Cooking oil,cooking,3,320,M-Pesa,
+R11058,10/10/2026,Kakuma Town,Onions,Produce,1,100,M-Pesa,
+R11059,10/10/2026,Kitale,Wheat flour,Grains,3,190,M-Pesa,
+R11060,10/10/2026,Kakuma Town,Kale,Produce,5,30,M-Pesa,
+R11061,10/10/2026,Kakuma Town,Soap,Household,5,85,Cash,C0211
+R11062,10/10/2026,Kakuma Town,Maize flour,Grains,3,180,Cash,
+R11063,10/10/2026,kitale,Soda,Drinks,5,70,Credit,C0028
+R11064,10/10/2026,Lodwar,Maize flour,Grains,2,180,Cash,C0263
+R11065,10/10/2026,Kitale,Soda,Drinks,3,70,,
+R11066,10/10/2026,Lodwar,Onions,Produce,4,90,M-Pesa,C0003
+R11067,10/10/2026,Kitale,Cooking oil,Cooking,1,320,M-Pesa,
+R11068,10/10/2026,Lodwar,Soda,Drinks,4,70,M-Pesa,
+R11069,10/10/2026,Lodwar,Kale,Produce,2,30,Cash,C0063
+R11070,10/10/2026,Kitale,Salt,Cooking,5,40,M-Pesa,C0246
+R11071,10/10/2026,Kitale,Detergent,Household,4,270,,
+R11072,10/10/2026,Kitale,Water,Drinks,2,50,Cash,
+R11073,10/10/2026,Lodwar,Water,Drinks,6,45,M-Pesa,
+R11074,10/10/2026,Kakuma Town,Juice,Drinks,2,117,M-Pesa,C0123
+R11075,10/10/2026,Kitale,Tomatoes,Produce,4,90,M-Pesa,C0123
+R11076,10/10/2026,Kakuma Town,Wheat flour,Grains,2,190,M-Pesa,C0035
+R11077,10/10/2026,Kitale,Tea leaves,Cooking,2,120,Card,
+R11078,10/10/2026,Lodwar,Maize flour,Grains,2,180,Credit,C0050
+R11079,10/10/2026,Lodwar,Soda,Drinks,1,70,Card,C0311
+R11080,10/10/2026,Kitale,Tomatoes,Produce,2,81,Card,
+R11081,10/10/2026,Lodwar,Soda,Drinks,2,70,Mpesa,C0134
+R11082,10/10/2026,Kakuma Town,Maize flour,Grains,1,162,M-Pesa,
+R11083,10/10/2026,Kakuma Town,Matches,Household,2,20,M-Pesa,C0192
+R11084,10/10/2026,Kitale,Wheat flour,Grains,3,190,Cash,
+R11085,10/10/2026,Kakuma Town,Soda,Drinks,2,70,Credit,
+R11086,10/10/2026,kitale,Rice,Grains,2,290,Cash,
+R11087,10/10/2026,Lodwar,Soap,Household,3,85,Cash,
+R11088,10/10/2026,Kakuma Town,Eggs,Dairy,4,480,Cash,
+R11089,10/10/2026,Kakuma Town,Maize flour,Grains,3,180,Cash,
+R11090,10/10/2026,Kakuma Town,Soda,Drinks,1,70,Credit,C0011
+R11091,10/10/2026,Lodwar,Tomatoes,Produce,4,90,Mpesa,C0017
+R11092,10/10/2026,Lodwar,Eggs,Dairy,3,480,Cash,
+R11093,10/10/2026,Kitale,Water,Drinks,3,45,Cash,
+R11094,10/10/2026,Kakuma Town,Tea leaves,Cooking,2,108,Cash,C0177
+R11095,10/10/2026,Kakuma Town,Milk,Dairy,2,65,M-Pesa,C0062
+R11096,10/10/2026,Lodwar,Maize flour,Grains,3,180,M-Pesa,C0266
+R11097,10/10/2026,Kakuma Town,Onions,Produce,3,100,mpesa,C0240
+R11098,10/10/2026,Kakuma Town,Wheat flour,Grains,3,190,Credit,
+R11099,10/10/2026,kakuma town,Maize flour,Grains,4,180,M-Pesa,C0219
+R11100,10/10/2026,Kakuma Town,Onions,Produce,2,100,Cash,C0122
+R11101,10/10/2026,Kakuma Town,Onions,Produce,1,100,Cash,C0150
+R11102,10/10/2026,Kitale,Wheat flour,Grains,4,190,Cash,
+R11103,10/10/2026,Kakuma Town,Wheat flour,Grains,3,190,Cash,C0305
+R11104,10/10/2026,Lodwar,Rice,Grains,2,290,Cash,C0035
+R11105,10/10/2026,Kakuma Town,Tomatoes,Produce,3,90,M-Pesa,C0184
+R11106,10/10/2026,LODWAR,Maize flour,Grains,3,180,Cash,
+R11107,10/10/2026,Lodwar,Water,Drinks,3,50,mpesa,
+R11108,10/10/2026,Kakuma Town,Tomatoes,Produce,2,90,Cash,C0084
+R11109,10/10/2026,Lodwar,Water,Drinks,2,50,Cash,
+R11110,10/10/2026,Kitale,Milk,Dairy,3,65,Cash,C0096
+R11111,10/10/2026,Kitale,Milk,Dairy,7,65,M-Pesa,
+R11112,10/10/2026,Kakuma Town,Water,Drinks,3,45,Card,
+R11113,10/10/2026,Kakuma Town,Maize flour,grains,1,180,Cash,
+R11114,10/10/2026,Kitale,Sugar,Cooking,-1,165,Cash,C0298
+R11115,10/10/2026,Kitale,Cooking oil,Cooking,1,320,M-Pesa,C0172
+R11116,10/10/2026,Lodwar,Maize flour,Grains,5,180,Credit,C0212
+R11117,10/10/2026,Lodwar,Soap,Household,3,76,M-Pesa,C0037
+R11118,10/10/2026,Lodwar,Milk,Dairy,2,65,M-Pesa,C0073
+R11119,10/10/2026,Kitale,Tomatoes,Produce,2,90,M-Pesa,C0027
+R11120,10/10/2026,Kakuma Town,Juice,Drinks,1,130,M-Pesa,
+R11121,10/10/2026,Kitale,Eggs,Dairy,2,432,M-Pesa,C0191
+R11121,10/10/2026,Kitale,Eggs,Dairy,2,432,M-Pesa,C0191
+R11122,10/10/2026,Lodwar,Wheat flour,Grains,1,190,M-Pesa,
+R11123,10/10/2026,Kakuma Town,Sugar,Cooking,3,165,M-Pesa,C0126
+R11124,10/10/2026,Kitale,Maize flour,Grains,1,180,Cash,
+R11125,10/10/2026,Lodwar,Soap,Household,3,85,M-Pesa,C0203
+R11126,10/10/2026,Kitale,Sugar,Cooking,4,165,M-Pesa,
+R11127,10/10/2026,Lodwar,Cooking oil,cooking,4,320,Mpesa,C0058
+R11128,10/10/2026,Kitale,Soap,Household,1,85,M-Pesa,C0224
+R11129,10/10/2026,Kitale,Sugar,Cooking,4,165,M-Pesa,C0204
+R11130,10/10/2026,Kitale,Maize flour,Grains,3,180,M-Pesa,
+R11131,10/10/2026,Kitale,Milk,Dairy,3,65,M-PESA,
+R11132,10/10/2026,Kakuma Town,Water,Drinks,3,50,Credit,
+R11133,10/10/2026,Kakuma Town,Milk,Dairy,3,65,Cash,C0283
+R11134,10/10/2026,Kakuma Town,Salt,Cooking,4,40,Cash,C0087
+R11135,10/10/2026,Kitale,Wheat flour,Grains,3,190,Cash,
+R11136,10/10/2026,Lodwar,Water,Drinks,4,50,Cash,C0126
+R11137,10/10/2026,Kakuma Town,Maize flour,Grains,2,180,Cash,
+R11138,10/10/2026,Kitale,Matches,Household,3,20,Cash,
+R11139,10/10/2026,Kitale,Milk,Dairy,5,58,M-Pesa,
+R11140,10/10/2026,Kitale,Detergent,Household,4,270,Cash,C0009
+R11141,10/10/2026,Kakuma Town,Detergent,Household,6,270,Cash,
+R11142,10/10/2026,Kakuma Town,Soap,Household,3,76,Cash,
+R11143,10/10/2026,Lodwar,Salt,Cooking,2,40,M-PESA,
+R11144,10/10/2026,Kakuma Town,Detergent,Household,1,270,Card,C0215
+R11145,10/10/2026,Lodwar,Soda,Drinks,2,70,M-Pesa,
+R11146,10/10/2026,Kakuma Town,Kale,Produce,2,30,Cash,C0205
+R11147,10/10/2026,Lodwar,Juice,Drinks,2,130,Cash,C0096
+R11148,10/10/2026,KAKUMA TOWN,Tea leaves,Cooking,1,120,Cash,
+R11149,10/10/2026,Kitale,Eggs,Dairy,5,480,Card,
+R11150,10/10/2026,Kitale,Juice,Drinks,1,130,Cash,C0305
+R11151,10/10/2026,Kakuma Town,Salt,Cooking,1,,Cash,C0202
+R11152,10/10/2026,Lodwar,Rice,Grains,5,290,,
+R11153,10/10/2026,Kitale,Rice,Grains,1,290,M-Pesa,
+R11154,10/10/2026,Kakuma Town,Milk,Dairy,1,65,M-Pesa,C0071
+R11155,10/10/2026,Lodwar,Sugar,Cooking,2,165,M-Pesa,C0300
+R11156,10/10/2026,Kakuma Town,Sugar,Cooking,1,165,M-Pesa,
+R11157,10/10/2026,Kakuma Town,Milk,Dairy,2,65,M-Pesa,
+R11158,10/10/2026,Lodwar,Wheat flour,Grains,6,190,M-Pesa,
+R11159,10/10/2026,Kakuma Town,Water,Drinks,2,0,Cash,
+R11160,10/10/2026,Lodwar,Soap,Household,2,85,Cash,
+R11161,10/10/2026,Kitale,Wheat flour,Grains,4,190,Cash,
+R11162,10/10/2026,Kitale,Juice,Drinks,2,130,mpesa,
+R11163,10/10/2026,Lodwar,Soap,Household,3,85,Cash,C0046
+R11164,10/10/2026,Lodwar,Water,Drinks,4,50,Cash,C0065
+R11165,10/10/2026,Kitale,Cooking oil,Cooking,3,320,M-Pesa,C0219
+R11166,10/10/2026,Lodwar,Detergent,Household,1,270,Card,C0089
+R11167,10/10/2026,Kitale,Soap,Household,1,85,Card,
+R11168,10/10/2026,Lodwar,Sugar,Cooking,2,165,Cash,
+R11169,10/10/2026,Kitale,Wheat flour,Grains,3,190,M-Pesa,C0104
+R11170,10/10/2026,Kakuma Town,Cooking oil,cooking,3,320,Cash,
+R11171,10/10/2026,Lodwar,Sugar,Cooking,4,165,Cash,C0280
+R11172,10/10/2026,Kitale,Maize flour,Grains,6,180,Cash,C0089
+R11173,10/10/2026,Kakuma Town,Onions,Produce,4,100,Card,
+R11174,10/10/2026,Lodwar,Detergent,Household,2,270,Card,
+R11175,10/10/2026,Kakuma Town,Cooking oil,Cooking,3,320,M-Pesa,C0166
+R11176,10/10/2026,Kakuma Town,Wheat flour,Grains,3,190,M-Pesa,
+R11177,10/10/2026,Lodwar,Soda,Drinks,3,70,Credit,
+R11178,10/10/2026,Kakuma Town,Soda,Drinks,6,70,Card,C0177
+R11178,10/10/2026,Kakuma Town,Soda,Drinks,6,70,Card,C0177
+R11179,10/10/2026,Kakuma Town,Butter,Dairy,1,250,Cash,
+R11180,10/10/2026,Kakuma Town,Onions,Produce,1,100,M-Pesa,C0062
+R11181,10/10/2026,Kakuma Town,Water,Drinks,2,50,Cash,C0156
+R11181,10/10/2026,Kakuma Town,Water,Drinks,2,50,Cash,C0156
+R11182,10/10/2026,Kakuma Town,Salt,Cooking,2,40,Cash,
+R11183,10/10/2026,Lodwar,Soda,Drinks,2,70,mpesa,
+R11184,10/10/2026,KAKUMA TOWN,Cooking oil,Cooking,2,320,Cash,
+R11185,10/10/2026,Kakuma Town,Salt,Cooking,4,40,Cash,C0101
+R11186,10/10/2026,Kitale,Matches,Household,2,20,Cash,
+R11187,10/10/2026,Kitale,Soda,Drinks,4,63,Cash,
+R11188,10/10/2026,Lodwar,Wheat flour,Grains,1,190,Cash,C0316
+R11189,10/10/2026,Lodwar,Cooking oil,Cooking,3,320,Cash,
+R11190,10/10/2026,Kitale,Sugar,Cooking,2,165,Card,C0140
+R11191,10/10/2026,Kakuma Town,Matches,Household,2,20,M-Pesa,
+R11192,10/10/2026,Lodwar,Juice,Drinks,2,130,M-Pesa,
+R11193,10/10/2026,Kitale,Rice,Grains,3,290,Cash,C0032
+R11194,10/10/2026,KITALE,Onions,Produce,3,100,Cash,
+R11195,10/10/2026,Lodwar,Sugar,Cooking,5,165,M-Pesa,
+R11196,10/10/2026,Kitale,Rice,Grains,2,290,Cash,C0099
+R11197,10/10/2026,Kakuma Town,Rice,Grains,4,290,M-Pesa,
+R11198,10/10/2026,Kakuma Town,Cooking oil,Cooking,2,320,M-Pesa,
+R11199,10/10/2026,Kakuma Town,Butter,Dairy,3,250,M-Pesa,C0262
+R11200,11/10/2026,Lodwar,Kale,Produce,4,30,M-Pesa,C0039
+R11201,11/10/2026,Kakuma Town,Milk,Dairy,2,65,M-Pesa,
+R11202,11/10/2026,Kitale,Cooking oil,Cooking,5,288,M-Pesa,C0030
+R11203,11/10/2026,Lodwar,Tomatoes,Produce,5,81,M-Pesa,C0008
+R11204,11/10/2026,Kitale,Water,Drinks,3,50,mpesa,C0131
+R11205,11/10/2026,Lodwar,Tea leaves,Cooking,1,120,mpesa,C0196
+R11206,11/10/2026,Lodwar,Water,Drinks,1,50,M-Pesa,C0206
+R11207,11/10/2026,KAKUMA TOWN,Water,Drinks,1,50,Credit,
+R11208,11/10/2026,Lodwar,Juice,Drinks,3,130,Card,C0231
+R11209,11/10/2026,Kitale,Sugar,Cooking,5,165,M-Pesa,
+R11210,11/10/2026,Lodwar,Eggs,Dairy,3,480,M-Pesa,
+R11211,11/10/2026,Lodwar,Cooking oil,Cooking,6,320,Card,C0157
+R11212,11/10/2026,Kitale,Tomatoes,Produce,3,90,M-Pesa,C0241
+R11213,11/10/2026,Kakuma Town,Maize flour,Grains,4,180,M-Pesa,
+R11214,11/10/2026,Lodwar,Milk,Dairy,3,65,M-Pesa,C0165
+R11215,11/10/2026,Lodwar,Wheat flour,Grains,3,190,Cash,
+R11216,11/10/2026,Kitale,Maize flour,Grains,4,180,Cash,
+R11217,11/10/2026,Kakuma Town,Rice,Grains,3,290,Cash,
+R11218,11/10/2026,Kakuma Town,Kale,Produce,5,30,Cash,
+R11219,11/10/2026,Kakuma Town,Milk,DAIRY,2,65,M-Pesa,
+R11220,11/10/2026,kitale,Water,Drinks,4,45,M-Pesa,C0132
+R11221,11/10/2026,Kakuma Town,Wheat flour,Grains,3,171,M-Pesa,C0006
+R11222,11/10/2026,Kitale,Maize flour,Grains,4,180,Cash,C0112
+R11223,11/10/2026,Kakuma Town,Sugar,Cooking,3,TBC,M-Pesa,C0013
+R11224,11/10/2026,Kakuma Town,Maize flour,Grains,3,180,Credit,
+R11225,11/10/2026,Kakuma Town,Juice,Drinks,-2,130,M-Pesa,
+R11226,11/10/2026,Kakuma Town,Juice,Drinks,6,130,Cash,C0058
+R11227,11/10/2026,Kakuma Town,Water,Drinks,3,50,Cash,C0034
+R11228,11/10/2026,Kakuma Town,Juice,Drinks,3,117,Cash,
+R11229,11/10/2026,Lodwar,Milk,Dairy,3,,Cash,C0026
+R11230,11/10/2026,Kakuma Town,Milk,Dairy,3,65,Cash,
+R11231,11/10/2026,Lodwar,Maize flour,Grains,3,180,Cash,C0280
+R11232,11/10/2026,Kitale,Kale,Produce,1,30,Cash,
+R11233,11/10/2026,Kakuma Town,Rice,Grains,3,,Cash,
+R11234,11/10/2026,Kakuma Town,Tomatoes,Produce,2,90,Cash,C0139
+R11235,11/10/2026,Kakuma Town,Soap,Household,2,85,Cash,C0253
+R11236,11/10/2026,Kakuma Town,Soap,Household,4,85,mpesa,
+R11237,11/10/2026,Kitale,Sugar,Cooking,4,165,Cash,
+R11238,11/10/2026,Kitale,Milk,Dairy,2,65,M-Pesa,C0116
+R11239,11/10/2026,Kitale,Wheat flour,Grains,2,190,M-Pesa,C0309
+R11240,11/10/2026,Kakuma Town,Maize flour,Grains,3,180,M-Pesa,
+R11241,11/10/2026,Kitale,Juice,Drinks,3,130,Cash,
+R11242,11/10/2026,Kitale,Rice,Grains,2,290,Cash,C0306
+R11243,11/10/2026,Kitale,Wheat flour,Grains,5,190,Cash,C0299
+R11244,11/10/2026,Lodwar,Kale,Produce,1,30,Cash,
+R11245,11/10/2026,Kakuma Town,Eggs,Dairy,1,480,Cash,
+R11246,11/10/2026,Kakuma Town,Milk,Dairy,1,65,M-Pesa,
+R11247,11/10/2026,Lodwar,Sugar,Cooking,4,165,Cash,C0207
+R11248,11/10/2026,Kakuma Town,Soda,Drinks,2,,M-Pesa,
+R11249,11/10/2026,Kakuma Town,Eggs,Dairy,6,480,Cash,C0253
+R11250,11/10/2026,Kitale,Tomatoes,Produce,6,90,M-Pesa,
+R11251,11/10/2026,Lodwar,Kale,Produce,2,30,Cash,C0167
+R11252,11/10/2026,Kitale,Milk,Dairy,3,65,Cash,C0195
+R11253,11/10/2026,Kitale,Milk,DAIRY,2,65,Cash,
+R11254,11/10/2026,Lodwar,Cooking oil,Cooking,2,320,M-Pesa,
+R11255,11/10/2026,Kitale,Rice,Grains,2,290,Card,
+R11256,11/10/2026,Kitale,Cooking oil,Cooking,2,320,Mpesa,
+R11257,11/10/2026,lodwar,Water,Drinks,3,50,Cash,
+R11258,11/10/2026,KITALE,Eggs,Dairy,3,480,Cash,
+R11259,11/10/2026,Kakuma Town,Wheat flour,Grains,2,190,Cash,C0172
+R11260,11/10/2026,Kitale,Cooking oil,Cooking,1,320,Cash,
+R11261,11/10/2026,Kitale,Tomatoes,Produce,3,90,Cash,
+R11262,11/10/2026,Lodwar,Maize flour,Grains,4,162,M-Pesa,C0180
+R11263,11/10/2026,Kakuma Town,Sugar,Cooking,3,165,Cash,C0288
+R11264,11/10/2026,Kitale,Cooking oil,Cooking,2,320,Cash,C0064
+R11265,11/10/2026,Kakuma Town,Eggs,Dairy,3,480,Cash,
+R11266,11/10/2026,Lodwar,Detergent,Household,2,270,Card,
+R11267,11/10/2026,Lodwar,Cooking oil,Cooking,5,320,mpesa,C0301
+R11268,11/10/2026,Kakuma Town,Kale,Produce,6,30,M-Pesa,
+R11269,11/10/2026,Kakuma Town,Sugar,Cooking,2,148,Credit,C0249
+R11270,11/10/2026,Lodwar,Rice,Grains,2,261,M-Pesa,
+R11271,11/10/2026,Lodwar,Milk,Dairy,1,65,Card,
+R11272,11/10/2026,Kitale,Soda,Drinks,2,70,Cash,
+R11273,11/10/2026,Kitale,Wheat flour,Grains,1,190,M-Pesa,
+R11274,11/10/2026,Lodwar,Milk,Dairy,2,65,M-Pesa,
+R11275,11/10/2026,Kakuma Town,Salt,Cooking,1,40,Cash,C0169
+R11276,11/10/2026,Kakuma Town,Butter,Dairy,1,250,Card,
+R11277,11/10/2026,Lodwar,Tomatoes,Produce,1,90,M-Pesa,C0253
+R11278,11/10/2026,Kitale,Sugar,Cooking,3,165,Cash,
+R11279,11/10/2026,Kakuma Town,Salt,Cooking,3,40,M-Pesa,C0064
+R11280,11/10/2026,Lodwar,Salt,Cooking,2,,mpesa,C0108
+R11281,11/10/2026,Kitale,Juice,drinks,-1,130,Card,
+R11282,11/10/2026,Kitale,Butter,Dairy,3,250,M-Pesa,C0205
+R11283,11/10/2026,Kakuma Town,Maize flour,Grains,3,180,M-Pesa,C0168
+R11284,11/10/2026,Kitale,Maize flour,Grains,3,180,Cash,C0167
+R11285,11/10/2026,Kakuma Town,Soap,Household,2,76,Cash,
+R11286,11/10/2026,Lodwar,Tea leaves,Cooking,1,120,M-Pesa,C0225
+R11287,11/10/2026,Lodwar,Water,Drinks,2,50,M-Pesa,C0083
+R11288,11/10/2026,Kakuma Town,Rice,Grains,1,290,M-Pesa,C0226
+R11289,11/10/2026,Kakuma Town,Water,Drinks,1,50,M-Pesa,
+R11290,11/10/2026,Kakuma Town,Milk,Dairy,1,65,Credit,C0003
+R11291,11/10/2026,Kakuma Town,Maize flour,Grains,2,180,Cash,
+R11292,11/10/2026,Lodwar,Wheat flour,Grains,5,190,M-Pesa,C0180
+R11293,11/10/2026,Kakuma Town,Milk,Dairy,1,65,Mpesa,C0254
+R11294,11/10/2026,Kakuma Town,Eggs,Dairy,2,480,M-Pesa,
+R11295,11/10/2026,Kakuma Town,Salt,Cooking,2,,Cash,
+R11296,11/10/2026,Kakuma Town,Rice,Grains,,,Cash,
+R11297,11/10/2026,Lodwar,Soap,Household,2,85,Cash,
+R11298,11/10/2026,Lodwar,Juice,Drinks,4,130,Cash,
+R11299,11/10/2026,Kakuma Town,Rice,Grains,1,290,Cash,C0277
+R11300,11/10/2026,Lodwar,Detergent,Household,3,270,Cash,
+R11301,11/10/2026,Kakuma Town,Eggs,Dairy,3,480,M-Pesa,
+R11302,11/10/2026,Kitale,Sugar,Cooking,1,165,Mpesa,C0028
+R11303,11/10/2026,Kitale,Sugar,Cooking,2,165,M-Pesa,
+R11304,11/10/2026,Lodwar,Water,Drinks,5,50,Card,C0313
+R11305,11/10/2026,Kitale,Sugar,Cooking,2,165,Cash,
+R11306,11/10/2026,Kakuma Town,Sugar,Cooking,4,165,Cash,
+R11307,11/10/2026,Lodwar,Sugar,Cooking,2,165,M-Pesa,
+R11308,11/10/2026,Kakuma Town,Detergent,Household,4,270,M-Pesa,C0201
+R11309,11/10/2026,Lodwar,Rice,Grains,3,290,Cash,
+R11310,11/10/2026,Kitale,Sugar,Cooking,5,165,M-Pesa,
+R11311,11/10/2026,Kakuma Town,Detergent,Household,3,270,Card,
+R11312,11/10/2026,Kakuma Town,Juice,Drinks,3,130,Card,
+R11313,11/10/2026,Kakuma Town,Salt,Cooking,3,40,M-Pesa,
+R11314,11/10/2026,Kakuma Town,Kale,Produce,3,30,M-Pesa,C0013
+R11315,11/10/2026,Kakuma Town,Milk,Dairy,3,65,Cash,
+R11316,11/10/2026,Lodwar,Onions,Produce,4,100,M-Pesa,C0213
+R11317,11/10/2026,Kakuma Town,Sugar,Cooking,3,165,M-Pesa,
+R11318,11/10/2026,Kitale,Milk,Dairy,2,65,Card,
+R11319,11/10/2026,Kitale,Detergent,Household,3,270,Mpesa,C0117
+R11320,11/10/2026,Kakuma Town,Cooking oil,Cooking,4,320,Cash,
+R11321,11/10/2026,Lodwar,Tomatoes,Produce,1,90,Cash,
+R11322,11/10/2026,Kakuma Town,Tomatoes,Produce,4,90,Cash,C0309
+R11323,11/10/2026,Kakuma Town,Cooking oil,Cooking,3,320,M-Pesa,
+R11324,11/10/2026,Lodwar,Kale,produce,4,27,,C0218
+R11325,11/10/2026,Kakuma Town,Tomatoes,Produce,5,90,Cash,C0283
+R11326,11/10/2026,Lodwar,Tea leaves,Cooking,3,120,M-Pesa,C0098
+R11327,11/10/2026,Kakuma Town,Soap,Household,3,85,,C0136
+R11328,11/10/2026,Lodwar,Soda,Drinks,2,70,Cash,
+R11329,11/10/2026,Kitale,Juice,Drinks,3,130,M-Pesa,C0086
+R11330,11/10/2026,Kitale,Juice,Drinks,1,130,Credit,
+R11331,11/10/2026,Kakuma Town,Rice,Grains,2,290,Cash,
+R11332,11/10/2026,Kitale,Cooking oil,Cooking,2,320,M-Pesa,C0245
+R11333,11/10/2026,LODWAR,Water,Drinks,2,50,M-PESA,
+R11334,11/10/2026,Kitale,Milk,Dairy,2,65,M-Pesa,
+R11335,11/10/2026,Lodwar,Cooking oil,Cooking,2,320,M-Pesa,C0105
+R11336,11/10/2026,kitale,Sugar,Cooking,2,165,mpesa,C0191
+R11337,11/10/2026,Lodwar,Milk,Dairy,3,65,Cash,
+R11338,11/10/2026,Kitale,Matches,Household,1,20,M-Pesa,
+R11339,11/10/2026,Kakuma Town,Salt,Cooking,2,36,Credit,C0227
+R11340,11/10/2026,Kitale,Cooking oil,Cooking,2,320,M-Pesa,C0282
+R11341,11/10/2026,Kakuma Town,Soap,Household,2,85,M-Pesa,C0271
+R11342,11/10/2026,Kakuma Town,Kale,Produce,1,30,M-Pesa,C0095
+R11343,11/10/2026,Lodwar,Kale,Produce,2,30,Cash,C0289
+R11344,11/10/2026,Kitale,Kale,Produce,2,30,M-Pesa,
+R11345,12/10/2026,Lodwar,Water,Drinks,2,50,Card,C0211
+R11346,12/10/2026,Kakuma Town,Milk,DAIRY,2,65,Card,C0314
+R11347,12/10/2026,Kitale,Detergent,Household,1,270,M-Pesa,
+R11348,12/10/2026,Lodwar,Juice,Drinks,3,130,Cash,
+R11349,12/10/2026,Kakuma Town,Rice,Grains,4,290,Cash,C0069
+R11350,12/10/2026,Kakuma Town,Tomatoes,Produce,2,90,M-Pesa,C0183
+R11351,12/10/2026,Kakuma Town,Milk,Dairy,4,65,Cash,
+R11352,12/10/2026,Kitale,Salt,Cooking,2,40,Cash,
+R11353,12/10/2026,Kakuma Town,Soda,Drinks,2,70,M-Pesa,
+R11354,12/10/2026,Kakuma Town,Cooking oil,Cooking,3,320,Cash,
+R11355,12/10/2026,Kitale,Tomatoes,Produce,1,90,M-Pesa,
+R11356,12/10/2026,Kitale,Juice,Drinks,2,130,Cash,
+R11357,12/10/2026,Kakuma Town,Sugar,Cooking,2,165,M-Pesa,
+R11358,12/10/2026,Kitale,Wheat flour,Grains,2,190,Cash,
+R11359,12/10/2026,Lodwar,Tea leaves,Cooking,2,120,Credit,C0307
+R11360,12/10/2026,Lodwar,Rice,Grains,5,290,Cash,C0028
+R11361,12/10/2026,Lodwar,Soda,Drinks,2,70,Cash,
+R11362,12/10/2026,Kitale,Milk,Dairy,2,65,Cash,
+R11363,12/10/2026,Kakuma Town,Water,Drinks,2,50,,
+R11364,12/10/2026,Kitale,Wheat flour,Grains,2,190,,
+R11365,12/10/2026,Kakuma Town,Water,Drinks,3,50,Cash,
+R11366,12/10/2026,Lodwar,Milk,Dairy,2,65,Cash,C0206
+R11367,12/10/2026,Kitale,Soda,Drinks,3,70,Cash,C0223
+R11368,12/10/2026,Kakuma Town,Soap,Household,2,85,Cash,C0113
+R11369,12/10/2026,Kakuma Town,Maize flour,Grains,2,180,Cash,C0268
+R11370,12/10/2026,Kakuma Town,Wheat flour,Grains,2,171,M-Pesa,C0158
+R11371,12/10/2026,Kitale,Water,Drinks,5,50,M-Pesa,C0026
+R11372,12/10/2026,Kakuma Town,Milk,Dairy,3,65,M-Pesa,
+R11373,12/10/2026,Lodwar,Onions,Produce,2,100,M-Pesa,
+R11374,12/10/2026,Kakuma Town,Maize flour,Grains,2,180,M-Pesa,
+R11375,12/10/2026,Kakuma Town,Milk,Dairy,1,65,Cash,C0195
+R11376,12/10/2026,Kakuma Town,Water,Drinks,1,50,M-Pesa,
+R11377,12/10/2026,Lodwar,Juice,Drinks,6,130,Card,
+R11378,12/10/2026,Kakuma Town,Juice,Drinks,3,130,Cash,
+R11379,12/10/2026,Lodwar,Kale,Produce,1,30,,
+R11380,12/10/2026,Lodwar,Eggs,Dairy,5,480,mpesa,
+R11381,12/10/2026,Kitale,Salt,Cooking,1,40,Cash,C0218
+R11382,12/10/2026,Lodwar,Water,Drinks,3,50,Cash,
+R11383,12/10/2026,Kakuma Town,Tomatoes,Produce,2,90,Cash,
+R11384,12/10/2026,Kakuma Town,Soap,Household,2,85,Cash,C0316
+R11385,12/10/2026,Kakuma Town,Water,Drinks,3,50,Cash,
+R11386,12/10/2026,Kakuma Town,Maize flour,Grains,2,180,Cash,C0204
+R11387,12/10/2026,Lodwar,Milk,Dairy,5,65,Cash,C0149
+R11388,12/10/2026,Lodwar,Water,DRINKS,1,45,Cash,C0062
+R11389,12/10/2026,Kitale,Tomatoes,Produce,2,90,Cash,C0021
+R11390,12/10/2026,Kitale,Butter,Dairy,4,250,Cash,C0303
+R11391,12/10/2026,Lodwar,Wheat flour,Grains,2,190,,C0173
+R11392,12/10/2026,Lodwar,Milk,Dairy,2,65,Cash,C0174
+R11393,12/10/2026,Kitale,Tomatoes,Produce,3,90,,
+R11394,12/10/2026,Lodwar,Salt,Cooking,2,40,Cash,
+R11395,12/10/2026,Lodwar,Cooking oil,Cooking,3,320,Cash,C0252
+R11396,12/10/2026,Kakuma Town,Sugar,Cooking,4,165,M-Pesa,
+R11397,12/10/2026,Lodwar,Soda,Drinks,3,70,Cash,
+R11398,12/10/2026,Kakuma Town,Matches,Household,1,20,Cash,
+R11399,12/10/2026,Kakuma Town,Rice,Grains,4,290,M-Pesa,C0185
+R11400,12/10/2026,Kakuma Town,Onions,Produce,1,100,M-Pesa,
+R11401,12/10/2026,Kakuma Town,Kale,Produce,2,30,Cash,C0226
+R11402,12/10/2026,Lodwar,Juice,Drinks,2,130,Cash,C0006
+R11403,12/10/2026,Kitale,Rice,Grains,1,290,Mpesa,
+R11404,12/10/2026,Kakuma Town,Soda,Drinks,1,70,M-Pesa,C0291
+R11405,12/10/2026,Kakuma Town,Maize flour,Grains,3,180,Cash,
+R11406,12/10/2026,Lodwar,Water,Drinks,3,50,M-Pesa,C0187
+R11407,12/10/2026,Kitale,Matches,Household,3,18,Cash,C0236
+R11408,12/10/2026,Kakuma Town,Water,Drinks,2,50,M-Pesa,C0233
+R11409,12/10/2026,Kitale,Soda,Drinks,5,70,M-Pesa,
+R11410,12/10/2026,Kakuma Town,Juice,Drinks,2,130,Cash,C0010
+R11411,12/10/2026,Lodwar,Soap,Household,2,85,Card,C0015
+R11412,12/10/2026,Kakuma Town,Tea leaves,Cooking,1,120,Mpesa,
+R11413,12/10/2026,Lodwar,Juice,Drinks,3,130,Cash,
+R11414,12/10/2026,Kitale,Wheat flour,Grains,2,171,M-Pesa,
+R11415,12/10/2026,Kitale,Soap,Household,6,85,M-Pesa,
+R11416,12/10/2026,Lodwar,Salt,Cooking,3,40,Cash,C0109
+R11417,12/10/2026,kitale,Butter,Dairy,4,225,Card,C0050
+R11418,12/10/2026,Kakuma Town,Detergent,Household,5,270,Cash,
+R11419,12/10/2026,Kitale,Salt,Cooking,2,40,Cash,
+R11420,12/10/2026,kakuma town,Eggs,Dairy,3,,M-Pesa,C0293
+R11421,12/10/2026,Kakuma Town,Wheat flour,Grains,2,190,Cash,C0187
+R11422,12/10/2026,Kitale,Soap,Household,2,85,Card,C0202
+R11423,12/10/2026,Kitale,Rice,Grains,4,290,M-Pesa,C0075
+R11424,12/10/2026,Kakuma Town,Eggs,Dairy,3,480,Cash,C0314
+R11425,12/10/2026,Lodwar,Sugar,Cooking,1,165,Cash,
+R11426,12/10/2026,Lodwar,Soda,Drinks,3,70,Cash,C0045
+R11427,12/10/2026,Lodwar,Kale,Produce,1,30,Credit,C0258
+R11428,12/10/2026,Lodwar,Detergent,Household,2,270,Cash,
+R11429,12/10/2026,Kakuma Town,Rice,Grains,4,290,Cash,
+R11430,12/10/2026,Lodwar,Butter,Dairy,2,250,Cash,
+R11431,12/10/2026,Kakuma Town,Wheat flour,Grains,3,190,Cash,
+R11432,12/10/2026,Lodwar,Wheat flour,Grains,3,190,Cash,
+R11433,12/10/2026,Kakuma Town,Soap,Household,3,85,Cash,
+R11434,12/10/2026,Kakuma Town,Wheat flour,Grains,-2,190,M-Pesa,C0198
+R11435,12/10/2026,Lodwar,Salt,Cooking,3,40,M-Pesa,
+R11436,12/10/2026,Lodwar,Water,Drinks,3,50,M-PESA,C0042
+R11437,12/10/2026,Lodwar,Soda,Drinks,3,70,Cash,
+R11438,12/10/2026,Lodwar,Onions,Produce,4,100,Cash,
+R11438,12/10/2026,Lodwar,Onions,Produce,4,100,Cash,
+R11439,12/10/2026,Lodwar,Water,Drinks,4,50,Card,
+R11440,12/10/2026,Lodwar,Salt,Cooking,2,40,Card,
+R11441,12/10/2026,Lodwar,Detergent,Household,4,270,M-Pesa,C0129
+R11442,13/10/2026,Lodwar,Maize flour,Grains,2,180,Cash,
+R11443,13/10/2026,KITALE,Eggs,Dairy,4,480,M-Pesa,
+R11444,13/10/2026,Kakuma Town,Eggs,Dairy,1,480,M-Pesa,
+R11445,13/10/2026,Kitale,Onions,Produce,3,100,M-Pesa,C0049
+R11446,13/10/2026,Kitale,Milk,Dairy,4,65,Cash,C0060
+R11447,13/10/2026,KAKUMA TOWN,Soap,household,4,85,Card,
+R11448,13/10/2026,Kakuma Town,Salt,Cooking,4,40,M-Pesa,C0029
+R11449,13/10/2026,Kakuma Town,Rice,Grains,2,290,Cash,C0070
+R11450,13/10/2026,Kitale,Eggs,Dairy,1,480,Card,
+R11451,13/10/2026,Kakuma Town,Salt,Cooking,2,40,M-Pesa,C0163
+R11452,13/10/2026,Lodwar,Water,Drinks,1,50,Card,
+R11453,13/10/2026,kakuma town,Rice,Grains,2,290,Cash,
+R11454,13/10/2026,Lodwar,Wheat flour,Grains,4,190,Cash,C0121
+R11455,13/10/2026,Lodwar,Milk,Dairy,4,65,Card,
+R11456,13/10/2026,Kitale,Matches,Household,2,20,Cash,C0065
+R11457,13/10/2026,Kakuma Town,Water,Drinks,2,50,Cash,C0218
+R11458,13/10/2026,Kakuma Town,Eggs,Dairy,3,480,,C0224
+R11459,13/10/2026,Lodwar,Sugar,Cooking,2,165,M-Pesa,C0008
+R11460,13/10/2026,Kakuma Town,Cooking oil,Cooking,2,320,Cash,C0133
+R11461,13/10/2026,Lodwar,Detergent,Household,1,270,Cash,C0090
+R11462,13/10/2026,Kitale,Wheat flour,Grains,1,171,M-Pesa,C0270
+R11463,13/10/2026,Kitale,Water,Drinks,2,50,Cash,C0194
+R11464,13/10/2026,Kakuma Town,Maize flour,Grains,1,180,M-Pesa,
+R11465,13/10/2026,Kakuma Town,Maize flour,Grains,2,180,Cash,
+R11466,13/10/2026,Kitale,Eggs,Dairy,4,480,,
+R11467,13/10/2026,Kitale,Onions,Produce,4,100,M-Pesa,
+R11468,13/10/2026,Kitale,Soda,Drinks,1,63,M-Pesa,
+R11469,13/10/2026,Kitale,Maize flour,Grains,3,180,M-Pesa,
+R11470,13/10/2026,Kitale,Water,Drinks,2,50,M-Pesa,C0092
+R11471,13/10/2026,Kitale,Eggs,Dairy,1,480,Cash,
+R11472,13/10/2026,Lodwar,Water,Drinks,4,50,Cash,
+R11473,13/10/2026,Lodwar,Milk,Dairy,3,58,Cash,
+R11474,13/10/2026,Lodwar,Matches,Household,3,20,Cash,C0199
+R11475,13/10/2026,Lodwar,Cooking oil,Cooking,2,320,Cash,C0270
+R11476,13/10/2026,Kitale,Eggs,Dairy,3,480,M-Pesa,
+R11477,13/10/2026,Lodwar,Soda,Drinks,4,70,M-Pesa,
+R11478,13/10/2026,Kakuma Town,Soda,Drinks,1,70,mpesa,C0249
+R11479,13/10/2026,Kitale,Onions,Produce,4,100,M-Pesa,
+R11480,13/10/2026,Kakuma Town,Eggs,Dairy,3,480,M-Pesa,C0257
+R11481,13/10/2026,Kakuma Town,Milk,Dairy,2,65,M-Pesa,
+R11482,13/10/2026,Kitale,Tomatoes,Produce,1,90,Card,
+R11483,13/10/2026,Lodwar,Water,Drinks,3,50,M-Pesa,
+R11484,13/10/2026,Kitale,Juice,Drinks,1,130,Cash,
+R11485,13/10/2026,Kitale,Salt,Cooking,4,40,Cash,
+R11486,13/10/2026,Kakuma Town,Milk,Dairy,1,65,Cash,
+R11487,13/10/2026,Lodwar,Matches,Household,1,20,M-Pesa,
+R11488,13/10/2026,Kitale,Water,Drinks,2,45,Cash,
+R11489,13/10/2026,Kitale,Wheat flour,Grains,2,190,M-Pesa,
+R11490,13/10/2026,Lodwar,Sugar,Cooking,2,165,Cash,
+R11491,13/10/2026,Lodwar,Salt,Cooking,3,40,M-Pesa,C0293
+R11492,13/10/2026,Kakuma Town,Rice,Grains,3,290,Card,
+R11493,13/10/2026,Lodwar,Butter,Dairy,5,250,M-Pesa,
+R11494,13/10/2026,Kitale,Wheat flour,Grains,3,190,Cash,C0210
+R11495,13/10/2026,Lodwar,Rice,GRAINS,1,290,Cash,
+R11496,13/10/2026,Kakuma Town,Wheat flour,Grains,4,190,M-Pesa,C0276
+R11497,13/10/2026,Lodwar,Juice,Drinks,3,130,Card,
+R11498,13/10/2026,Lodwar,Water,Drinks,2,50,Cash,C0239
+R11499,13/10/2026,Lodwar,Wheat flour,Grains,3,190,M-Pesa,C0158
+R11500,13/10/2026,Lodwar,Milk,Dairy,3,65,Cash,C0265
+R11501,13/10/2026,Kakuma Town,Kale,Produce,2,30,Cash,
+R11502,13/10/2026,Lodwar,Kale,Produce,3,30,Cash,
+R11503,13/10/2026,Kitale,Sugar,Cooking,5,165,Card,C0187
+R11504,13/10/2026,Kakuma Town,Juice,Drinks,3,130,M-Pesa,
+R11505,13/10/2026,Kakuma Town,Kale,Produce,2,30,Card,C0143
+R11506,13/10/2026,Kakuma Town,Cooking oil,Cooking,3,320,M-Pesa,
+R11507,13/10/2026,Lodwar,Tomatoes,Produce,1,90,Cash,
+R11508,13/10/2026,Kakuma Town,Rice,Grains,2,290,Card,
+R11509,13/10/2026,Lodwar,Onions,Produce,4,100,M-Pesa,C0189
+R11510,13/10/2026,Lodwar,Maize flour,Grains,2,180,Cash,
+R11511,13/10/2026,Kakuma Town,Cooking oil,Cooking,1,320,Cash,C0054
+R11512,13/10/2026,Kitale,Milk,Dairy,2,65,M-PESA,C0237
+R11513,13/10/2026,Lodwar,Water,Drinks,3,50,M-Pesa,
+R11514,13/10/2026,Lodwar,Milk,Dairy,3,65,Mpesa,C0095
+R11515,13/10/2026,Kakuma Town,Wheat flour,Grains,3,190,Card,
+R11516,13/10/2026,Kitale,Cooking oil,Cooking,3,320,M-Pesa,
+R11517,13/10/2026,Kitale,Tomatoes,Produce,1,90,Cash,
+R11518,13/10/2026,kakuma town,Maize flour,Grains,5,180,M-Pesa,C0162
+R11519,13/10/2026,Lodwar,Sugar,Cooking,2,165,M-Pesa,
+R11520,13/10/2026,Kitale,Eggs,Dairy,-1,480,Cash,
+R11521,13/10/2026,Kakuma Town,Onions,Produce,2,100,Cash,
+R11522,13/10/2026,Kakuma Town,Juice,Drinks,2,130,M-Pesa,
+R11523,13/10/2026,Lodwar,Milk,Dairy,4,65,Mpesa,
+R11524,13/10/2026,Lodwar,Maize flour,Grains,5,180,Cash,
+R11525,13/10/2026,Kakuma Town,Juice,Drinks,1,130,,
+R11526,13/10/2026,Kitale,Rice,Grains,3,290,Cash,
+R11527,13/10/2026,Kakuma Town,Soap,Household,6,85,Cash,C0220
+R11528,13/10/2026,Lodwar,Water,Drinks,3,50,M-Pesa,
+R11529,13/10/2026,Kakuma Town,Detergent,Household,2,270,Cash,
+R11530,13/10/2026,Kakuma Town,Soda,Drinks,1,70,M-Pesa,C0006
+R11531,13/10/2026,Kitale,Water,Drinks,5,50,M-Pesa,
+R11532,13/10/2026,Lodwar,Soda,Drinks,2,70,Cash,C0025
+R11533,13/10/2026,Lodwar,Eggs,Dairy,3,480,Credit,
+R11534,13/10/2026,Lodwar,Maize flour,Grains,3,180,Cash,
+R11535,13/10/2026,Kitale,Kale,Produce,-1,30,Card,
+R11536,13/10/2026,Kitale,Cooking oil,Cooking,2,,Cash,C0080
+R11537,13/10/2026,Lodwar,Maize flour,Grains,1,180,Cash,C0194
+R11538,13/10/2026,Kakuma Town,Tea leaves,Cooking,1,120,M-Pesa,
+R11539,13/10/2026,Kakuma Town,Tomatoes,Produce,2,90,Cash,C0264
+R11540,13/10/2026,Lodwar,Eggs,Dairy,2,480,Cash,
+R11541,13/10/2026,Lodwar,Tea leaves,cooking,1,120,Cash,
+R11542,13/10/2026,Kitale,Tea leaves,Cooking,3,120,Cash,
+R11543,13/10/2026,Kitale,Eggs,Dairy,3,480,M-Pesa,
+R11544,13/10/2026,Lodwar,Juice,Drinks,4,130,M-Pesa,
+R11545,13/10/2026,Kakuma Town,Wheat flour,grains,4,171,Cash,
+R11546,13/10/2026,Kakuma Town,Sugar,Cooking,,165,M-Pesa,
+R11547,14/10/2026,Kakuma Town,Onions,Produce,1,100,Cash,C0191
+R11548,14/10/2026,Kitale,Sugar,Cooking,1,165,Cash,
+R11549,14/10/2026,Kakuma Town,Wheat flour,Grains,1,190,Cash,C0183
+R11550,14/10/2026,Kakuma Town,Wheat flour,Grains,3,190,M-Pesa,
+R11551,14/10/2026,Kitale,Salt,Cooking,5,40,,
+R11552,14/10/2026,Kitale,Sugar,Cooking,3,165,M-Pesa,
+R11553,14/10/2026,Kakuma Town,Eggs,Dairy,2,480,Credit,
+R11554,14/10/2026,Kakuma Town,Milk,Dairy,1,65,M-Pesa,
+R11555,14/10/2026,Lodwar,Water,Drinks,3,50,M-Pesa,
+R11556,14/10/2026,Kitale,Maize flour,Grains,1,180,Cash,
+R11557,14/10/2026,Kakuma Town,Onions,Produce,3,100,mpesa,
+R11558,14/10/2026,Kakuma Town,Matches,Household,2,20,Cash,C0142
+R11559,14/10/2026,Kakuma Town,Eggs,Dairy,1,480,Cash,C0249
+R11560,14/10/2026,Kakuma Town,Salt,Cooking,4,,mpesa,
+R11561,14/10/2026,Kakuma Town,Juice,Drinks,3,130,M-Pesa,C0102
+R11562,14/10/2026,Kitale,Maize flour,Grains,1,180,Cash,
+R11563,14/10/2026,Kakuma Town,Rice,Grains,1,290,M-Pesa,
+R11564,14/10/2026,Kakuma Town,Sugar,Cooking,2,148,Cash,
+R11565,14/10/2026,Lodwar,Soap,Household,2,85,M-Pesa,C0086
+R11566,14/10/2026,Kakuma Town,Soda,Drinks,3,70,Cash,
+R11567,14/10/2026,Lodwar,Kale,Produce,2,30,Card,C0314
+R11568,14/10/2026,Lodwar,Milk,Dairy,1,65,M-Pesa,
+R11569,14/10/2026,Kakuma Town,Wheat flour,Grains,2,190,M-Pesa,
+R11570,14/10/2026,Kitale,Soda,Drinks,3,70,M-Pesa,
+R11571,14/10/2026,Kitale,Matches,Household,2,20,Cash,
+R11572,14/10/2026,Lodwar,Milk,Dairy,1,65,M-Pesa,
+R11573,14/10/2026,Kakuma Town,Maize flour,Grains,2,180,M-Pesa,
+R11574,14/10/2026,Kitale,Wheat flour,Grains,6,190,M-Pesa,
+R11575,14/10/2026,Kitale,Wheat flour,Grains,5,190,M-Pesa,
+R11576,14/10/2026,Kitale,Juice,Drinks,3,130,M-PESA,C0084
+R11577,14/10/2026,Kitale,Salt,Cooking,2,40,Card,C0289
+R11578,14/10/2026,Kakuma Town,Soap,Household,3,85,M-Pesa,
+R11579,14/10/2026,Kitale,Water,Drinks,3,50,M-Pesa,
+R11580,14/10/2026,Kakuma Town,Milk,Dairy,5,65,Cash,
+R11581,14/10/2026,Lodwar,Cooking oil,cooking,2,320,M-Pesa,
+R11582,14/10/2026,Kakuma Town,Sugar,Cooking,2,165,M-Pesa,
+R11583,14/10/2026,Kitale,Juice,Drinks,3,130,M-Pesa,C0048
+R11584,14/10/2026,Lodwar,Milk,Dairy,1,65,M-Pesa,C0224
+R11585,14/10/2026,Kakuma Town,Detergent,Household,2,270,Cash,C0120
+R11586,14/10/2026,Kakuma Town,Water,Drinks,3,50,M-Pesa,
+R11587,14/10/2026,Kitale,Tomatoes,Produce,3,90,Cash,C0179
+R11588,14/10/2026,Kakuma Town,Salt,Cooking,4,40,M-Pesa,
+R11589,14/10/2026,Kitale,Onions,Produce,3,90,M-Pesa,C0255
+R11590,14/10/2026,Kakuma Town,Soda,Drinks,1,70,M-Pesa,
+R11591,14/10/2026,Kitale,Matches,Household,4,20,M-Pesa,
+R11592,14/10/2026,Lodwar,Sugar,Cooking,4,165,Cash,
+R11593,14/10/2026,Kakuma Town,Cooking oil,Cooking,3,320,Cash,
+R11594,14/10/2026,Kitale,Kale,Produce,3,30,Cash,
+R11595,14/10/2026,lodwar,Rice,Grains,3,290,Cash,C0114
+R11596,14/10/2026,Kakuma Town,Maize flour,Grains,1,180,M-Pesa,C0273
+R11597,14/10/2026,Lodwar,Sugar,Cooking,1,,M-Pesa,C0049
+R11598,14/10/2026,Kakuma Town,Salt,Cooking,1,40,M-Pesa,
+R11599,14/10/2026,Lodwar,Water,Drinks,4,50,Cash,C0291
+R11600,14/10/2026,Kitale,Soap,Household,2,85,M-Pesa,
+R11601,14/10/2026,Kakuma Town,Soda,Drinks,4,70,M-Pesa,C0092
+R11602,14/10/2026,KAKUMA TOWN,Cooking oil,Cooking,1,320,Cash,
+R11603,14/10/2026,Kakuma Town,Eggs,Dairy,1,480,Cash,C0130
+R11604,14/10/2026,Kakuma Town,Soap,Household,2,85,M-Pesa,
+R11605,14/10/2026,Kitale,Salt,Cooking,3,40,Card,C0111
+R11606,14/10/2026,Kakuma Town,Cooking oil,Cooking,2,320,Cash,C0283
+R11607,14/10/2026,Kakuma Town,Soda,Drinks,1,70,mpesa,C0208
+R11608,14/10/2026,Kakuma Town,Water,Drinks,2,50,M-Pesa,
+R11609,14/10/2026,Kitale,Sugar,Cooking,1,165,Cash,
+R11610,14/10/2026,Kakuma Town,Soap,Household,1,85,Cash,
+R11611,14/10/2026,Kakuma Town,Milk,Dairy,1,58,Cash,
+R11612,14/10/2026,Kitale,Wheat flour,Grains,2,190,Cash,
+R11613,14/10/2026,Kitale,Salt,Cooking,,,Cash,C0042
+R11614,14/10/2026,Lodwar,Sugar,COOKING,1,165,M-Pesa,
+R11615,14/10/2026,kitale,Milk,Dairy,2,65,M-Pesa,C0178
+R11616,14/10/2026,Kakuma Town,Soda,Drinks,3,70,Cash,C0007
+R11617,14/10/2026,Kakuma Town,Rice,Grains,2,290,Cash,C0001
+R11618,14/10/2026,Kakuma Town,Cooking oil,Cooking,-1,320,M-Pesa,C0113
+R11619,14/10/2026,Lodwar,Onions,Produce,8,90,Cash,C0016
+R11620,14/10/2026,Kakuma Town,Soda,Drinks,3,70,,C0137
+R11621,14/10/2026,Kitale,Wheat flour,Grains,3,190,,
+R11622,14/10/2026,Kakuma Town,Tea leaves,Cooking,1,120,M-Pesa,C0053
+R11623,14/10/2026,Kitale,Milk,Dairy,-2,65,Cash,C0056
+R11624,14/10/2026,Kitale,Soda,Drinks,5,70,M-Pesa,C0116
+R11625,14/10/2026,Kitale,Juice,Drinks,2,130,M-Pesa,C0158
+R11626,14/10/2026,Lodwar,Kale,Produce,1,30,Cash,
+R11627,14/10/2026,Kakuma Town,Milk,Dairy,1,65,Cash,C0276
+R11628,14/10/2026,Kakuma Town,Juice,Drinks,4,130,M-PESA,
+R11629,14/10/2026,Kakuma Town,Soda,Drinks,3,70,M-Pesa,C0272
+R11630,14/10/2026,Kakuma Town,Detergent,Household,2,270,M-Pesa,C0186
+R11631,14/10/2026,Lodwar,Milk,Dairy,2,65,Cash,
+R11632,14/10/2026,Kakuma Town,Wheat flour,Grains,2,190,Cash,
+R11633,14/10/2026,Kitale,Detergent,Household,1,270,M-Pesa,C0312
+R11634,14/10/2026,Lodwar,Kale,Produce,4,30,M-Pesa,C0152
+R11635,14/10/2026,Kitale,Soap,Household,1,85,Cash,
+R11636,14/10/2026,Kitale,Tomatoes,Produce,2,90,Cash,C0003
+R11637,14/10/2026,Kitale,Butter,Dairy,2,250,M-Pesa,
+R11638,14/10/2026,Kitale,Soda,Drinks,1,70,Cash,
+R11639,14/10/2026,Lodwar,Juice,Drinks,4,130,,
+R11640,14/10/2026,Kitale,Milk,Dairy,2,65,,C0066
+R11641,14/10/2026,Kakuma Town,Detergent,Household,3,270,Cash,
+R11642,14/10/2026,Kakuma Town,Soda,Drinks,1,70,M-Pesa,
+R11643,14/10/2026,Kitale,Eggs,Dairy,2,480,Cash,
+R11644,14/10/2026,Lodwar,Milk,Dairy,1,65,Cash,
+R11645,14/10/2026,Kitale,Tea leaves,Cooking,2,120,Cash,
+R11646,14/10/2026,Lodwar,Sugar,Cooking,1,165,Cash,
+R11647,14/10/2026,Lodwar,Cooking oil,Cooking,2,320,M-Pesa,
+R11648,14/10/2026,Lodwar,Water,Drinks,2,50,Card,C0147
+R11649,14/10/2026,Kitale,Maize flour,grains,2,162,Credit,
+R11650,14/10/2026,Kakuma Town,Matches,Household,2,20,M-Pesa,
+R11651,14/10/2026,Lodwar,Maize flour,Grains,3,180,M-Pesa,
+R11652,14/10/2026,Lodwar,Milk,Dairy,3,65,Cash,
+R11653,14/10/2026,Kakuma Town,Soda,Drinks,3,70,M-Pesa,C0196
+R11654,14/10/2026,Kakuma Town,Water,Drinks,1,50,M-Pesa,C0096
+R11655,14/10/2026,Lodwar,Cooking oil,Cooking,1,320,Card,C0050
+R11656,14/10/2026,Kitale,Salt,Cooking,2,40,M-Pesa,
+R11657,15/10/2026,Lodwar,Detergent,Household,3,270,Cash,C0204
+R11658,15/10/2026,Lodwar,Milk,Dairy,5,65,M-Pesa,
+R11659,15/10/2026,Lodwar,Cooking oil,COOKING,3,320,M-Pesa,
+R11660,15/10/2026,Lodwar,Tea leaves,Cooking,4,120,M-Pesa,
+R11661,15/10/2026,Kitale,Matches,Household,2,20,Cash,C0207
+R11662,15/10/2026,Kakuma Town,Soda,Drinks,2,70,M-Pesa,C0299
+R11663,15/10/2026,Kitale,Juice,Drinks,3,130,Cash,C0196
+R11664,15/10/2026,Kakuma Town,Onions,Produce,2,100,Cash,
+R11665,15/10/2026,Lodwar,Salt,Cooking,1,40,Credit,C0069
+R11666,15/10/2026,Kakuma Town,Juice,Drinks,1,130,,
+R11667,15/10/2026,Kakuma Town,Salt,Cooking,5,40,Credit,
+R11668,15/10/2026,Lodwar,Juice,Drinks,4,130,Cash,C0150
+R11669,15/10/2026,Kakuma Town,Milk,Dairy,1,65,mpesa,C0201
+R11670,15/10/2026,Kakuma Town,Soda,Drinks,3,70,Cash,C0218
+R11671,15/10/2026,Kitale,Tomatoes,Produce,5,90,M-Pesa,
+R11672,15/10/2026,Lodwar,Juice,Drinks,3,130,Cash,
+R11673,15/10/2026,Kitale,Cooking oil,Cooking,3,320,Cash,C0234
+R11673,15/10/2026,Kitale,Cooking oil,Cooking,3,320,Cash,C0234
+R11674,15/10/2026,Kakuma Town,Milk,Dairy,1,58,M-Pesa,
+R11675,15/10/2026,Kakuma Town,Cooking oil,Cooking,1,320,Cash,
+R11676,15/10/2026,Kakuma Town,Water,Drinks,1,50,Cash,C0222
+R11677,15/10/2026,Kakuma Town,Milk,Dairy,3,65,M-Pesa,
+R11678,15/10/2026,Kakuma Town,Water,Drinks,2,50,Card,C0264
+R11679,15/10/2026,Kitale,Wheat flour,Grains,1,190,Cash,
+R11680,15/10/2026,Kitale,Juice,Drinks,2,130,Cash,
+R11681,15/10/2026,Lodwar,Eggs,Dairy,3,480,M-Pesa,
+R11682,15/10/2026,Lodwar,Sugar,Cooking,2,148,M-Pesa,
+R11683,15/10/2026,Kitale,Tea leaves,Cooking,1,120,mpesa,
+R11684,15/10/2026,Kakuma Town,Water,Drinks,1,45,Credit,
+R11685,15/10/2026,Lodwar,Water,Drinks,1,50,Cash,C0249
+R11686,15/10/2026,Kitale,Juice,Drinks,3,,M-Pesa,
+R11687,15/10/2026,Kakuma Town,Milk,Dairy,2,65,Cash,C0178
+R11688,15/10/2026,Lodwar,Soap,Household,3,76,Card,C0223
+R11689,15/10/2026,Kitale,Soda,Drinks,2,70,M-Pesa,
+R11690,15/10/2026,Kitale,Soap,Household,2,85,Cash,
+R11691,15/10/2026,Kakuma Town,Detergent,Household,1,270,Cash,C0058
+R11692,15/10/2026,Kakuma Town,Wheat flour,grains,2,190,Cash,
+R11693,15/10/2026,Lodwar,Tomatoes,Produce,2,90,M-Pesa,
+R11694,15/10/2026,Kitale,Tea leaves,COOKING,1,120,M-Pesa,
+R11695,15/10/2026,Lodwar,Butter,Dairy,2,250,M-Pesa,
+R11696,15/10/2026,Kakuma Town,Soda,Drinks,3,70,Card,C0111
+R11697,15/10/2026,Kitale,Milk,Dairy,4,65,Cash,
+R11698,15/10/2026,Kakuma Town,Detergent,Household,3,270,Card,C0285
+R11699,15/10/2026,Kitale,Soap,Household,3,85,M-Pesa,
+R11700,15/10/2026,Lodwar,Tea leaves,Cooking,2,120,M-Pesa,C0220
+R11701,15/10/2026,Kitale,Rice,Grains,3,290,Cash,C0173
+R11702,15/10/2026,Kitale,Sugar,Cooking,5,165,M-Pesa,C0239
+R11703,15/10/2026,Lodwar,Kale,Produce,1,30,M-Pesa,
+R11704,15/10/2026,Kakuma Town,Wheat flour,Grains,1,190,Cash,C0002
+R11705,15/10/2026,Kakuma Town,Salt,Cooking,5,40,M-Pesa,C0048
+R11706,15/10/2026,Kitale,Milk,Dairy,2,65,M-Pesa,
+R11707,15/10/2026,Kakuma Town,Water,Drinks,2,50,M-Pesa,C0216
+R11708,15/10/2026,Kitale,Juice,Drinks,3,130,Cash,C0137
+R11709,15/10/2026,Lodwar,Milk,Dairy,4,65,mpesa,
+R11710,15/10/2026,Kitale,Tea leaves,Cooking,2,120,Cash,
+R11711,15/10/2026,Lodwar,Water,Drinks,1,50,Credit,
+R11712,15/10/2026,Kakuma Town,Water,Drinks,-2,50,M-Pesa,
+R11713,15/10/2026,Kitale,Wheat flour,Grains,4,190,Cash,C0302
+R11714,15/10/2026,Lodwar,Salt,Cooking,1,40,Cash,
+R11715,15/10/2026,Kakuma Town,Milk,Dairy,2,65,M-Pesa,C0032
+R11716,15/10/2026,Kitale,Maize flour,Grains,3,180,Cash,
+R11717,15/10/2026,Kakuma Town,Soda,Drinks,1,63,Cash,C0038
+R11718,15/10/2026,Kitale,Milk,Dairy,2,65,M-Pesa,C0212
+R11719,15/10/2026,Kitale,Soda,drinks,2,70,Card,
+R11720,15/10/2026,Kitale,Juice,Drinks,2,130,M-Pesa,
+R11721,15/10/2026,Kitale,Tomatoes,Produce,2,90,M-Pesa,C0100
+R11722,15/10/2026,Kakuma Town,Eggs,Dairy,3,480,M-Pesa,C0022
+R11723,15/10/2026,Lodwar,Butter,Dairy,2,250,Cash,
+R11724,15/10/2026,Kakuma Town,Wheat flour,Grains,2,190,M-Pesa,C0248
+R11724,15/10/2026,Kakuma Town,Wheat flour,Grains,2,190,M-Pesa,C0248
+R11725,15/10/2026,Lodwar,Rice,Grains,3,290,Cash,
+R11726,15/10/2026,Kitale,Eggs,Dairy,4,480,Cash,C0028
+R11727,15/10/2026,Lodwar,Butter,Dairy,1,250,Cash,
+R11728,15/10/2026,Kitale,Water,Drinks,1,50,Cash,C0007
+R11729,15/10/2026,Kakuma Town,Wheat flour,Grains,4,190,M-Pesa,C0257
+R11730,15/10/2026,Kitale,Maize flour,Grains,1,180,M-Pesa,C0164
+R11731,15/10/2026,Lodwar,Sugar,Cooking,2,165,Cash,
+R11731,15/10/2026,Lodwar,Sugar,Cooking,2,165,Cash,
+R11732,15/10/2026,Lodwar,Kale,Produce,2,30,M-Pesa,
+R11733,15/10/2026,KITALE,Onions,Produce,3,100,Cash,
+R11734,15/10/2026,Kakuma Town,Butter,Dairy,2,225,Cash,C0188
+R11735,15/10/2026,Kakuma Town,Kale,Produce,1,30,M-Pesa,
+R11736,15/10/2026,Kakuma Town,Sugar,Cooking,2,165,M-Pesa,
+R11737,15/10/2026,Kakuma Town,Detergent,Household,3,,Cash,C0096
+R11738,15/10/2026,Kitale,Cooking oil,Cooking,2,320,Cash,
+R11739,15/10/2026,Kakuma Town,Butter,Dairy,3,250,M-Pesa,C0219
+R11740,15/10/2026,Kakuma Town,Water,Drinks,3,50,Cash,C0014
+R11741,15/10/2026,Lodwar,Cooking oil,Cooking,3,320,M-Pesa,
+R11742,15/10/2026,Lodwar,Kale,Produce,3,30,M-Pesa,C0236
+R11743,15/10/2026,kitale,Soda,Drinks,3,70,Cash,
+R11744,15/10/2026,Lodwar,Milk,Dairy,3,65,M-Pesa,C0130
+R11745,15/10/2026,Kitale,Detergent,HOUSEHOLD,3,270,M-Pesa,
+R11746,15/10/2026,Lodwar,Water,Drinks,3,50,M-Pesa,C0091
+R11747,15/10/2026,Lodwar,Onions,Produce,2,100,M-Pesa,
+R11748,15/10/2026,Kitale,Onions,Produce,6,100,Cash,
+R11749,15/10/2026,Kitale,Sugar,Cooking,1,165,M-Pesa,C0100
+R11750,15/10/2026,Kitale,Water,Drinks,3,50,M-Pesa,
+R11751,15/10/2026,Kakuma Town,Juice,Drinks,3,130,Cash,C0203
+R11752,15/10/2026,Kakuma Town,Milk,Dairy,3,65,Credit,
+R11753,16/10/2026,Lodwar,Salt,Cooking,3,40,Credit,C0185
+R11754,16/10/2026,Kitale,Kale,Produce,1,30,M-Pesa,
+R11755,16/10/2026,Kakuma Town,Cooking oil,Cooking,2,320,M-Pesa,
+R11756,16/10/2026,Kakuma Town,Tea leaves,Cooking,2,120,Cash,C0116
+R11757,16/10/2026,Kitale,Water,Drinks,1,50,M-Pesa,C0138
+R11758,16/10/2026,Kitale,Detergent,Household,5,270,Cash,C0282
+R11759,16/10/2026,Kakuma Town,Onions,Produce,2,100,Cash,
+R11760,16/10/2026,kitale,Juice,Drinks,1,130,Card,C0234
+R11761,16/10/2026,Lodwar,Salt,Cooking,4,40,M-Pesa,C0106
+R11762,16/10/2026,Kitale,Wheat flour,Grains,3,190,M-Pesa,C0090
+R11763,16/10/2026,Lodwar,Tomatoes,Produce,1,81,Cash,
+R11764,16/10/2026,Kitale,Soap,Household,2,85,Cash,
+R11765,16/10/2026,Lodwar,Soda,Drinks,3,70,Cash,C0190
+R11766,16/10/2026,Kakuma Town,Soda,Drinks,3,70,Cash,C0035
+R11767,16/10/2026,Kakuma Town,Milk,Dairy,3,65,M-Pesa,
+R11768,16/10/2026,Lodwar,Soda,Drinks,2,70,Cash,
+R11769,16/10/2026,Kakuma Town,Milk,Dairy,2,65,M-Pesa,
+R11770,16/10/2026,Kakuma Town,Salt,Cooking,1,40,Cash,
+R11771,16/10/2026,Kitale,Soap,Household,5,85,Cash,
+R11772,16/10/2026,Kakuma Town,Tomatoes,Produce,1,90,Cash,C0232
+R11773,16/10/2026,Kakuma Town,Rice,Grains,3,261,M-Pesa,
+R11774,16/10/2026,Kitale,Onions,Produce,4,100,,
+R11775,16/10/2026,Kitale,Tomatoes,Produce,5,90,M-Pesa,
+R11776,16/10/2026,Kakuma Town,Soap,Household,2,85,M-Pesa,
+R11777,16/10/2026,Lodwar,Milk,Dairy,5,65,Cash,
+R11778,16/10/2026,Lodwar,Rice,Grains,4,290,,
+R11779,16/10/2026,Kakuma Town,Onions,Produce,3,100,Cash,C0282
+R11780,16/10/2026,Kitale,Salt,Cooking,2,40,Cash,
+R11781,16/10/2026,Lodwar,Rice,Grains,1,290,M-Pesa,C0223
+R11782,16/10/2026,Kitale,Rice,Grains,3,290,Card,
+R11783,16/10/2026,Kakuma Town,Cooking oil,Cooking,2,320,Cash,
+R11784,16/10/2026,Kitale,Water,Drinks,4,50,M-Pesa,
+R11785,16/10/2026,kitale,Water,Drinks,2,50,Cash,C0078
+R11786,16/10/2026,Lodwar,Cooking oil,Cooking,3,,M-Pesa,C0184
+R11787,16/10/2026,Lodwar,Eggs,Dairy,6,480,M-Pesa,C0310
+R11788,16/10/2026,Kitale,Soda,Drinks,2,70,M-Pesa,C0144
+R11789,16/10/2026,Kitale,Cooking oil,Cooking,2,320,Cash,C0174
+R11790,16/10/2026,Kitale,Wheat flour,grains,1,190,Cash,
+R11791,16/10/2026,Kakuma Town,Sugar,Cooking,1,165,M-Pesa,C0030
+R11792,16/10/2026,Kakuma Town,Salt,cooking,2,40,Cash,C0011
+R11793,16/10/2026,Kakuma Town,Detergent,Household,5,270,M-Pesa,
+R11794,16/10/2026,Kitale,Soda,Drinks,1,70,Cash,
+R11795,16/10/2026,Lodwar,Maize flour,Grains,1,180,Cash,
+R11796,16/10/2026,Lodwar,Kale,Produce,1,30,Card,
+R11797,16/10/2026,Kitale,Eggs,Dairy,,480,M-Pesa,
+R11798,16/10/2026,Kitale,Milk,Dairy,2,65,Cash,
+R11798,16/10/2026,Kitale,Milk,Dairy,2,65,Cash,
+R11799,16/10/2026,Kitale,Water,Drinks,2,50,M-Pesa,
+R11800,16/10/2026,Lodwar,Juice,Drinks,1,117,M-Pesa,C0001
+R11801,16/10/2026,Kitale,Water,Drinks,1,50,Cash,
+R11802,16/10/2026,Kakuma Town,Matches,Household,3,20,M-Pesa,
+R11803,16/10/2026,Lodwar,Water,Drinks,1,50,M-Pesa,C0097
+R11804,16/10/2026,Kakuma Town,Milk,Dairy,4,65,Cash,C0015
+R11805,16/10/2026,Kitale,Wheat flour,Grains,5,190,M-Pesa,
+R11806,16/10/2026,Kitale,Water,Drinks,2,50,Cash,
+R11807,16/10/2026,Kitale,Milk,Dairy,3,65,Cash,C0029
+R11808,16/10/2026,Kakuma Town,Cooking oil,Cooking,4,320,M-Pesa,
+R11809,16/10/2026,Lodwar,Water,Drinks,2,50,M-Pesa,
+R11810,16/10/2026,Kakuma Town,Wheat flour,Grains,2,190,M-Pesa,
+R11811,16/10/2026,Lodwar,Milk,Dairy,2,65,mpesa,C0006
+R11812,16/10/2026,Lodwar,Kale,Produce,1,27,Cash,C0093
+R11813,16/10/2026,Kitale,Onions,Produce,2,100,Cash,C0020
+R11814,16/10/2026,Kakuma Town,Onions,Produce,2,100,Cash,
+R11815,16/10/2026,Lodwar,Cooking oil,Cooking,2,320,Cash,
+R11816,16/10/2026,Kakuma Town,Cooking oil,Cooking,2,320,M-Pesa,
+R11817,16/10/2026,Lodwar,Soda,Drinks,2,70,M-Pesa,C0021
+R11818,16/10/2026,Kakuma Town,Sugar,cooking,2,165,M-Pesa,
+R11819,16/10/2026,Kakuma Town,Salt,Cooking,3,36,M-Pesa,
+R11819,16/10/2026,Kakuma Town,Salt,Cooking,3,36,M-Pesa,
+R11820,16/10/2026,Kakuma Town,Cooking oil,Cooking,1,288,M-Pesa,
+R11821,16/10/2026,Lodwar,Juice,Drinks,1,130,Cash,
+R11822,16/10/2026,Kitale,Soap,Household,3,85,Cash,
+R11823,16/10/2026,Kitale,Tea leaves,Cooking,3,120,M-Pesa,
+R11824,16/10/2026,Lodwar,Salt,Cooking,-2,40,Cash,C0204
+R11825,16/10/2026,Kakuma Town,Kale,Produce,1,27,Cash,
+R11826,16/10/2026,Kitale,Soap,Household,2,85,Mpesa,C0120
+R11827,16/10/2026,Lodwar,Milk,Dairy,2,65,Cash,C0234
+R11828,16/10/2026,Kakuma Town,Maize flour,Grains,2,162,M-Pesa,
+R11829,16/10/2026,Kitale,Water,Drinks,4,50,M-Pesa,C0289
+R11830,16/10/2026,Lodwar,Wheat flour,Grains,4,190,Cash,C0160
+R11831,16/10/2026,Lodwar,Maize flour,Grains,1,180,Cash,C0085
+R11832,16/10/2026,Kitale,Sugar,Cooking,4,165,Cash,C0224
+R11833,16/10/2026,Kakuma Town,Water,Drinks,2,50,Cash,
+R11834,16/10/2026,Kakuma Town,Sugar,Cooking,2,165,Cash,
+R11835,16/10/2026,Kakuma Town,Water,Drinks,1,50,Card,
+R11836,16/10/2026,Kakuma Town,Eggs,Dairy,3,480,Cash,C0161
+R11837,16/10/2026,Kakuma Town,Eggs,Dairy,4,480,M-Pesa,C0048
+R11838,16/10/2026,Lodwar,Wheat flour,Grains,3,190,Cash,
+R11839,16/10/2026,Kakuma Town,Wheat flour,Grains,1,190,Cash,C0255
+R11840,16/10/2026,Kitale,Water,Drinks,4,50,M-Pesa,C0241
+R11841,16/10/2026,Kitale,Water,DRINKS,2,50,Cash,
+R11842,16/10/2026,Kitale,Milk,Dairy,2,65,M-Pesa,
+R11843,16/10/2026,Lodwar,Kale,Produce,1,30,M-Pesa,
+R11844,16/10/2026,Kakuma Town,Detergent,Household,1,270,M-PESA,C0052
+R11845,16/10/2026,Kakuma Town,Tea leaves,Cooking,3,120,M-Pesa,
+R11846,16/10/2026,Kakuma Town,Soap,household,2,85,Cash,C0070
+R11847,16/10/2026,Kitale,Sugar,Cooking,1,148,M-Pesa,
+R11848,16/10/2026,Lodwar,Water,Drinks,1,50,Cash,C0066
+R11849,16/10/2026,Lodwar,Maize flour,Grains,5,180,M-Pesa,
+R11850,16/10/2026,Kakuma Town,Cooking oil,cooking,3,320,Credit,
+R11851,16/10/2026,Lodwar,Maize flour,Grains,3,0,Cash,C0139
+R11852,16/10/2026,Kakuma Town,Onions,Produce,3,100,Cash,C0193
+R11853,16/10/2026,Kakuma Town,Kale,Produce,2,,Card,
+R11854,16/10/2026,Lodwar,Matches,Household,2,20,Card,C0094
+R11855,16/10/2026,Kakuma Town,Water,Drinks,5,50,M-Pesa,
+R11856,16/10/2026,Kakuma Town,Tea leaves,Cooking,2,120,Cash,C0014
+R11857,16/10/2026,Lodwar,Maize flour,Grains,1,180,Cash,
+R11858,16/10/2026,Kakuma Town,Maize flour,Grains,2,180,Cash,C0070
+R11859,17/10/2026,Lodwar,Water,Drinks,3,50,Cash,C0162
+R11860,17/10/2026,KAKUMA TOWN,Juice,Drinks,1,130,Cash,C0207
+R11861,17/10/2026,Lodwar,Eggs,Dairy,3,480,M-Pesa,C0132
+R11862,17/10/2026,Lodwar,Wheat flour,Grains,2,190,Cash,C0303
+R11863,17/10/2026,Kitale,Soda,Drinks,1,70,Cash,C0008
+R11864,17/10/2026,Lodwar,Soda,Drinks,2,70,Cash,
+R11865,17/10/2026,Kitale,Cooking oil,Cooking,4,320,Card,C0031
+R11866,17/10/2026,Kitale,Eggs,Dairy,6,480,Cash,C0318
+R11867,17/10/2026,Lodwar,Tea leaves,Cooking,1,120,M-Pesa,
+R11868,17/10/2026,Kitale,Salt,Cooking,1,40,M-Pesa,
+R11869,17/10/2026,kakuma town,Soda,Drinks,2,70,Card,C0266
+R11870,17/10/2026,Kakuma Town,Juice,Drinks,4,130,M-Pesa,C0285
+R11871,17/10/2026,Kakuma Town,Eggs,Dairy,3,480,M-PESA,
+R11872,17/10/2026,Lodwar,Eggs,Dairy,1,480,Cash,
+R11873,17/10/2026,kakuma town,Rice,Grains,2,290,M-Pesa,
+R11874,17/10/2026,Kakuma Town,Rice,Grains,3,290,mpesa,
+R11875,17/10/2026,Kakuma Town,Milk,Dairy,3,65,M-Pesa,C0058
+R11876,17/10/2026,Lodwar,Salt,Cooking,1,40,Card,C0244
+R11877,17/10/2026,Kakuma Town,Eggs,Dairy,1,480,M-Pesa,C0221
+R11878,17/10/2026,Kakuma Town,Matches,Household,4,20,Cash,
+R11879,17/10/2026,Lodwar,Kale,Produce,7,30,Cash,
+R11880,17/10/2026,Kakuma Town,Maize flour,Grains,-2,162,M-Pesa,C0314
+R11881,17/10/2026,Kitale,Tea leaves,Cooking,3,108,M-Pesa,C0052
+R11882,17/10/2026,Kakuma Town,Wheat flour,Grains,2,190,Credit,C0207
+R11883,17/10/2026,Kakuma Town,Soda,Drinks,1,70,M-Pesa,
+R11884,17/10/2026,Kakuma Town,Eggs,Dairy,3,480,Credit,C0124
+R11885,17/10/2026,Kitale,Milk,Dairy,2,65,Cash,
+R11886,17/10/2026,Kitale,Rice,Grains,3,290,,C0190
+R11887,17/10/2026,Lodwar,Matches,Household,8,,M-Pesa,
+R11888,17/10/2026,Kitale,Tomatoes,Produce,1,90,Cash,
+R11888,17/10/2026,Kitale,Tomatoes,Produce,1,90,Cash,
+R11889,17/10/2026,Lodwar,Kale,Produce,2,30,Cash,C0051
+R11890,17/10/2026,Kakuma Town,Onions,Produce,2,100,M-Pesa,C0122
+R11891,17/10/2026,Kakuma Town,Tea leaves,Cooking,2,120,Cash,C0152
+R11892,17/10/2026,Lodwar,Wheat flour,Grains,1,171,Cash,
+R11893,17/10/2026,Lodwar,Soda,Drinks,1,70,M-Pesa,
+R11894,17/10/2026,Lodwar,Soap,Household,3,85,Cash,
+R11895,17/10/2026,Kakuma Town,Water,Drinks,2,50,M-Pesa,
+R11896,17/10/2026,Kakuma Town,Kale,Produce,2,30,mpesa,
+R11897,17/10/2026,Kakuma Town,Sugar,Cooking,2,165,Cash,
+R11898,17/10/2026,Kitale,Soap,Household,3,TBC,Credit,C0227
+R11899,17/10/2026,KAKUMA TOWN,Maize flour,Grains,2,180,Cash,C0109
+R11900,17/10/2026,Lodwar,Water,Drinks,1,50,mpesa,
+R11901,17/10/2026,Kitale,Water,Drinks,2,50,Cash,C0034
+R11902,17/10/2026,Kakuma Town,Juice,Drinks,2,130,Cash,C0155
+R11903,17/10/2026,Kakuma Town,Maize flour,Grains,3,180,M-Pesa,
+R11904,17/10/2026,Kakuma Town,Eggs,Dairy,5,480,Cash,
+R11905,17/10/2026,Kitale,Sugar,Cooking,2,165,Cash,
+R11906,17/10/2026,Kitale,Eggs,Dairy,2,480,M-Pesa,
+R11907,17/10/2026,Lodwar,Water,Drinks,4,50,Cash,C0025
+R11908,17/10/2026,Kakuma Town,Butter,Dairy,2,250,Cash,C0059
+R11909,17/10/2026,Kakuma Town,Eggs,Dairy,3,480,Cash,C0055
+R11910,17/10/2026,Kakuma Town,Tea leaves,Cooking,3,120,M-Pesa,C0177
+R11911,17/10/2026,Kitale,Cooking oil,Cooking,2,320,Cash,C0192
+R11912,17/10/2026,Kakuma Town,Wheat flour,Grains,4,190,Mpesa,
+R11913,17/10/2026,Kakuma Town,Cooking oil,Cooking,2,320,Cash,
+R11914,17/10/2026,Kitale,Onions,Produce,3,100,mpesa,C0174
+R11915,17/10/2026,Kitale,Soda,Drinks,1,70,M-Pesa,
+R11916,17/10/2026,Lodwar,Tomatoes,Produce,1,90,M-Pesa,C0097
+R11917,17/10/2026,Kitale,Water,Drinks,4,50,Cash,
+R11918,17/10/2026,Kakuma Town,Soda,Drinks,3,70,M-Pesa,
+R11919,17/10/2026,Kakuma Town,Butter,Dairy,2,250,M-Pesa,C0110
+R11920,17/10/2026,Kakuma Town,Soda,Drinks,3,70,M-Pesa,
+R11921,17/10/2026,Kakuma Town,Water,Drinks,5,50,Cash,C0037
+R11922,17/10/2026,Kitale,Tomatoes,Produce,1,90,Mpesa,C0212
+R11923,17/10/2026,Kitale,Milk,Dairy,3,65,M-Pesa,
+R11924,17/10/2026,Kakuma Town,Cooking oil,Cooking,2,320,Cash,
+R11925,17/10/2026,Lodwar,Water,Drinks,4,50,M-Pesa,C0006
+R11926,17/10/2026,Kitale,Kale,Produce,1,30,Cash,
+R11927,17/10/2026,Kitale,Eggs,Dairy,2,480,Cash,
+R11928,17/10/2026,Kakuma Town,Maize flour,Grains,3,180,M-Pesa,C0132
+R11929,17/10/2026,Lodwar,Soda,Drinks,2,70,M-Pesa,C0159
+R11930,17/10/2026,Lodwar,Salt,Cooking,5,40,M-Pesa,C0003
+R11931,17/10/2026,Lodwar,Maize flour,grains,1,180,M-Pesa,
+R11932,17/10/2026,Kakuma Town,Detergent,Household,4,270,Cash,C0182
+R11933,17/10/2026,Kakuma Town,Onions,Produce,4,100,Cash,C0092
+R11934,17/10/2026,Lodwar,Soap,Household,2,85,M-Pesa,
+R11935,17/10/2026,Kakuma Town,Salt,Cooking,3,40,M-Pesa,C0042
+R11936,17/10/2026,Kitale,Tea leaves,Cooking,3,120,Cash,C0252
+R11937,17/10/2026,Lodwar,Maize flour,Grains,2,180,Cash,
+R11938,17/10/2026,Kakuma Town,Cooking oil,Cooking,4,320,,C0203
+R11939,17/10/2026,Kakuma Town,Detergent,Household,4,270,Cash,C0056
+R11940,17/10/2026,Kakuma Town,Soda,Drinks,2,70,M-Pesa,
+R11941,17/10/2026,Lodwar,Tomatoes,Produce,4,90,M-Pesa,C0279
+R11941,17/10/2026,Lodwar,Tomatoes,Produce,4,90,M-Pesa,C0279
+R11942,17/10/2026,kitale,Water,Drinks,3,50,M-Pesa,
+R11943,17/10/2026,Lodwar,Water,Drinks,3,50,Cash,C0009
+R11944,17/10/2026,Kitale,Wheat flour,Grains,3,190,M-Pesa,
+R11945,17/10/2026,Lodwar,Water,Drinks,2,50,M-Pesa,
+R11946,17/10/2026,Lodwar,Sugar,Cooking,2,165,M-Pesa,C0225
+R11947,17/10/2026,Kakuma Town,Salt,Cooking,2,40,M-Pesa,
+R11948,17/10/2026,Kakuma Town,Cooking oil,Cooking,4,320,Cash,
+R11949,17/10/2026,Lodwar,Cooking oil,Cooking,2,320,Cash,
+R11950,17/10/2026,Lodwar,Milk,Dairy,2,65,mpesa,C0191
+R11951,17/10/2026,Kitale,Kale,Produce,3,30,Cash,C0136
+R11952,17/10/2026,Lodwar,Maize flour,Grains,1,180,M-Pesa,C0107
+R11953,17/10/2026,Kitale,Milk,Dairy,2,65,Cash,C0008
+R11954,17/10/2026,Kitale,Kale,Produce,2,30,Mpesa,
+R11955,17/10/2026,Kakuma Town,Rice,Grains,3,,Mpesa,C0057
+R11956,17/10/2026,Kakuma Town,Matches,Household,2,20,M-Pesa,C0254
+R11957,17/10/2026,Lodwar,Tomatoes,Produce,3,90,M-Pesa,
+R11958,17/10/2026,lodwar,Wheat flour,Grains,2,190,Cash,C0044
+R11959,17/10/2026,Kakuma Town,Sugar,Cooking,3,,Cash,C0141
+R11959,17/10/2026,Kakuma Town,Sugar,Cooking,3,,Cash,C0141
+R11960,17/10/2026,Kakuma Town,Maize flour,Grains,1,180,Cash,C0238
+R11961,17/10/2026,Kakuma Town,Milk,Dairy,2,65,M-Pesa,C0020
+R11962,17/10/2026,Kitale,Sugar,Cooking,2,165,,C0240
+R11963,17/10/2026,Lodwar,Matches,Household,1,20,Cash,
+R11964,17/10/2026,Kakuma Town,Cooking oil,Cooking,2,320,M-Pesa,
+R11965,17/10/2026,Kakuma Town,Salt,Cooking,2,40,Cash,
+R11966,17/10/2026,Kitale,Matches,Household,1,20,Card,C0296
+R11967,17/10/2026,Kitale,Water,Drinks,2,50,Cash,
+R11968,17/10/2026,Lodwar,Water,Drinks,3,50,Cash,C0202
+R11969,17/10/2026,Kakuma Town,Tomatoes,Produce,3,90,Cash,
+R11970,17/10/2026,lodwar,Water,Drinks,4,50,M-Pesa,
+R11971,17/10/2026,Lodwar,Soda,Drinks,3,70,M-Pesa,C0155
+R11972,17/10/2026,Lodwar,Sugar,Cooking,2,165,Cash,
+R11973,17/10/2026,Kakuma Town,Sugar,Cooking,2,165,Cash,
+R11974,17/10/2026,Lodwar,Rice,Grains,3,290,Cash,
+R11975,17/10/2026,Kitale,Milk,Dairy,4,65,Cash,
+R11976,17/10/2026,Kakuma Town,Tea leaves,Cooking,3,120,M-Pesa,
+R11977,17/10/2026,Kitale,Tomatoes,Produce,2,90,Cash,C0179
+R11978,17/10/2026,kitale,Maize flour,Grains,2,180,M-Pesa,
+R11979,17/10/2026,Lodwar,Matches,Household,3,20,M-Pesa,
+R11980,17/10/2026,Lodwar,Butter,Dairy,2,250,Cash,C0295
+R11981,17/10/2026,Kakuma Town,Sugar,Cooking,3,165,M-Pesa,
+R11982,17/10/2026,Lodwar,Cooking oil,Cooking,1,320,M-Pesa,C0079
+R11983,17/10/2026,Lodwar,Juice,Drinks,3,130,Cash,
+R11984,17/10/2026,Kitale,Salt,Cooking,5,40,M-Pesa,
+R11985,17/10/2026,Kakuma Town,Wheat flour,Grains,5,190,Cash,
+R11986,17/10/2026,Kitale,Rice,Grains,2,290,Cash,
+R11987,17/10/2026,Kitale,Cooking oil,Cooking,3,320,M-Pesa,
+R11988,17/10/2026,Kakuma Town,Onions,Produce,1,100,Cash,
+R11989,18/10/2026,Kakuma Town,Soda,Drinks,1,70,Cash,
+R11990,18/10/2026,Kakuma Town,Maize flour,Grains,2,180,M-Pesa,
+R11991,18/10/2026,Kakuma Town,Soda,Drinks,2,70,M-Pesa,
+R11992,18/10/2026,Lodwar,Soap,Household,3,85,M-Pesa,
+R11993,18/10/2026,Kitale,Wheat flour,Grains,4,190,Cash,C0055
+R11994,18/10/2026,Lodwar,Cooking oil,Cooking,3,320,Cash,C0051
+R11995,18/10/2026,Kitale,Soda,Drinks,500,70,M-Pesa,
+R11996,18/10/2026,Lodwar,Water,Drinks,3,50,Cash,
+R11997,18/10/2026,Kakuma Town,Wheat flour,Grains,3,190,M-Pesa,C0009
+R11998,18/10/2026,Lodwar,Cooking oil,Cooking,1,320,M-PESA,
+R11999,18/10/2026,Kakuma Town,Butter,Dairy,1,TBC,M-Pesa,
+R12000,18/10/2026,Kakuma Town,Detergent,Household,2,270,M-Pesa,C0020
+R12001,18/10/2026,Kakuma Town,Milk,Dairy,2,65,M-Pesa,C0148
+R12002,18/10/2026,Kitale,Soda,Drinks,1,70,Card,C0175
+R12003,18/10/2026,Kitale,Cooking oil,Cooking,2,320,M-Pesa,
+R12004,18/10/2026,Lodwar,Maize flour,Grains,4,180,,
+R12005,18/10/2026,Lodwar,Sugar,Cooking,1,165,M-Pesa,C0087
+R12006,18/10/2026,Kakuma Town,Kale,Produce,3,30,M-Pesa,C0198
+R12007,18/10/2026,Kitale,Milk,Dairy,2,65,M-Pesa,C0265
+R12008,18/10/2026,Lodwar,Eggs,Dairy,3,432,Cash,C0232
+R12009,18/10/2026,Lodwar,Detergent,Household,1,270,M-Pesa,C0106
+R12010,18/10/2026,Lodwar,Tomatoes,Produce,4,81,Card,
+R12011,18/10/2026,Lodwar,Rice,Grains,5,290,Cash,C0066
+R12012,18/10/2026,Kakuma Town,Sugar,Cooking,2,165,M-Pesa,
+R12013,18/10/2026,Kitale,Eggs,Dairy,3,480,M-Pesa,
+R12014,18/10/2026,Kitale,Eggs,Dairy,1,480,M-Pesa,
+R12015,18/10/2026,Kakuma Town,Butter,Dairy,3,250,M-Pesa,
+R12016,18/10/2026,Kakuma Town,Cooking oil,Cooking,2,320,M-Pesa,
+R12017,18/10/2026,Lodwar,Butter,Dairy,1,250,M-Pesa,C0023
+R12018,18/10/2026,Kitale,Salt,Cooking,2,40,M-PESA,
+R12019,18/10/2026,Lodwar,Eggs,Dairy,2,480,Cash,C0149
+R12020,18/10/2026,Lodwar,Soap,Household,2,85,mpesa,
+R12021,18/10/2026,Lodwar,Onions,Produce,6,100,Cash,
+R12022,18/10/2026,Lodwar,Soda,Drinks,5,0,M-Pesa,
+R12023,18/10/2026,Lodwar,Detergent,Household,3,270,M-Pesa,
+R12024,18/10/2026,Kakuma Town,Kale,Produce,2,30,Cash,
+R12025,18/10/2026,Kakuma Town,Wheat flour,Grains,2,190,Cash,
+R12026,18/10/2026,Kakuma Town,Butter,Dairy,4,250,Cash,C0176
+R12027,18/10/2026,Kitale,Wheat flour,Grains,4,190,Credit,C0027
+R12028,18/10/2026,Lodwar,Tomatoes,Produce,3,90,M-Pesa,
+R12029,18/10/2026,Kitale,Soda,Drinks,2,70,Cash,
+R12030,18/10/2026,Lodwar,Detergent,Household,4,270,Cash,
+R12031,18/10/2026,Kakuma Town,Maize flour,Grains,1,180,M-Pesa,C0152
+R12032,18/10/2026,Lodwar,Wheat flour,Grains,2,190,Card,
+R12033,18/10/2026,Kakuma Town,Soap,Household,3,85,Card,
+R12034,18/10/2026,Kakuma Town,Water,Drinks,4,50,M-Pesa,
+R12035,18/10/2026,KITALE,Milk,Dairy,3,65,Cash,
+R12036,18/10/2026,Kitale,Milk,Dairy,4,65,M-Pesa,
+R12037,18/10/2026,Lodwar,Onions,Produce,4,100,Cash,C0054
+R12038,18/10/2026,Lodwar,Tomatoes,Produce,5,90,Cash,
+R12039,18/10/2026,Kitale,Soda,Drinks,1,70,M-Pesa,
+R12040,18/10/2026,Lodwar,Water,Drinks,2,50,M-Pesa,C0094
+R12041,18/10/2026,Kakuma Town,Butter,Dairy,1,250,M-Pesa,
+R12042,18/10/2026,Lodwar,Cooking oil,Cooking,1,320,M-Pesa,
+R12043,18/10/2026,lodwar,Soda,Drinks,3,70,Cash,C0190
+R12044,18/10/2026,lodwar,Detergent,Household,2,270,Cash,C0265
+R12045,18/10/2026,LODWAR,Soap,Household,1,76,Cash,
+R12046,18/10/2026,Lodwar,Milk,Dairy,3,58,M-Pesa,
+R12047,18/10/2026,Kitale,Detergent,Household,3,270,Card,C0035
+R12048,18/10/2026,Lodwar,Maize flour,Grains,2,180,Cash,
+R12049,18/10/2026,Kitale,Detergent,Household,3,270,M-Pesa,C0245
+R12050,18/10/2026,Lodwar,Sugar,Cooking,2,165,M-Pesa,C0164
+R12051,18/10/2026,Lodwar,Onions,Produce,2,100,Cash,
+R12052,18/10/2026,Kakuma Town,Tomatoes,Produce,2,90,M-Pesa,C0088
+R12053,18/10/2026,Kitale,Tea leaves,Cooking,1,,Cash,C0049
+R12054,18/10/2026,Lodwar,Tea leaves,Cooking,4,120,Cash,C0212
+R12055,18/10/2026,Kakuma Town,Butter,Dairy,3,250,Cash,
+R12056,18/10/2026,Kitale,Maize flour,Grains,3,180,M-Pesa,
+R12057,18/10/2026,Kitale,Milk,Dairy,2,65,Cash,
+R12058,18/10/2026,Kakuma Town,Salt,Cooking,2,40,mpesa,
+R12059,18/10/2026,Kitale,Tomatoes,Produce,1,90,Card,
+R12060,18/10/2026,Lodwar,Rice,Grains,3,290,Cash,C0307
+R12061,18/10/2026,Lodwar,Soap,Household,2,85,mpesa,
+R12062,18/10/2026,Kakuma Town,Milk,Dairy,1,,Card,
+R12063,18/10/2026,Kakuma Town,Onions,Produce,3,100,M-Pesa,C0051
+R12064,18/10/2026,Kitale,Milk,Dairy,2,65,Cash,C0186
+R12065,18/10/2026,Lodwar,Soda,Drinks,2,70,M-Pesa,C0188
+R12066,18/10/2026,Kakuma Town,Juice,Drinks,2,130,Credit,
+R12067,18/10/2026,Lodwar,Detergent,Household,1,270,M-Pesa,C0159
+R12068,18/10/2026,Kakuma Town,Juice,Drinks,4,130,Cash,
+R12069,18/10/2026,Kakuma Town,Water,Drinks,2,50,Cash,C0234
+R12070,18/10/2026,Lodwar,Rice,Grains,3,290,M-Pesa,
+R12071,18/10/2026,Kakuma Town,Cooking oil,Cooking,-2,288,,
+R12072,18/10/2026,Kitale,Wheat flour,Grains,2,190,M-Pesa,C0257
+R12073,18/10/2026,Kitale,Butter,Dairy,4,250,Card,
+R12074,18/10/2026,Kakuma Town,Matches,Household,2,20,Cash,C0092
+R12075,18/10/2026,Kakuma Town,Salt,Cooking,2,40,Cash,
+R12076,18/10/2026,Kitale,Eggs,Dairy,2,480,Cash,
+R12077,18/10/2026,kakuma town,Soda,Drinks,3,70,M-Pesa,C0078
+R12078,18/10/2026,Kakuma Town,Maize flour,Grains,3,180,Cash,C0021
+R12079,18/10/2026,Kitale,Rice,Grains,2,290,Card,C0210
+R12080,18/10/2026,Kitale,Water,Drinks,4,50,Cash,C0290
+R12081,18/10/2026,Kakuma Town,Cooking oil,Cooking,1,320,Card,
+R12082,18/10/2026,Kitale,Water,Drinks,3,50,Cash,
+R12083,18/10/2026,Kakuma Town,Juice,Drinks,3,130,Cash,C0074
+R12084,18/10/2026,Kakuma Town,Rice,Grains,3,261,Cash,
+R12085,18/10/2026,Kakuma Town,Kale,Produce,1,30,Credit,
+R12085,18/10/2026,Kakuma Town,Kale,Produce,1,30,Credit,
+R12086,18/10/2026,Lodwar,Wheat flour,Grains,1,190,Cash,C0119
+R12087,18/10/2026,Lodwar,Tea leaves,Cooking,1,120,Cash,C0120
+R12088,18/10/2026,Kitale,Cooking oil,Cooking,3,320,mpesa,
+R12089,18/10/2026,Kakuma Town,Onions,Produce,1,100,Credit,
+R12090,18/10/2026,Lodwar,Eggs,Dairy,1,480,Cash,C0240
+R12091,18/10/2026,KITALE,Cooking oil,Cooking,2,320,Cash,
+R12092,18/10/2026,Lodwar,Soda,Drinks,1,70,M-Pesa,
+R12093,18/10/2026,Kakuma Town,Juice,drinks,1,130,M-Pesa,C0268
+R12094,18/10/2026,Kakuma Town,Sugar,Cooking,1,165,Cash,
+R12095,18/10/2026,Kakuma Town,Soda,Drinks,4,70,Card,C0119
+R12096,18/10/2026,Lodwar,Cooking oil,Cooking,1,320,M-Pesa,
+R12097,18/10/2026,Kakuma Town,Tea leaves,Cooking,-1,120,Cash,C0066
+R12098,18/10/2026,kitale,Juice,Drinks,1,130,Cash,
+R12099,18/10/2026,Kakuma Town,Milk,Dairy,2,65,Cash,C0198
+R12100,18/10/2026,Lodwar,Tomatoes,Produce,3,90,Cash,C0083
+R12101,18/10/2026,Kitale,Maize flour,Grains,3,180,M-Pesa,
+R12102,18/10/2026,Kakuma Town,Tea leaves,Cooking,2,120,M-Pesa,
+R12103,18/10/2026,Kakuma Town,Eggs,Dairy,3,480,Cash,
+R12104,18/10/2026,Lodwar,Soda,Drinks,1,70,Card,
+R12105,18/10/2026,Lodwar,Cooking oil,Cooking,4,320,M-Pesa,C0197
+R12106,18/10/2026,Lodwar,Rice,Grains,2,290,Cash,
+R12107,18/10/2026,Kitale,Tea leaves,Cooking,2,120,M-Pesa,C0054
+R12108,18/10/2026,Lodwar,Cooking oil,Cooking,4,320,M-Pesa,
+R12109,18/10/2026,Kakuma Town,Detergent,Household,2,270,M-Pesa,
+R12110,18/10/2026,Lodwar,Tea leaves,COOKING,1,120,Mpesa,
+R12111,18/10/2026,Lodwar,Milk,Dairy,1,65,,
+R12112,18/10/2026,Lodwar,Wheat flour,Grains,2,190,Cash,
+R12113,18/10/2026,Kitale,Kale,Produce,1,30,M-Pesa,
+R12114,18/10/2026,Kakuma Town,Wheat flour,Grains,3,190,M-Pesa,
+R12115,18/10/2026,Lodwar,Tomatoes,Produce,-2,90,M-Pesa,
+R12116,18/10/2026,Kakuma Town,Salt,cooking,3,40,Cash,
+R12117,18/10/2026,Lodwar,Sugar,Cooking,2,165,M-Pesa,C0051
+R12118,18/10/2026,Lodwar,Soap,household,2,85,Cash,
+R12119,18/10/2026,Kakuma Town,Water,Drinks,,50,M-Pesa,
+R12120,18/10/2026,Kakuma Town,Butter,Dairy,2,250,Cash,C0076
+R12121,18/10/2026,Lodwar,Soap,Household,2,85,Cash,C0277
+R12122,18/10/2026,Kakuma Town,Soap,Household,5,85,M-Pesa,C0008
+R12123,18/10/2026,lodwar,Maize flour,Grains,1,162,M-Pesa,C0098
+R12124,18/10/2026,Lodwar,Water,Drinks,2,45,M-Pesa,
+R12125,18/10/2026,Kakuma Town,Onions,Produce,2,100,M-Pesa,
+R12126,18/10/2026,Kitale,Milk,Dairy,3,65,Cash,C0187
+R12127,18/10/2026,Lodwar,Milk,Dairy,1,65,Cash,
+R12128,18/10/2026,Lodwar,Sugar,Cooking,2,0,M-PESA,
+R12129,18/10/2026,Kakuma Town,Tea leaves,Cooking,1,120,Cash,C0155
+R12130,18/10/2026,Kitale,Sugar,Cooking,3,165,Card,C0129
+R12131,18/10/2026,Kitale,Tomatoes,Produce,4,90,Cash,
+R12132,18/10/2026,Lodwar,Wheat flour,Grains,2,190,M-Pesa,
+R12133,18/10/2026,Kitale,Eggs,Dairy,3,480,Cash,
+R12134,18/10/2026,Lodwar,Tea leaves,Cooking,2,120,Cash,
+R12135,18/10/2026,Kitale,Sugar,Cooking,4,165,M-Pesa,C0157
+R12136,18/10/2026,Lodwar,Wheat flour,Grains,1,171,M-Pesa,
+R12137,18/10/2026,Kitale,Eggs,Dairy,4,432,Mpesa,C0117
+R12138,18/10/2026,Kitale,Tomatoes,Produce,2,90,Cash,C0143
+R12139,18/10/2026,Lodwar,Soap,Household,4,85,Cash,
+R12140,18/10/2026,Kitale,Sugar,Cooking,3,165,M-Pesa,
+R12141,18/10/2026,Kakuma Town,Onions,Produce,3,100,Cash,C0279
+R12142,18/10/2026,Kitale,Sugar,Cooking,2,165,Cash,
+R12143,18/10/2026,Kitale,Soda,Drinks,3,70,Cash,
+R12144,18/10/2026,Kitale,Water,Drinks,3,50,Cash,
+R12145,18/10/2026,Lodwar,Butter,Dairy,6,250,Card,
+R12146,18/10/2026,Lodwar,Detergent,Household,2,270,Cash,C0079
+R12147,19/10/2026,Kakuma Town,Wheat flour,Grains,3,190,Card,
+R12148,19/10/2026,Lodwar,Rice,Grains,3,290,Cash,C0233
+R12149,19/10/2026,Kakuma Town,Cooking oil,Cooking,2,288,Cash,
+R12150,19/10/2026,Kitale,Soap,Household,4,85,Cash,
+R12151,19/10/2026,Kakuma Town,Cooking oil,Cooking,3,320,Credit,C0159
+R12152,19/10/2026,Kakuma Town,Rice,Grains,3,290,Cash,C0229
+R12153,19/10/2026,Kakuma Town,Soda,Drinks,3,70,Cash,
+R12154,19/10/2026,Lodwar,Rice,Grains,3,290,M-Pesa,
+R12155,19/10/2026,Lodwar,Salt,Cooking,-2,40,M-Pesa,C0002
+R12156,19/10/2026,Kitale,Juice,Drinks,1,130,Cash,C0302
+R12157,19/10/2026,Kitale,Detergent,Household,3,270,M-Pesa,
+R12158,19/10/2026,Kakuma Town,Butter,Dairy,4,250,M-Pesa,
+R12159,19/10/2026,Kitale,Cooking oil,Cooking,4,320,M-Pesa,
+R12160,19/10/2026,Lodwar,Detergent,Household,4,270,M-Pesa,
+R12161,19/10/2026,Lodwar,Tea leaves,Cooking,1,120,Cash,C0190
+R12162,19/10/2026,Kakuma Town,Maize flour,Grains,2,180,Cash,C0025
+R12163,19/10/2026,Lodwar,Water,Drinks,3,50,M-Pesa,
+R12164,19/10/2026,Lodwar,Butter,Dairy,3,250,M-Pesa,C0166
+R12165,19/10/2026,Kakuma Town,Rice,Grains,3,261,M-Pesa,C0078
+R12166,19/10/2026,Kakuma Town,Milk,Dairy,3,65,M-Pesa,C0045
+R12167,19/10/2026,Kakuma Town,Salt,Cooking,2,40,M-Pesa,C0172
+R12168,19/10/2026,Lodwar,Water,Drinks,,50,Cash,
+R12169,19/10/2026,Kakuma Town,Tea leaves,Cooking,1,120,M-Pesa,
+R12170,19/10/2026,Kakuma Town,Rice,grains,2,290,M-Pesa,
+R12171,19/10/2026,Lodwar,Soda,Drinks,2,70,M-PESA,
+R12172,19/10/2026,Kakuma Town,Sugar,Cooking,3,165,Cash,
+R12173,19/10/2026,Kakuma Town,Onions,Produce,3,100,Credit,
+R12174,19/10/2026,Kakuma Town,Soda,Drinks,2,70,Cash,C0109
+R12174,19/10/2026,Kakuma Town,Soda,Drinks,2,70,Cash,C0109
+R12175,19/10/2026,Kitale,Butter,Dairy,4,250,M-Pesa,
+R12176,19/10/2026,Kitale,Tomatoes,Produce,3,90,Cash,C0068
+R12177,19/10/2026,Kitale,Juice,Drinks,4,117,Cash,
+R12178,19/10/2026,Lodwar,Tomatoes,Produce,3,90,Cash,C0008
+R12179,19/10/2026,Kitale,Rice,Grains,1,290,Cash,
+R12180,19/10/2026,Kitale,Soda,Drinks,5,70,,C0008
+R12181,19/10/2026,Kitale,Butter,Dairy,3,250,Cash,
+R12182,19/10/2026,Kakuma Town,Water,Drinks,1,45,M-Pesa,C0304
+R12183,19/10/2026,Lodwar,Milk,Dairy,2,58,M-Pesa,C0254
+R12184,19/10/2026,Kakuma Town,Eggs,Dairy,3,480,Cash,
+R12185,19/10/2026,Kitale,Tomatoes,Produce,2,90,Card,
+R12186,19/10/2026,Kakuma Town,Soda,Drinks,3,70,M-Pesa,C0131
+R12187,19/10/2026,Lodwar,Water,Drinks,3,50,M-Pesa,
+R12188,19/10/2026,Lodwar,Soap,Household,2,85,Card,
+R12189,19/10/2026,Kakuma Town,Onions,Produce,2,100,Cash,
+R12190,19/10/2026,Kitale,Kale,Produce,1,30,Cash,
+R12191,19/10/2026,Kakuma Town,Cooking oil,Cooking,2,320,M-Pesa,
+R12192,19/10/2026,Kitale,Sugar,Cooking,3,148,Cash,C0209
+R12193,19/10/2026,Kakuma Town,Cooking oil,Cooking,4,320,Cash,
+R12194,19/10/2026,Kitale,Water,Drinks,3,50,Cash,
+R12195,19/10/2026,Kakuma Town,Water,Drinks,3,50,M-Pesa,C0153
+R12196,19/10/2026,Kakuma Town,Eggs,Dairy,3,480,Cash,C0066
+R12197,19/10/2026,Kakuma Town,Juice,Drinks,3,130,Cash,C0122
+R12198,19/10/2026,Kitale,Rice,Grains,5,290,M-Pesa,
+R12199,19/10/2026,Kitale,Maize flour,Grains,5,180,M-Pesa,
+R12200,19/10/2026,Kitale,Maize flour,Grains,2,180,Cash,C0091
+R12201,19/10/2026,Kakuma Town,Cooking oil,Cooking,4,320,Cash,C0015
+R12202,19/10/2026,Kakuma Town,Detergent,Household,1,270,Cash,
+R12203,19/10/2026,Kitale,Soap,Household,5,85,Credit,C0262
+R12204,19/10/2026,Kakuma Town,Wheat flour,Grains,3,190,Cash,
+R12205,19/10/2026,Kakuma Town,Milk,Dairy,5,65,Cash,
+R12206,19/10/2026,Kakuma Town,Cooking oil,Cooking,4,320,M-Pesa,C0057
+R12207,19/10/2026,Lodwar,Soda,Drinks,1,70,Mpesa,
+R12208,19/10/2026,Kakuma Town,Water,Drinks,3,50,Cash,
+R12209,19/10/2026,Kakuma Town,Tea leaves,Cooking,2,120,M-Pesa,C0027
+R12210,19/10/2026,Kitale,Wheat flour,Grains,4,190,Cash,C0010
+R12211,19/10/2026,Kakuma Town,Juice,Drinks,4,130,Cash,
+R12212,19/10/2026,Kitale,Maize flour,Grains,5,180,M-Pesa,
+R12213,19/10/2026,Kakuma Town,Milk,Dairy,2,65,Cash,
+R12214,19/10/2026,Kakuma Town,Soap,Household,3,85,Cash,C0064
+R12215,19/10/2026,Kakuma Town,Matches,Household,3,20,Cash,
+R12216,19/10/2026,Kakuma Town,Tomatoes,Produce,1,90,Cash,
+R12217,19/10/2026,Kitale,Water,Drinks,2,45,Cash,
+R12218,19/10/2026,Kakuma Town,Maize flour,Grains,2,162,Cash,
+R12219,19/10/2026,Kitale,Salt,Cooking,5,40,Cash,
+R12220,19/10/2026,Kakuma Town,Onions,Produce,-2,,Cash,
+R12221,19/10/2026,Lodwar,Soda,Drinks,2,70,M-Pesa,C0313
+R12222,19/10/2026,Kakuma Town,Soap,Household,4,85,Cash,C0168
+R12223,19/10/2026,Kakuma Town,Detergent,Household,3,270,Cash,
+R12224,19/10/2026,Kakuma Town,Milk,Dairy,3,58,Cash,C0261
+R12225,19/10/2026,Kitale,Sugar,Cooking,5,165,Cash,C0178
+R12226,19/10/2026,Kakuma Town,Kale,Produce,1,30,M-Pesa,
+R12227,19/10/2026,Kakuma Town,Rice,Grains,2,290,M-Pesa,
+R12228,19/10/2026,Kakuma Town,Water,Drinks,3,50,Cash,
+R12229,19/10/2026,Kakuma Town,Salt,Cooking,3,40,Cash,
+R12230,19/10/2026,Kitale,Juice,Drinks,3,130,M-Pesa,C0130
+R12231,19/10/2026,Lodwar,Cooking oil,Cooking,2,320,M-Pesa,C0043
+R12232,19/10/2026,Kakuma Town,Cooking oil,Cooking,5,320,M-Pesa,C0130
+R12233,19/10/2026,Kitale,Tea leaves,Cooking,2,120,Cash,
+R12234,19/10/2026,Kakuma Town,Kale,Produce,2,30,Cash,
+R12235,19/10/2026,Kitale,Water,Drinks,2,50,M-Pesa,C0291
+R12236,19/10/2026,Kitale,Milk,Dairy,1,65,M-Pesa,C0059
+R12237,19/10/2026,Kakuma Town,Tomatoes,Produce,1,90,M-Pesa,C0013
+R12238,19/10/2026,KITALE,Onions,Produce,3,100,Cash,C0043
+R12239,19/10/2026,Kakuma Town,Rice,Grains,2,290,M-Pesa,C0196
+R12240,19/10/2026,Lodwar,Wheat flour,Grains,2,190,Cash,
+R12241,19/10/2026,Kitale,Kale,Produce,5,30,Cash,C0099
+R12242,19/10/2026,Kakuma Town,Soda,Drinks,3,70,M-PESA,
+R12243,19/10/2026,KITALE,Matches,Household,3,20,Cash,
+R12244,19/10/2026,Lodwar,Tea leaves,Cooking,1,120,M-Pesa,C0184
+R12245,19/10/2026,Kitale,Soda,Drinks,1,63,M-Pesa,C0314
+R12246,19/10/2026,Lodwar,Sugar,Cooking,2,165,M-Pesa,C0260
+R12247,19/10/2026,Kitale,Tomatoes,Produce,1,90,Cash,C0073
+R12248,19/10/2026,Kakuma Town,Butter,Dairy,2,250,M-Pesa,
+R12249,19/10/2026,Lodwar,Soap,Household,4,85,M-Pesa,
+R12250,19/10/2026,Kitale,Maize flour,Grains,2,180,M-Pesa,C0282
+R12251,19/10/2026,Kitale,Eggs,Dairy,4,480,Cash,C0294
+R12252,19/10/2026,Lodwar,Maize flour,Grains,1,180,Cash,C0039
+R12253,19/10/2026,kakuma town,Juice,Drinks,4,130,Mpesa,
+R12254,19/10/2026,Kitale,Kale,Produce,4,30,Cash,
+R12255,19/10/2026,Lodwar,Water,Drinks,2,45,Cash,
+R12256,19/10/2026,Lodwar,Tomatoes,Produce,3,90,Cash,
+R12257,19/10/2026,Kakuma Town,Sugar,Cooking,2,165,Cash,
+R12258,19/10/2026,Kakuma Town,Soda,Drinks,1,70,M-Pesa,C0293
+R12259,19/10/2026,Lodwar,Rice,Grains,4,290,Cash,
+R12260,19/10/2026,Lodwar,Wheat flour,Grains,1,171,Cash,C0019
+R12261,19/10/2026,Kakuma Town,Rice,Grains,3,290,Cash,C0165
+R12262,20/10/2026,Lodwar,Juice,Drinks,2,130,Cash,
+R12263,20/10/2026,Kitale,Water,Drinks,3,50,Cash,C0032
+R12264,20/10/2026,Kakuma Town,Sugar,Cooking,4,165,M-Pesa,C0235
+R12265,20/10/2026,Kakuma Town,Juice,Drinks,2,130,Cash,
+R12266,20/10/2026,Kakuma Town,Onions,Produce,2,100,Mpesa,
+R12267,20/10/2026,Kitale,Soda,Drinks,1,70,Credit,C0085
+R12268,20/10/2026,Kakuma Town,Maize flour,Grains,3,180,Cash,C0195
+R12269,20/10/2026,Kakuma Town,Tomatoes,Produce,3,90,Cash,C0023
+R12270,20/10/2026,Kitale,Tea leaves,Cooking,4,120,Cash,C0057
+R12271,20/10/2026,Kitale,Detergent,Household,2,270,Card,
+R12272,20/10/2026,Kitale,Wheat flour,Grains,3,190,M-Pesa,
+R12273,20/10/2026,Kakuma Town,Soda,Drinks,3,70,Cash,
+R12274,20/10/2026,Kitale,Eggs,Dairy,4,480,Cash,
+R12275,20/10/2026,Kitale,Maize flour,Grains,3,180,Cash,
+R12276,20/10/2026,Kitale,Milk,Dairy,2,65,Cash,
+R12277,20/10/2026,Kakuma Town,Rice,Grains,2,290,mpesa,
+R12278,20/10/2026,Kakuma Town,Water,Drinks,3,50,M-Pesa,
+R12279,20/10/2026,Kakuma Town,Juice,Drinks,250,130,M-Pesa,C0279
+R12280,20/10/2026,Kakuma Town,Butter,Dairy,1,225,Cash,
+R12281,20/10/2026,Kakuma Town,Water,Drinks,2,50,Cash,C0119
+R12282,20/10/2026,Kitale,Tomatoes,Produce,4,90,M-Pesa,C0161
+R12283,20/10/2026,Kakuma Town,Onions,produce,3,100,M-Pesa,C0167
+R12284,20/10/2026,Kitale,Detergent,Household,6,270,Mpesa,
+R12285,20/10/2026,Kitale,Rice,Grains,2,290,Cash,C0183
+R12286,20/10/2026,Lodwar,Juice,Drinks,2,130,Cash,C0220
+R12287,20/10/2026,Kakuma Town,Detergent,Household,4,270,Cash,C0162
+R12288,20/10/2026,Lodwar,Detergent,Household,2,270,M-Pesa,
+R12289,20/10/2026,Lodwar,Juice,Drinks,3,130,,
+R12290,20/10/2026,Kitale,Detergent,Household,2,270,Cash,
+R12291,20/10/2026,Kitale,Water,Drinks,1,45,mpesa,
+R12292,20/10/2026,Kitale,Salt,Cooking,3,40,Cash,
+R12293,20/10/2026,Kakuma Town,Sugar,Cooking,1,165,Cash,
+R12294,20/10/2026,kakuma town,Water,Drinks,2,50,Cash,C0226
+R12295,20/10/2026,Lodwar,Cooking oil,Cooking,1,288,M-Pesa,
+R12296,20/10/2026,Lodwar,Detergent,Household,6,270,Cash,C0223
+R12297,20/10/2026,Lodwar,Water,Drinks,4,50,Cash,C0021
+R12297,20/10/2026,Lodwar,Water,Drinks,4,50,Cash,C0021
+R12298,20/10/2026,Kakuma Town,Tea leaves,Cooking,3,120,,
+R12299,20/10/2026,Lodwar,Maize flour,Grains,4,180,M-Pesa,
+R12300,20/10/2026,Lodwar,Tomatoes,Produce,2,90,Cash,
+R12301,20/10/2026,Lodwar,Cooking oil,Cooking,2,320,M-Pesa,
+R12302,20/10/2026,Kakuma Town,Maize flour,Grains,2,180,M-Pesa,C0102
+R12303,20/10/2026,Lodwar,Cooking oil,Cooking,4,320,M-Pesa,C0149
+R12304,20/10/2026,Kitale,Rice,Grains,1,290,Cash,C0028
+R12305,20/10/2026,Lodwar,Soda,Drinks,2,70,Credit,C0020
+R12306,20/10/2026,Kakuma Town,Water,Drinks,1,,Cash,
+R12307,20/10/2026,KAKUMA TOWN,Onions,Produce,2,100,M-Pesa,
+R12308,20/10/2026,Lodwar,Tomatoes,Produce,2,90,Cash,
+R12309,20/10/2026,KITALE,Matches,Household,1,20,Card,
+R12310,20/10/2026,Kakuma Town,Milk,DAIRY,4,65,Cash,
+R12311,20/10/2026,Kakuma Town,Salt,Cooking,2,40,,C0208
+R12312,20/10/2026,Kakuma Town,Tomatoes,Produce,2,90,M-Pesa,
+R12313,20/10/2026,Lodwar,Sugar,Cooking,3,165,M-Pesa,C0170
+R12314,20/10/2026,Kitale,Milk,DAIRY,4,65,Cash,C0029
+R12315,20/10/2026,Kitale,Water,Drinks,4,50,Cash,
+R12316,20/10/2026,Lodwar,Soda,Drinks,2,70,M-PESA,
+R12317,20/10/2026,Lodwar,Eggs,Dairy,4,480,Cash,C0103
+R12318,20/10/2026,Lodwar,Wheat flour,Grains,2,190,Cash,C0179
+R12319,20/10/2026,Kitale,Tomatoes,Produce,4,90,M-Pesa,
+R12320,20/10/2026,Kitale,Onions,Produce,4,100,Cash,C0260
+R12321,20/10/2026,Kitale,Sugar,Cooking,5,165,M-Pesa,C0271
+R12322,20/10/2026,Kakuma Town,Soap,Household,3,76,M-Pesa,
+R12323,20/10/2026,Lodwar,Wheat flour,Grains,3,190,Credit,
+R12324,20/10/2026,Kakuma Town,Sugar,Cooking,3,165,M-Pesa,C0251
+R12325,20/10/2026,Kitale,Rice,Grains,2,261,Cash,
+R12326,20/10/2026,Lodwar,Rice,Grains,3,,Cash,C0060
+R12327,20/10/2026,Kakuma Town,Cooking oil,Cooking,5,320,Card,
+R12328,20/10/2026,Lodwar,Juice,Drinks,6,130,M-Pesa,
+R12329,20/10/2026,Kakuma Town,Soap,Household,1,85,M-Pesa,
+R12330,20/10/2026,Kakuma Town,Sugar,Cooking,2,165,Cash,
+R12331,20/10/2026,Kakuma Town,Juice,Drinks,4,130,Cash,C0069
+R12332,20/10/2026,Kakuma Town,Eggs,Dairy,3,480,M-Pesa,
+R12333,20/10/2026,Kitale,Sugar,Cooking,4,165,Cash,
+R12334,20/10/2026,Kakuma Town,Water,Drinks,3,50,Cash,C0118
+R12335,20/10/2026,LODWAR,Sugar,Cooking,2,165,Card,
+R12336,20/10/2026,Kakuma Town,Sugar,COOKING,3,165,Cash,
+R12337,20/10/2026,Kakuma Town,Salt,Cooking,2,40,M-Pesa,C0148
+R12338,20/10/2026,Kitale,Salt,Cooking,1,40,Cash,
+R12339,20/10/2026,Lodwar,Soap,Household,1,85,M-Pesa,C0044
+R12340,20/10/2026,Lodwar,Sugar,Cooking,2,165,M-PESA,
+R12341,20/10/2026,Lodwar,Kale,Produce,2,30,M-Pesa,
+R12342,20/10/2026,Kakuma Town,Maize flour,Grains,2,180,M-Pesa,C0036
+R12343,20/10/2026,Kitale,Water,Drinks,1,50,M-Pesa,C0225
+R12344,20/10/2026,Kitale,Water,Drinks,2,50,,
+R12345,20/10/2026,Kitale,Juice,Drinks,2,130,M-Pesa,C0205
+R12346,20/10/2026,Kakuma Town,Soda,Drinks,4,70,M-Pesa,
+R12347,20/10/2026,Lodwar,Water,Drinks,4,50,M-Pesa,
+R12348,20/10/2026,Lodwar,Matches,Household,6,,M-Pesa,
+R12349,20/10/2026,LODWAR,Salt,Cooking,2,,M-Pesa,
+R12350,20/10/2026,Kitale,Tea leaves,Cooking,3,120,Cash,
+R12351,20/10/2026,LODWAR,Milk,Dairy,5,65,M-Pesa,C0288
+R12352,20/10/2026,Lodwar,Eggs,Dairy,4,480,Cash,C0245
+R12353,20/10/2026,Kakuma Town,Wheat flour,Grains,2,190,Card,C0264
+R12354,20/10/2026,kitale,Maize flour,Grains,3,180,Cash,
+R12355,20/10/2026,Lodwar,Juice,Drinks,3,130,Cash,
+R12356,21/10/2026,Lodwar,Cooking oil,Cooking,3,320,M-Pesa,C0157
+R12357,21/10/2026,Kitale,Water,Drinks,5,50,Cash,
+R12358,21/10/2026,Kitale,Soda,Drinks,3,70,Cash,C0125
+R12359,21/10/2026,Kitale,Milk,Dairy,4,65,Cash,C0021
+R12360,21/10/2026,Lodwar,Tomatoes,Produce,2,81,Cash,C0072
+R12361,21/10/2026,Kitale,Milk,dairy,2,65,M-Pesa,C0228
+R12362,21/10/2026,Lodwar,Cooking oil,Cooking,2,320,mpesa,C0103
+R12363,21/10/2026,lodwar,Wheat flour,Grains,2,190,M-Pesa,
+R12364,21/10/2026,Kakuma Town,Water,Drinks,1,50,Cash,
+R12365,21/10/2026,Kakuma Town,Cooking oil,Cooking,3,288,Cash,
+R12366,21/10/2026,Lodwar,Maize flour,Grains,2,180,M-Pesa,
+R12367,21/10/2026,Kakuma Town,Soap,Household,4,85,Card,C0267
+R12368,21/10/2026,Kakuma Town,Milk,Dairy,6,58,mpesa,
+R12369,21/10/2026,Kakuma Town,Tomatoes,Produce,2,90,Cash,C0202
+R12370,21/10/2026,Lodwar,Soda,Drinks,4,70,M-Pesa,C0137
+R12371,21/10/2026,Kitale,Tomatoes,Produce,1,81,M-Pesa,C0283
+R12372,21/10/2026,Kakuma Town,Sugar,Cooking,1,148,M-Pesa,
+R12373,21/10/2026,Kakuma Town,Wheat flour,Grains,4,190,Card,
+R12374,21/10/2026,Kakuma Town,Soap,Household,2,85,M-Pesa,
+R12375,21/10/2026,Lodwar,Juice,Drinks,4,130,Credit,
+R12376,21/10/2026,Kakuma Town,Detergent,Household,4,243,M-Pesa,
+R12377,21/10/2026,Lodwar,Milk,Dairy,2,65,Card,
+R12378,21/10/2026,Kakuma Town,Kale,Produce,4,30,Cash,
+R12379,21/10/2026,Lodwar,Eggs,Dairy,2,480,Cash,
+R12380,21/10/2026,Lodwar,Sugar,Cooking,3,165,Card,C0310
+R12381,21/10/2026,Lodwar,Milk,Dairy,3,65,Cash,
+R12382,21/10/2026,Kakuma Town,Maize flour,Grains,1,180,Cash,
+R12383,21/10/2026,Kakuma Town,Soda,Drinks,3,70,Cash,C0143
+R12384,21/10/2026,Kitale,Detergent,Household,4,270,Cash,C0311
+R12385,21/10/2026,Kitale,Soda,Drinks,3,70,M-Pesa,
+R12386,21/10/2026,Kitale,Milk,Dairy,2,58,Credit,C0238
+R12387,21/10/2026,Lodwar,Juice,Drinks,3,130,M-Pesa,C0294
+R12388,21/10/2026,Kakuma Town,Kale,Produce,3,30,M-Pesa,C0237
+R12389,21/10/2026,Kitale,Tea leaves,Cooking,4,120,Cash,
+R12390,21/10/2026,Kitale,Butter,Dairy,3,250,Cash,
+R12391,21/10/2026,Kitale,Water,Drinks,4,50,M-Pesa,C0171
+R12392,21/10/2026,Kakuma Town,Tomatoes,Produce,2,90,Cash,C0085
+R12393,21/10/2026,Lodwar,Kale,Produce,2,30,Card,C0092
+R12394,21/10/2026,Kakuma Town,Juice,Drinks,3,130,Cash,
+R12395,21/10/2026,Kakuma Town,Salt,Cooking,1,40,M-Pesa,C0275
+R12396,21/10/2026,Lodwar,Salt,Cooking,3,40,M-Pesa,C0285
+R12397,21/10/2026,Kitale,Soda,Drinks,2,70,M-Pesa,C0065
+R12398,21/10/2026,Lodwar,Kale,Produce,1,27,M-Pesa,
+R12399,21/10/2026,Kakuma Town,Wheat flour,Grains,2,190,Cash,C0319
+R12400,21/10/2026,Kitale,Maize flour,Grains,1,180,Cash,C0064
+R12401,21/10/2026,Lodwar,Matches,Household,3,20,Cash,
+R12402,21/10/2026,Lodwar,Cooking oil,Cooking,2,320,Mpesa,C0073
+R12403,21/10/2026,Kitale,Cooking oil,Cooking,3,320,mpesa,
+R12404,21/10/2026,Kitale,Sugar,Cooking,3,165,Cash,C0024
+R12405,21/10/2026,Lodwar,Tea leaves,Cooking,3,120,Cash,
+R12406,21/10/2026,Kitale,Salt,Cooking,4,40,Card,
+R12407,21/10/2026,Lodwar,Soda,Drinks,4,70,M-Pesa,
+R12408,21/10/2026,Kitale,Sugar,Cooking,2,165,Cash,C0229
+R12409,21/10/2026,Lodwar,Kale,Produce,3,30,Cash,
+R12410,21/10/2026,Lodwar,Rice,Grains,1,261,M-Pesa,C0297
+R12411,21/10/2026,Kakuma Town,Sugar,Cooking,3,165,Cash,
+R12412,21/10/2026,Lodwar,Maize flour,Grains,3,180,M-Pesa,
+R12413,21/10/2026,Kitale,Milk,Dairy,4,65,Cash,C0132
+R12414,21/10/2026,Kitale,Sugar,Cooking,3,165,M-Pesa,
+R12415,21/10/2026,Kakuma Town,Milk,Dairy,3,65,Card,C0308
+R12416,21/10/2026,Kitale,Tomatoes,Produce,3,90,M-Pesa,C0293
+R12417,21/10/2026,Kakuma Town,Milk,Dairy,3,65,Cash,C0250
+R12418,21/10/2026,Kakuma Town,Onions,Produce,4,100,Cash,
+R12419,21/10/2026,Lodwar,Tomatoes,Produce,3,90,mpesa,C0096
+R12420,21/10/2026,Kitale,Sugar,Cooking,3,165,M-Pesa,C0036
+R12421,21/10/2026,Lodwar,Sugar,Cooking,3,165,M-Pesa,C0012
+R12422,21/10/2026,Kitale,Sugar,Cooking,3,165,Card,
+R12423,21/10/2026,Kitale,Maize flour,Grains,3,180,Cash,
+R12424,21/10/2026,Kakuma Town,Water,Drinks,3,50,M-PESA,C0145
+R12425,21/10/2026,Kakuma Town,Soda,Drinks,2,70,Cash,
+R12426,21/10/2026,Kakuma Town,Matches,Household,3,20,Card,C0093
+R12427,21/10/2026,Lodwar,Matches,Household,3,20,Credit,
+R12428,21/10/2026,kakuma town,Tomatoes,Produce,4,90,Cash,
+R12429,21/10/2026,Kitale,Juice,Drinks,2,130,M-Pesa,
+R12430,21/10/2026,Kakuma Town,Water,Drinks,4,50,M-Pesa,
+R12431,21/10/2026,Lodwar,Tea leaves,Cooking,3,120,Cash,
+R12432,21/10/2026,Kakuma Town,Salt,Cooking,3,40,M-Pesa,
+R12433,21/10/2026,Kakuma Town,Salt,Cooking,2,40,Mpesa,
+R12434,21/10/2026,Kakuma Town,Tomatoes,Produce,4,90,Cash,C0086
+R12435,21/10/2026,Kakuma Town,Tomatoes,PRODUCE,3,90,M-Pesa,C0311
+R12436,21/10/2026,Kitale,Soda,Drinks,3,70,M-Pesa,C0017
+R12437,21/10/2026,Kitale,Matches,Household,5,20,M-Pesa,
+R12438,21/10/2026,Lodwar,Soda,Drinks,3,63,M-Pesa,
+R12439,21/10/2026,Kakuma Town,Sugar,Cooking,1,165,M-PESA,C0018
+R12440,21/10/2026,Lodwar,Maize flour,Grains,3,180,M-Pesa,C0094
+R12441,21/10/2026,lodwar,Eggs,Dairy,3,480,M-Pesa,
+R12442,21/10/2026,Kitale,Kale,Produce,3,30,Cash,
+R12443,21/10/2026,Lodwar,Milk,Dairy,3,58,Cash,C0104
+R12444,21/10/2026,Lodwar,Kale,Produce,3,27,M-Pesa,C0035
+R12445,21/10/2026,Lodwar,Sugar,Cooking,2,148,Cash,
+R12446,21/10/2026,Kakuma Town,Soap,Household,4,85,M-Pesa,
+R12447,21/10/2026,Kakuma Town,Matches,Household,3,20,Cash,C0185
+R12448,21/10/2026,Kakuma Town,Milk,Dairy,3,65,Cash,C0260
+R12449,21/10/2026,Kitale,Tea leaves,Cooking,2,120,M-Pesa,
+R12450,21/10/2026,Kakuma Town,Rice,Grains,5,290,M-Pesa,C0244
+R12451,21/10/2026,Kakuma Town,Milk,Dairy,3,65,Mpesa,C0217
+R12452,21/10/2026,Kakuma Town,Milk,Dairy,1,65,Cash,C0209
+R12453,21/10/2026,Kakuma Town,Milk,Dairy,1,65,M-Pesa,
+R12454,21/10/2026,kakuma town,Detergent,Household,3,270,Card,
+R12455,21/10/2026,Lodwar,Maize flour,Grains,3,162,Cash,
+R12456,21/10/2026,Kitale,Cooking oil,Cooking,4,320,Mpesa,
+R12457,21/10/2026,Lodwar,Kale,Produce,1,30,Cash,
+R12458,21/10/2026,Kitale,Cooking oil,Cooking,3,320,Cash,C0268
+R12459,21/10/2026,Kakuma Town,Detergent,Household,3,243,Cash,C0187
+R12460,21/10/2026,Kakuma Town,Soap,household,2,85,Card,
+R12461,21/10/2026,Kitale,Wheat flour,Grains,4,190,Cash,
+R12462,21/10/2026,Lodwar,Wheat flour,Grains,4,190,M-Pesa,C0200
+R12463,21/10/2026,Lodwar,Salt,Cooking,3,40,Cash,C0140
+R12464,21/10/2026,Lodwar,Wheat flour,GRAINS,1,190,Mpesa,C0193
+R12465,21/10/2026,Kakuma Town,Detergent,Household,1,270,M-PESA,C0118
+R12466,21/10/2026,KAKUMA TOWN,Soap,Household,2,85,M-Pesa,
+R12467,21/10/2026,Lodwar,Soap,Household,1,85,M-Pesa,
+R12468,21/10/2026,Lodwar,Onions,Produce,3,100,Card,
+R12469,21/10/2026,Lodwar,Salt,Cooking,3,40,Cash,C0269
+R12470,21/10/2026,Kakuma Town,Soda,Drinks,3,70,M-Pesa,C0120
+R12471,21/10/2026,Kakuma Town,Soda,Drinks,3,70,Cash,
+R12472,21/10/2026,Kakuma Town,Water,Drinks,1,50,Card,
+R12473,21/10/2026,Kakuma Town,Juice,Drinks,,130,M-Pesa,
+R12474,21/10/2026,Kakuma Town,Cooking oil,Cooking,2,320,Cash,C0164
+R12475,21/10/2026,Kakuma Town,Tomatoes,Produce,2,90,Cash,C0095
+R12476,21/10/2026,Kakuma Town,Cooking oil,COOKING,4,288,M-Pesa,C0091
+R12477,21/10/2026,Kakuma Town,Cooking oil,Cooking,3,320,Cash,C0250
+R12478,21/10/2026,Kakuma Town,Wheat flour,Grains,4,190,M-Pesa,
+R12479,21/10/2026,Kitale,Sugar,cooking,1,165,Cash,C0011
